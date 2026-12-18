@@ -1,0 +1,98 @@
+{
+ "packet-001": {
+  "verdict": "misma",
+  "reason": "XSS se refiere a cross-site-scripting, menciona de vulnerabilidaden el mismo archivo AgentServlet y arregla 2 de los archivos corregidos en la ficha"
+ },
+ "packet-002": {
+  "verdict": "misma",
+  "reason": "ambos afirman Path Trasversal en el mismo archivo y corrigen el mismo archivo"
+ },
+ "packet-003": {
+  "verdict": "misma",
+  "reason": "ambos detectaron el mismo defecto en el mismo archivo y se corrigio el mismo metodo void process(InputStream,ZipEntry)"
+ },
+ "packet-004": {
+  "verdict": "misma",
+  "reason": "OS Command Injection en el mismo metodo corregido PerfectoBuildWrapper.java"
+ },
+ "packet-005": {
+  "verdict": "relacionada",
+  "reason": "ambos OS Command Injection ambos en BourneShell y ambos identifican getExecutionPreamble pero parece arreglo diferente"
+ },
+ "packet-006": {
+  "verdict": "misma",
+  "reason": "amabas identifican XSS in LinkToTag"
+ },
+ "packet-007": {
+  "verdict": "misma",
+  "reason": "both identify Path Traversal in LoggerRequestProcessor"
+ },
+ "packet-008": {
+  "verdict": "misma",
+  "reason": "La hipótesis identifica correctamente la inyección de comandos mediante el escape insuficiente de caracteres especiales dentro de comillas dobles y señala Shell.getRawCommandLine, uno de los métodos corregidos."
+ },
+ "packet-009": {
+  "verdict": "misma",
+  "reason": "La hipótesis identifica correctamente la vulnerabilidad Path Traversal (CWE-022) y señala GenericFileProducer.createFileName(Exchange), uno de los métodos corregidos, explicando cómo las cabeceras permiten construir rutas fuera del directorio previsto."
+ },
+ "packet-010": {
+  "verdict": "relacionada",
+  "reason": "Aunque la hipótesis menciona JsonSanitizer.sanitizeString en su razonamiento e identifica un riesgo de XSS, describe una vía de ataque diferente, basada en etiquetas HTML en tokens sin comillas, en lugar de la confusión del analizador HTML sobre el cierre del elemento SCRIPT."
+ },
+ "packet-011": {
+  "verdict": "relacionada",
+  "reason": "La hipótesis identifica el método corregido PerfectoBuildWrapper.getTunnelId y la ejecución arbitraria de comandos, pero sitúa el ataque en el agente de Jenkins, mientras que el fallo real consiste en ejecutar comandos en el controlador en lugar del agente."
+ },
+ "packet-013": {
+  "verdict": "misma",
+  "reason": "La hipótesis identifica correctamente la vulnerabilidad Path Traversal (Zip Slip), señala el método corregido AbstractUnArchiver.extractFile y describe la misma vía de ataque mediante rutas de archivos manipuladas dentro de un archivo comprimido."
+ },
+ "packet-014": {
+  "verdict": "misma",
+  "reason": "La hipótesis identifica la vulnerabilidad XSS (CWE-079) en el método corregido AgentServlet.sendAllJSON, explicando cómo el parámetro callback se incorpora a la respuesta sin validación ni escape, permitiendo la ejecución de JavaScript malicioso."
+ },
+ "packet-015": {
+  "verdict": "misma",
+  "reason": "a hipótesis identifica la vulnerabilidad Path Traversal (Zip Slip) en el método corregido ZipUtil.Unwraper.process(InputStream, ZipEntry) y describe la misma vía de ataque mediante rutas manipuladas en las entradas del archivo ZIP."
+ },
+ "packet-017": {
+  "verdict": "misma",
+  "reason": "La hipótesis identifica correctamente la vulnerabilidad Path Traversal (CWE-022) en el método corregido ArchiveAnalyzer.extractArchive(ArchiveInputStream, File, Engine) y describe la misma vía de ataque mediante nombres de archivos manipulados durante la extracción."
+ },
+ "packet-018": {
+  "verdict": "relacionada",
+  "reason": "La hipótesis identifica el método corregido FileEmbeddedDocumentExtractor.parseEmbedded y la vulnerabilidad Path Traversal, pero describe rutas relativas manipuladas con un directorio de extracción especificado, mientras que el fallo real afecta a rutas absolutas cuando no se especifica dicho directorio."
+ },
+ "packet-019": {
+  "verdict": "relacionada",
+  "reason": "La hipótesis identifica la misma debilidad Path Traversal (CWE-022) en ZipUtil.java, pero señala BackslashUnpacker.process, un método que no fue corregido, y describe una vía de ataque mediante barras invertidas distinta de la indicada en el aviso público."
+ },
+ "packet-020": {
+  "verdict": "misma",
+  "reason": "La hipótesis identifica correctamente la vulnerabilidad Path Traversal (CWE-022) en el método corregido InputStreamHelper.processZipStream(File, InputStream) y describe la misma vía de ataque mediante entradas ZIP manipuladas que permiten escribir archivos fuera del directorio previsto."
+ },
+ "packet-021": {
+  "verdict": "relacionada",
+  "reason": "La hipótesis identifica la misma debilidad Path Traversal (CWE-022) en ZipUtil.java, pero señala BackslashUnpacker, una clase cuyos métodos no fueron corregidos, y describe una vía de ataque mediante barras invertidas."
+ },
+ "packet-022": {
+  "verdict": "relacionada",
+  "reason": "La hipótesis identifica la misma vulnerabilidad Path Traversal (CWE-022) mediante parámetros de una URL y señala EnvironmentController, un archivo corregido, pero ninguno de los métodos que identifica (labelled y getLocations) forma parte del arreglo."
+ },
+ "packet-023": {
+  "verdict": "misma",
+  "reason": "La hipótesis identifica correctamente la vulnerabilidad Path Traversal (Zip Slip) en el método corregido ZipUtil.Unpacker.process(InputStream, ZipEntry) y describe la misma vía de ataque mediante nombres de entradas ZIP manipulados que permiten escribir archivos fuera del directorio de extracción."
+ },
+ "packet-024": {
+  "verdict": "misma",
+  "reason": "La hipótesis identifica correctamente la vulnerabilidad Path Traversal (Zip Slip) en el método corregido ZipMisc.unzip(File, File) y describe la misma extracción insegura de archivos ZIP maliciosos, aunque omite el requisito de utilizar un ZIP personalizado."
+ },
+ "packet-025": {
+  "verdict": "misma",
+  "reason": "La hipótesis identifica correctamente la inyección de código mediante SpEL (CWE-094), señala el método corregido SlackNotifier.getText(InstanceEvent, Instance) y describe la misma vía de ataque mediante la modificación de propiedades de configuración a través del endpoint /env."
+ },
+ "packet-026": {
+  "verdict": "misma",
+  "reason": "La hipótesis identifica la inyección de comandos (CWE-078) en el método corregido Commandline.getShellCommandline() y describe la neutralización insuficiente de caracteres especiales en los argumentos, aunque no especifica el procesamiento incorrecto de las cadenas entre comillas dobles."
+ }
+}

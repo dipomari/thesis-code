@@ -1,0 +1,27 @@
+{
+  "status": "finished",
+  "at": "2026-11-26T17:29:05.139819+00:00",
+  "usage": {
+    "graph": {
+      "calls": 194,
+      "tokens": 741489,
+      "microusd": 252816,
+      "pending": 0
+    },
+    "review": {
+      "calls": 1731,
+      "tokens": 7974956,
+      "microusd": 1867437,
+      "pending": 0
+    },
+    "total": {
+      "calls": 1925,
+      "tokens": 8716445,
+      "microusd": 2120253,
+      "pending": 0
+    },
+    "started": 1795710728.127893,
+    "deadline": 1795797128.127893,
+    "overrun": false
+  }
+}

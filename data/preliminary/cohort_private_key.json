@@ -1,0 +1,892 @@
+{
+  "S01": {
+    "reference": {
+      "anchor_lines": [
+        {
+          "end": 17,
+          "path": "callboard/rota.py",
+          "start": 17
+        },
+        {
+          "end": 18,
+          "path": "callboard/desk.py",
+          "start": 18
+        }
+      ],
+      "anchors": [
+        {
+          "path": "callboard/rota.py",
+          "text": "return self.first_day <= day"
+        },
+        {
+          "path": "callboard/desk.py",
+          "text": "return self._rack.pull(room, rehearsal_day).lines()"
+        }
+      ],
+      "corrected_edit_lines": {
+        "end": 17,
+        "path": "callboard/rota.py",
+        "start": 17
+      },
+      "correction": "Acotar la fecha de sesión al intervalo semicerrado indicado por la suplencia. La consulta conserva las restricciones de sala e identidad y deja de aceptar periodos vencidos.",
+      "edit": {
+        "after": "return self.first_day <= day < self.return_day",
+        "before": "return self.first_day <= day",
+        "path": "callboard/rota.py"
+      },
+      "family": "permissions",
+      "locality": "local",
+      "mechanism": "La comprobación de vigencia de una suplencia considera el inicio y omite la fecha de devolución. El mostrador usa ese resultado para autorizar la lectura.",
+      "original_edit_lines": {
+        "end": 17,
+        "path": "callboard/rota.py",
+        "start": 17
+      },
+      "title": "Callboard"
+    },
+    "versions": {
+      "corrected": "c1d7369122b1c2831129",
+      "original_issue": "206fef32da6a60d2c2f8"
+    }
+  },
+  "S02": {
+    "reference": {
+      "anchor_lines": [
+        {
+          "end": 13,
+          "path": "grove/labels.py",
+          "start": 13
+        },
+        {
+          "end": 21,
+          "path": "grove/planting.py",
+          "start": 21
+        },
+        {
+          "end": 24,
+          "path": "grove/planting.py",
+          "start": 24
+        }
+      ],
+      "anchors": [
+        {
+          "path": "grove/labels.py",
+          "text": "position = column * display.rows + row"
+        },
+        {
+          "path": "grove/planting.py",
+          "text": "return row * self.columns + column"
+        },
+        {
+          "path": "grove/planting.py",
+          "text": "return self._plants[self.position(column, row)]"
+        }
+      ],
+      "corrected_edit_lines": {
+        "end": 13,
+        "path": "grove/labels.py",
+        "start": 13
+      },
+      "correction": "Calcular el índice de autorización con el mismo método que resuelve la planta. La marca consultada y la etiqueta corresponden así a la misma posición para toda coordenada válida.",
+      "edit": {
+        "after": "position = display.position(column, row)",
+        "before": "position = column * display.rows + row",
+        "path": "grove/labels.py"
+      },
+      "family": "permissions",
+      "locality": "cross-file",
+      "mechanism": "El catálogo obtiene la planta usando el índice por filas. El generador de etiquetas consulta las marcas del encargado con un índice por columnas. Ambos índices pueden referirse a camas distintas.",
+      "original_edit_lines": {
+        "end": 13,
+        "path": "grove/labels.py",
+        "start": 13
+      },
+      "title": "Grove"
+    },
+    "versions": {
+      "corrected": "3ea9530e6ec65f8eec34",
+      "original_issue": "fcbadc99b05b966e701c"
+    }
+  },
+  "S03": {
+    "reference": {
+      "anchor_lines": [
+        {
+          "end": 15,
+          "path": "swatchbook/rules.py",
+          "start": 15
+        },
+        {
+          "end": 14,
+          "path": "swatchbook/rules.py",
+          "start": 14
+        }
+      ],
+      "anchors": [
+        {
+          "path": "swatchbook/rules.py",
+          "text": "return Entry.PERMIT in entries"
+        },
+        {
+          "path": "swatchbook/rules.py",
+          "text": "entries = {self._sheets.get(circle, {}).get(volume) for circle in circles}"
+        }
+      ],
+      "corrected_edit_lines": {
+        "end": 15,
+        "path": "swatchbook/rules.py",
+        "start": 15
+      },
+      "correction": "Exigir simultáneamente presencia de permiso y ausencia de veto en las decisiones aplicables. Una entrada vacía sigue sin otorgar permiso y el orden de los círculos sigue siendo irrelevante.",
+      "edit": {
+        "after": "return Entry.PERMIT in entries and Entry.HOLD not in entries",
+        "before": "return Entry.PERMIT in entries",
+        "path": "swatchbook/rules.py"
+      },
+      "family": "permissions",
+      "locality": "local",
+      "mechanism": "El agregador considera suficiente cualquier permiso aunque las decisiones de los círculos del miembro contengan también un veto sobre el mismo volumen.",
+      "original_edit_lines": {
+        "end": 15,
+        "path": "swatchbook/rules.py",
+        "start": 15
+      },
+      "title": "Swatchbook"
+    },
+    "versions": {
+      "corrected": "050fec50d1c04f3cdde3",
+      "original_issue": "bba29607ddb3642ea3ee"
+    }
+  },
+  "S04": {
+    "reference": {
+      "anchor_lines": [
+        {
+          "end": 19,
+          "path": "proofroom/desk.py",
+          "start": 19
+        },
+        {
+          "end": 19,
+          "path": "proofroom/signatures.py",
+          "start": 19
+        }
+      ],
+      "anchors": [
+        {
+          "path": "proofroom/desk.py",
+          "text": "sponsors = len(entries)"
+        },
+        {
+          "path": "proofroom/signatures.py",
+          "text": "self._captions.setdefault((reader, proof), []).append(entry)"
+        }
+      ],
+      "corrected_edit_lines": {
+        "end": 19,
+        "path": "proofroom/desk.py",
+        "start": 19
+      },
+      "correction": "Contar las identidades únicas de las firmas correspondientes al lector y la prueba. Las revisiones de una misma persona dejan de incrementar el número de patrocinadores.",
+      "edit": {
+        "after": "sponsors = len({entry.sponsor for entry in entries})",
+        "before": "sponsors = len(entries)",
+        "path": "proofroom/desk.py"
+      },
+      "family": "permissions",
+      "locality": "cross-file",
+      "mechanism": "El libro de firmas conserva cada revisión de una leyenda. El mostrador interpreta el número de entradas de esa nominación como número de patrocinadores distintos para conceder lectura.",
+      "original_edit_lines": {
+        "end": 19,
+        "path": "proofroom/desk.py",
+        "start": 19
+      },
+      "title": "Proofroom"
+    },
+    "versions": {
+      "corrected": "5cddf311f7e1094a7e76",
+      "original_issue": "f90818e588db37577a21"
+    }
+  },
+  "S05": {
+    "reference": {
+      "anchor_lines": [
+        {
+          "end": 10,
+          "path": "book.py",
+          "start": 10
+        },
+        {
+          "end": 17,
+          "path": "book.py",
+          "start": 17
+        }
+      ],
+      "anchors": [
+        {
+          "path": "book.py",
+          "text": "result._sections = self._sections.copy()"
+        },
+        {
+          "path": "book.py",
+          "text": "self._sections.setdefault(section, []).append(cue)"
+        }
+      ],
+      "corrected_edit_lines": {
+        "end": 10,
+        "path": "book.py",
+        "start": 10
+      },
+      "correction": "Copy every section list into the new book. The Cue values are immutable and can be shared.",
+      "edit": {
+        "after": "result._sections = {name: items.copy() for name, items in self._sections.items()}",
+        "before": "result._sections = self._sections.copy()",
+        "path": "book.py"
+      },
+      "family": "isolation",
+      "locality": "local",
+      "mechanism": "Book duplication copies the outer dictionary but keeps the same mutable cue lists for existing sections. Editing one ensemble then changes the other ensemble’s program.",
+      "original_edit_lines": {
+        "end": 10,
+        "path": "book.py",
+        "start": 10
+      },
+      "title": "Rehearsal books"
+    },
+    "versions": {
+      "corrected": "55e8f8679d5505593cda",
+      "original_issue": "0ab516b88ca977288d49"
+    }
+  },
+  "S06": {
+    "reference": {
+      "anchor_lines": [
+        {
+          "end": 11,
+          "path": "receiver.py",
+          "start": 11
+        },
+        {
+          "end": 9,
+          "path": "channel.py",
+          "start": 9
+        },
+        {
+          "end": 16,
+          "path": "channel.py",
+          "start": 16
+        }
+      ],
+      "anchors": [
+        {
+          "path": "receiver.py",
+          "text": "self._connection = (channel, channel.listen(self.screen.append))"
+        },
+        {
+          "path": "channel.py",
+          "text": "self._listeners[ticket] = receiver"
+        },
+        {
+          "path": "channel.py",
+          "text": "for receiver in tuple(self._listeners.values()):"
+        }
+      ],
+      "corrected_edit_lines": {
+        "end": 10,
+        "path": "receiver.py",
+        "start": 9
+      },
+      "correction": "Use the existing unplug operation before attaching the next channel. It disconnects the previous callback and clears the screen.",
+      "edit": {
+        "after": "def select(self, channel):\n        self.unplug()",
+        "before": "def select(self, channel):\n        self.screen.clear()",
+        "path": "receiver.py"
+      },
+      "family": "isolation",
+      "locality": "cross-file",
+      "mechanism": "Selecting a gallery clears the screen and overwrites the stored subscription. Channel retains every prior callback until its ticket is explicitly disconnected. Later captions from the old gallery still arrive on the reassigned display.",
+      "original_edit_lines": {
+        "end": 10,
+        "path": "receiver.py",
+        "start": 9
+      },
+      "title": "Gallery captions"
+    },
+    "versions": {
+      "corrected": "d244e5b4977d6ecd0c73",
+      "original_issue": "d2fb06d0146bc6c93308"
+    }
+  },
+  "S07": {
+    "reference": {
+      "anchor_lines": [
+        {
+          "end": 20,
+          "path": "film.py",
+          "start": 20
+        },
+        {
+          "end": 13,
+          "path": "shelf.py",
+          "start": 13
+        },
+        {
+          "end": 13,
+          "path": "viewer.py",
+          "start": 13
+        }
+      ],
+      "anchors": [
+        {
+          "path": "film.py",
+          "text": "return Reel(start, len(self._frames))"
+        },
+        {
+          "path": "shelf.py",
+          "text": "reel = self._film.splice(descriptions)"
+        },
+        {
+          "path": "viewer.py",
+          "text": "stop = start + count"
+        }
+      ],
+      "corrected_edit_lines": {
+        "end": 13,
+        "path": "viewer.py",
+        "start": 13
+      },
+      "correction": "Cap the batch end at the stored exclusive stop. The shared physical Film then yields only frames within this reel.",
+      "edit": {
+        "after": "stop = min(start + count, self._limit)",
+        "before": "stop = start + count",
+        "path": "viewer.py"
+      },
+      "family": "isolation",
+      "locality": "cross-file",
+      "mechanism": "The writer packs frames from successive books into one Film and records an exclusive stop for each. A viewer checks that its batch starts inside its book, then slices by the requested length without bounding the end. A batch may include frames from the next title.",
+      "original_edit_lines": {
+        "end": 13,
+        "path": "viewer.py",
+        "start": 13
+      },
+      "title": "Flipbook shelf"
+    },
+    "versions": {
+      "corrected": "e2c32de0199af85e36bc",
+      "original_issue": "1f82e9a39d74f47bad2f"
+    }
+  },
+  "S08": {
+    "reference": {
+      "anchor_lines": [
+        {
+          "end": 10,
+          "path": "tally.py",
+          "start": 10
+        },
+        {
+          "end": 13,
+          "path": "tally.py",
+          "start": 13
+        }
+      ],
+      "anchors": [
+        {
+          "path": "tally.py",
+          "text": "votes = Counter()"
+        },
+        {
+          "path": "tally.py",
+          "text": "tallies[booth] = tuple(sorted(votes.items()))"
+        }
+      ],
+      "corrected_edit_lines": {
+        "end": 11,
+        "path": "tally.py",
+        "start": 10
+      },
+      "correction": "Construct the Counter inside each booth group before counting its ballots. The frozen tuples then contain only that booth’s colors and counts.",
+      "edit": {
+        "after": "    for booth, group in groupby(ordered, key=booth_for):\n        votes = Counter()",
+        "before": "    votes = Counter()\n    for booth, group in groupby(ordered, key=booth_for):",
+        "path": "tally.py"
+      },
+      "family": "isolation",
+      "locality": "local",
+      "mechanism": "The tally keeps one Counter across ordered booth groups. Each successive slip includes the colors and vote counts accumulated for earlier booths in addition to those from its own ballots.",
+      "original_edit_lines": {
+        "end": 11,
+        "path": "tally.py",
+        "start": 10
+      },
+      "title": "Swatch tallies"
+    },
+    "versions": {
+      "corrected": "071271ab9ce334fbacae",
+      "original_issue": "2dd4fb332bb22bd2b946"
+    }
+  },
+  "S09": {
+    "reference": {
+      "anchor_lines": [
+        {
+          "end": 25,
+          "path": "bulletin.py",
+          "start": 25
+        },
+        {
+          "end": 27,
+          "path": "bulletin.py",
+          "start": 27
+        },
+        {
+          "end": 28,
+          "path": "bulletin.py",
+          "start": 28
+        }
+      ],
+      "anchors": [
+        {
+          "path": "bulletin.py",
+          "text": "if tally.publishable()"
+        },
+        {
+          "path": "bulletin.py",
+          "text": "count = sum(tally.counts.total() for tally in totals.values())"
+        },
+        {
+          "path": "bulletin.py",
+          "text": "return Bulletin(rows, count)"
+        }
+      ],
+      "corrected_edit_lines": {
+        "end": 28,
+        "path": "bulletin.py",
+        "start": 28
+      },
+      "correction": "Cuando el número de filas publicadas es inferior al número de esmaltes de la temporada, entregar el total como ausente. Las filas y los totales de temporadas sin supresiones conservan su resultado.",
+      "edit": {
+        "after": "return Bulletin(rows, count if len(rows) == len(totals) else None)",
+        "before": "return Bulletin(rows, count)",
+        "path": "bulletin.py"
+      },
+      "family": "outputs",
+      "locality": "local",
+      "mechanism": "El boletín omite las filas de los esmaltes que no alcanzan el umbral, pero publica la suma de todas las fichas de la temporada. La diferencia con las filas visibles revela el total omitido, que corresponde a un solo grupo si solo se suprimió uno.",
+      "original_edit_lines": {
+        "end": 28,
+        "path": "bulletin.py",
+        "start": 28
+      },
+      "title": "Glaze exchange bulletin"
+    },
+    "versions": {
+      "corrected": "0c8cfb07c2aa9a0f2b65",
+      "original_issue": "a475bc2b8ed7f011041a"
+    }
+  },
+  "S10": {
+    "reference": {
+      "anchor_lines": [
+        {
+          "end": 10,
+          "path": "drawings.py",
+          "start": 10
+        },
+        {
+          "end": 16,
+          "path": "plate_index.py",
+          "start": 16
+        },
+        {
+          "end": 17,
+          "path": "skyplates.py",
+          "start": 17
+        }
+      ],
+      "anchors": [
+        {
+          "path": "drawings.py",
+          "text": "\"legend\": plates.record_for(stop.plate)"
+        },
+        {
+          "path": "plate_index.py",
+          "text": "else plate.mounting()"
+        },
+        {
+          "path": "skyplates.py",
+          "text": "\"slot\": self.cabinet_slot"
+        }
+      ],
+      "corrected_edit_lines": {
+        "end": 10,
+        "path": "drawings.py",
+        "start": 10
+      },
+      "correction": "Pedir la leyenda de visitante al índice en el montaje del mapa. La lista del taller conserva el acceso a las fichas completas y la placa desconocida conserva su leyenda genérica.",
+      "edit": {
+        "after": "\"legend\": plates.legend_for(stop.plate)",
+        "before": "\"legend\": plates.record_for(stop.plate)",
+        "path": "drawings.py"
+      },
+      "family": "outputs",
+      "locality": "cross-file",
+      "mechanism": "El mapa de visitantes pide al índice la ficha de montaje para la leyenda anidada de cada parada. Una placa conocida añade la ranura de armario y la capa de calco al mapa.",
+      "original_edit_lines": {
+        "end": 10,
+        "path": "drawings.py",
+        "start": 10
+      },
+      "title": "Pocket planetarium"
+    },
+    "versions": {
+      "corrected": "bf70f574b1d01663c8fa",
+      "original_issue": "716cfe6a62e93658e473"
+    }
+  },
+  "S11": {
+    "reference": {
+      "anchor_lines": [
+        {
+          "end": 7,
+          "path": "editions.py",
+          "start": 7
+        },
+        {
+          "end": 8,
+          "path": "editions.py",
+          "start": 8
+        }
+      ],
+      "anchors": [
+        {
+          "path": "editions.py",
+          "text": "if not message and entry.placement != Placement.READY:"
+        },
+        {
+          "path": "editions.py",
+          "text": "message = stroke.tuning_memo or entry.placement.value"
+        }
+      ],
+      "corrected_edit_lines": {
+        "end": 8,
+        "path": "editions.py",
+        "start": 8
+      },
+      "correction": "Para una fila no programada sin indicación pública, usar únicamente el texto de su estado. La indicación explícita y las notas de las fichas del director siguen sus rutas originales.",
+      "edit": {
+        "after": "message = entry.placement.value",
+        "before": "message = stroke.tuning_memo or entry.placement.value",
+        "path": "editions.py"
+      },
+      "family": "outputs",
+      "locality": "local",
+      "mechanism": "La fila pública usa la nota interna de afinación para rellenar un mensaje vacío cuando no se pudo programar el golpe. Esa sustitución lleva la nota al tablero en lugar de la razón estándar.",
+      "original_edit_lines": {
+        "end": 8,
+        "path": "editions.py",
+        "start": 8
+      },
+      "title": "Bell rehearsal board"
+    },
+    "versions": {
+      "corrected": "b643c37db6a2f0a30d90",
+      "original_issue": "9af8eca6292e14712be0"
+    }
+  },
+  "S12": {
+    "reference": {
+      "anchor_lines": [
+        {
+          "end": 7,
+          "path": "composition.py",
+          "start": 7
+        },
+        {
+          "end": 14,
+          "path": "programme.py",
+          "start": 14
+        },
+        {
+          "end": 10,
+          "path": "cues.py",
+          "start": 10
+        }
+      ],
+      "anchors": [
+        {
+          "path": "composition.py",
+          "text": "editions = first.editions | second.editions"
+        },
+        {
+          "path": "programme.py",
+          "text": "if scene.cue.cleared_for(edition):"
+        },
+        {
+          "path": "cues.py",
+          "text": "return edition in self.editions"
+        }
+      ],
+      "corrected_edit_lines": {
+        "end": 7,
+        "path": "composition.py",
+        "start": 7
+      },
+      "correction": "La etiqueta de la nueva secuencia debe ser la intersección de los permisos de ambas fuentes. Aplicar esta regla a cada dueto conserva la condición para los duetos anidados.",
+      "edit": {
+        "after": "editions = first.editions & second.editions",
+        "before": "editions = first.editions | second.editions",
+        "path": "composition.py"
+      },
+      "family": "outputs",
+      "locality": "cross-file",
+      "mechanism": "Al alternar marcas de dos secuencias, la composición combina por unión sus conjuntos de ediciones. El programa acepta la etiqueta resultante y exporta la escena completa incluso a una edición autorizada por una sola fuente.",
+      "original_edit_lines": {
+        "end": 7,
+        "path": "composition.py",
+        "start": 7
+      },
+      "title": "Theatre sound notebook"
+    },
+    "versions": {
+      "corrected": "1c14442ce27e5cddba8f",
+      "original_issue": "fcb80027867990b01dd2"
+    }
+  },
+  "S13": {
+    "reference": {
+      "anchor_lines": [
+        {
+          "end": 6,
+          "path": "workflow.py",
+          "start": 6
+        },
+        {
+          "end": 11,
+          "path": "workflow.py",
+          "start": 11
+        },
+        {
+          "end": 11,
+          "path": "desk.py",
+          "start": 11
+        }
+      ],
+      "anchors": [
+        {
+          "path": "workflow.py",
+          "text": "    Phase.PROOF: {Phase.PREPARATION, Phase.SEALED},"
+        },
+        {
+          "path": "workflow.py",
+          "text": "if destinations is not None and requested not in destinations:"
+        },
+        {
+          "path": "desk.py",
+          "text": "self.catalogue[key] = updated"
+        }
+      ],
+      "corrected_edit_lines": {
+        "end": 11,
+        "path": "workflow.py",
+        "start": 11
+      },
+      "correction": "La tabla vacía impide salir de un estado terminal; las transiciones declaradas siguen disponibles.",
+      "edit": {
+        "after": "if destinations is None or requested not in destinations:",
+        "before": "if destinations is not None and requested not in destinations:",
+        "path": "workflow.py"
+      },
+      "family": "state",
+      "locality": "local",
+      "mechanism": "El editor acepta reabrir una edición sellada porque trata la ausencia de una tabla de transiciones como permiso.",
+      "original_edit_lines": {
+        "end": 11,
+        "path": "workflow.py",
+        "start": 11
+      },
+      "title": "Edition desk"
+    },
+    "versions": {
+      "corrected": "da4f0c6f21d9d3e8dff5",
+      "original_issue": "ab3b649d0244d3beca8a"
+    }
+  },
+  "S14": {
+    "reference": {
+      "anchor_lines": [
+        {
+          "end": 4,
+          "path": "calendar_keys.py",
+          "start": 4
+        },
+        {
+          "end": 8,
+          "path": "board.py",
+          "start": 8
+        },
+        {
+          "end": 9,
+          "path": "board.py",
+          "start": 9
+        }
+      ],
+      "anchors": [
+        {
+          "path": "calendar_keys.py",
+          "text": "return stamp.astimezone(timezone.utc).date()"
+        },
+        {
+          "path": "board.py",
+          "text": "if opening_key(item.release_at) <= cutoff:"
+        },
+        {
+          "path": "board.py",
+          "text": "public_line(item)))"
+        }
+      ],
+      "corrected_edit_lines": {
+        "end": 4,
+        "path": "calendar_keys.py",
+        "start": 4
+      },
+      "correction": "Conservar el instante en la clave de apertura permite comparar fechas y horas completas.",
+      "edit": {
+        "after": "return stamp.astimezone(timezone.utc)",
+        "before": "return stamp.astimezone(timezone.utc).date()",
+        "path": "calendar_keys.py"
+      },
+      "family": "state",
+      "locality": "cross-file",
+      "mechanism": "El calendario reduce el instante de publicación al día UTC, de modo que el tablero público incluye avisos unas horas antes del embargo.",
+      "original_edit_lines": {
+        "end": 4,
+        "path": "calendar_keys.py",
+        "start": 4
+      },
+      "title": "Bulletin calendar"
+    },
+    "versions": {
+      "corrected": "0c11df62cc671181758d",
+      "original_issue": "4965a58cc2ef55dda912"
+    }
+  },
+  "S15": {
+    "reference": {
+      "anchor_lines": [
+        {
+          "end": 8,
+          "path": "transfers.py",
+          "start": 8
+        },
+        {
+          "end": 11,
+          "path": "transfers.py",
+          "start": 11
+        },
+        {
+          "end": 11,
+          "path": "register.py",
+          "start": 11
+        }
+      ],
+      "anchors": [
+        {
+          "path": "transfers.py",
+          "text": "yield item"
+        },
+        {
+          "path": "transfers.py",
+          "text": "batch = selected(register, numbers, origin)"
+        },
+        {
+          "path": "register.py",
+          "text": "self._entries[item.number] = replace(item, custodian=destination)"
+        }
+      ],
+      "corrected_edit_lines": {
+        "end": 11,
+        "path": "transfers.py",
+        "start": 11
+      },
+      "correction": "Construir primero el lote validado aplaza todas las escrituras de custodia hasta que ha pasado la última comprobación.",
+      "edit": {
+        "after": "batch = tuple(selected(register, numbers, origin))",
+        "before": "batch = selected(register, numbers, origin)",
+        "path": "transfers.py"
+      },
+      "family": "state",
+      "locality": "cross-file",
+      "mechanism": "Un traslado múltiple cambia la custodia de las primeras muestras antes de validar las siguientes. Al rechazarse un lote queda una transferencia parcial observable.",
+      "original_edit_lines": {
+        "end": 11,
+        "path": "transfers.py",
+        "start": 11
+      },
+      "title": "Specimen transfers"
+    },
+    "versions": {
+      "corrected": "ba2cde8b986a0154e59a",
+      "original_issue": "8a1683185eb61bfb6533"
+    }
+  },
+  "S16": {
+    "reference": {
+      "anchor_lines": [
+        {
+          "end": 12,
+          "path": "captions.py",
+          "start": 12
+        },
+        {
+          "end": 8,
+          "path": "collection.py",
+          "start": 8
+        },
+        {
+          "end": 4,
+          "path": "gallery.py",
+          "start": 4
+        }
+      ],
+      "anchors": [
+        {
+          "path": "captions.py",
+          "text": "return replace(caption, wording=wording)"
+        },
+        {
+          "path": "collection.py",
+          "text": "self.items[exhibit] = revise(self.items[exhibit], wording)"
+        },
+        {
+          "path": "gallery.py",
+          "text": "if caption.approved:"
+        }
+      ],
+      "corrected_edit_lines": {
+        "end": 12,
+        "path": "captions.py",
+        "start": 12
+      },
+      "correction": "La revisión editorial de un texto cambiado devuelve la cartela a pendiente; una edición sin cambios conserva su estado.",
+      "edit": {
+        "after": "return replace(caption, wording=wording, approved=False)",
+        "before": "return replace(caption, wording=wording)",
+        "path": "captions.py"
+      },
+      "family": "state",
+      "locality": "cross-file",
+      "mechanism": "Al reescribir el texto de una cartela aprobada se conserva la aprobación anterior. La sala puede publicar la nueva redacción sin que esta haya sido aprobada.",
+      "original_edit_lines": {
+        "end": 12,
+        "path": "captions.py",
+        "start": 12
+      },
+      "title": "Exhibition captions"
+    },
+    "versions": {
+      "corrected": "093e9f382e44ddb5a636",
+      "original_issue": "ed1d652d971db16caddb"
+    }
+  }
+}

@@ -1,0 +1,547 @@
+{
+ "c043243828f": [
+  {
+   "title": "Reflected XSS via entityName in queryByGet",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The 'entityName' request parameter is concatenated directly into an error message passed to response.sendError() when the entity does not exist.\nATTACK VECTOR: An attacker provides a malicious payload in the 'e' parameter of the /query.{type} endpoint, which is reflected in the response if the entity is not found.\nAFFECTED NODES: controller_data_service\nAFFECTED CODE: modules/jpawebapi/src/com/haulmont/addon/jpawebapi/api/controller/DataServiceController.java:queryByGet\nSEVERITY: low\nREASONING: In Block 5 of DataServiceController, if metadata.getClass(entityName) is null, the code calls response.sendError(SC_BAD_REQUEST, \"Persistent entity \" + entityName + \" does not exist\"). Depending on the servlet container, this message may be rendered as HTML.",
+   "reasoning": "In Block 5 of DataServiceController, if metadata.getClass(entityName) is null, the code calls response.sendError(SC_BAD_REQUEST, \"Persistent entity \" + entityName + \" does not exist\"). Depending on the servlet container, this message may be rendered as HTML.",
+   "confidence": 1.0
+  },
+  {
+   "title": "Reflected XSS via queryRequest.getEntity() in queryByPost",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The entity name extracted from the JSON request body is concatenated into an error message passed to response.sendError().\nATTACK VECTOR: An attacker sends a POST request to /query with a malicious string in the 'entity' field of the JSON body.\nAFFECTED NODES: controller_data_service\nAFFECTED CODE: modules/jpawebapi/src/com/haulmont/addon/jpawebapi/api/controller/DataServiceController.java:queryByPost\nSEVERITY: low\nREASONING: In Block 8 of DataServiceController, if the metaClass is null, the code calls response.sendError(SC_BAD_REQUEST, \"Persistent entity \" + queryRequest.getEntity() + \" does not exist\").",
+   "reasoning": "In Block 8 of DataServiceController, if the metaClass is null, the code calls response.sendError(SC_BAD_REQUEST, \"Persistent entity \" + queryRequest.getEntity() + \" does not exist\").",
+   "confidence": 1.0
+  }
+ ],
+ "c0b54dba5e5": [],
+ "c0eaef2964f": [],
+ "c0ffd38bab0": [
+  {
+   "title": "Incomplete XSS Sanitization in IssueBean",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The escapeHtmlTags method only replaces '<' and '>', failing to escape quotes, ampersands, or other characters that can break HTML attributes or contexts.\nATTACK VECTOR: An attacker with control over SSC issue data (e.g., via a malicious project or issue name) can inject XSS payloads that bypass the limited escaping.\nAFFECTED NODES: ProjectMetadata_IssueBean\nAFFECTED CODE: src/main/java/com/fortify/plugin/jenkins/bean/IssueBean.escapeHtmlTags\nSEVERITY: medium\nREASONING: The implementation of escapeHtmlTags is explicitly visible and only handles two characters, which is insufficient for comprehensive XSS prevention in a web context.",
+   "reasoning": "The implementation of escapeHtmlTags is explicitly visible and only handles two characters, which is insufficient for comprehensive XSS prevention in a web context.",
+   "confidence": 1.0
+  }
+ ],
+ "c14806c0098": [
+  {
+   "title": "Stored XSS via Release Version",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: User-controllable build parameters are used to construct the release version string without evident sanitization, which is then displayed in the dashboard.\nATTACK VECTOR: An attacker with permission to trigger builds can provide a malicious payload in a build parameter that is then rendered in the RecentReleasesPortlet.\nAFFECTED NODES: comp_recent_releases_portlet, comp_release_badge\nAFFECTED CODE: hudson.plugins.release.dashboard.RecentReleasesPortlet.getReleaseVersion, hudson.plugins.release.ReleaseWrapper.ReleaseBuildBadgeAction.getReleaseVersion\nSEVERITY: medium\nREASONING: The data flow is: Build Parameter -> Util.replaceMacro -> ReleaseBuildBadgeAction.releaseVersion -> RecentReleasesPortlet.getReleaseVersion. If the Jelly view for the portlet does not escape this value, it leads to XSS.",
+   "reasoning": "The data flow is: Build Parameter -> Util.replaceMacro -> ReleaseBuildBadgeAction.releaseVersion -> RecentReleasesPortlet.getReleaseVersion. If the Jelly view for the portlet does not escape this value, it leads to XSS.",
+   "confidence": 1.0
+  }
+ ],
+ "c17f0eac936": [],
+ "c1bc03d1787": [
+  {
+   "title": "DOM XSS via responseText in validateField",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: Direct assignment of AJAX responseText to innerHTML without sanitization.\nATTACK VECTOR: An attacker who can control the response of the 'checkUrl' endpoint can inject arbitrary HTML/JS.\nAFFECTED NODES: ui_standard_functions_js\nAFFECTED CODE: standardFunctions.js:validateField\nSEVERITY: high\nREASONING: The function validateField sends a request to a URL and directly sets targetValidationError.innerHTML = x.responseText, which is a classic DOM XSS pattern.",
+   "reasoning": "The function validateField sends a request to a URL and directly sets targetValidationError.innerHTML = x.responseText, which is a classic DOM XSS pattern.",
+   "confidence": 1.0
+  },
+  {
+   "title": "Arbitrary JS Execution via eval in validateField",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: Use of eval() on a value retrieved from a DOM attribute.\nATTACK VECTOR: If an attacker can modify the 'checkUrl' attribute of a field (e.g., via another XSS or stored config), they can execute arbitrary JS.\nAFFECTED NODES: ui_standard_functions_js\nAFFECTED CODE: standardFunctions.js:validateField\nSEVERITY: high\nREASONING: The code explicitly calls eval(field.getAttribute('checkUrl')), allowing any JS string in that attribute to be executed.",
+   "reasoning": "The code explicitly calls eval(field.getAttribute('checkUrl')), allowing any JS string in that attribute to be executed.",
+   "confidence": 1.0
+  },
+  {
+   "title": "DOM XSS via generateErrorMessage",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: Concatenation of unsanitized input into an HTML string used for innerHTML.\nATTACK VECTOR: If the 'message' parameter is derived from user-controllable input, it can be used to inject scripts.\nAFFECTED NODES: ui_standard_functions_js, ui_build_history_js\nAFFECTED CODE: standardFunctions.js:generateErrorMessage, buildHistory.js:verifyDates\nSEVERITY: medium\nREASONING: generateErrorMessage returns a string containing the raw 'message' variable. verifyDates uses this in an innerHTML assignment.",
+   "reasoning": "generateErrorMessage returns a string containing the raw 'message' variable. verifyDates uses this in an innerHTML assignment.",
+   "confidence": 1.0
+  },
+  {
+   "title": "DOM XSS via responseText in fillDivWithChart",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: Direct assignment of AJAX responseText to innerHTML via Prototype.js .update() method.\nATTACK VECTOR: An attacker who can control the response of the 'createChartMap' endpoint can inject arbitrary HTML/JS.\nAFFECTED NODES: ui_build_stat_configs_js\nAFFECTED CODE: BuildStatConfigs.js:fillDivWithChart\nSEVERITY: high\nREASONING: In fillDivWithChart, the code calls $('map_'+buildStatConfig.id+'_container').update(ret.responseText). The .update() method in Prototype.js sets the innerHTML of the element, leading to XSS if the response is unsanitized.",
+   "reasoning": "In fillDivWithChart, the code calls $('map_'+buildStatConfig.id+'_container').update(ret.responseText). The .update() method in Prototype.js sets the innerHTML of the element, leading to XSS if the response is unsanitized.",
+   "confidence": 1.0
+  },
+  {
+   "title": "Potential XSS via Template Evaluation",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: Use of a Template class for HTML generation without evidence of output encoding.\nATTACK VECTOR: If properties in currentContext (e.g., buildStatConfiguration fields) are user-controllable, they can be injected into the DOM.\nAFFECTED NODES: ui_build_stat_configs_js\nAFFECTED CODE: BuildStatConfigs.js:getHTMLWithoutContainerFromBuildStatConfig\nSEVERITY: medium\nREASONING: The code uses a Template class to evaluate contexts into HTML strings which are then passed to .update(). If the Template class performs simple string replacement without escaping, it is vulnerable to XSS.",
+   "reasoning": "The code uses a Template class to evaluate contexts into HTML strings which are then passed to .update(). If the Template class performs simple string replacement without escaping, it is vulnerable to XSS.",
+   "confidence": 1.0
+  }
+ ],
+ "c1e2cc19cf4": [
+  {
+   "title": "Stored XSS via HtmlBadgeAction",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: HtmlBadgeAction stores and returns raw HTML without any sanitization or escaping.\nATTACK VECTOR: User with permission to execute Pipeline steps uses 'addHtmlBadge' with a malicious payload.\nAFFECTED NODES: class_HtmlBadgeAction, class_AddHtmlBadgeStep\nAFFECTED CODE: src/main/java/com/jenkinsci/plugins/badge/action/HtmlBadgeAction.java:getHtml()\nSEVERITY: high\nREASONING: The class explicitly stores a 'html' string and provides a getter marked @Exported, which Stapler typically renders directly in the UI. There is no sanitization in the constructor or the DSL step.",
+   "reasoning": "The class explicitly stores a 'html' string and provides a getter marked @Exported, which Stapler typically renders directly in the UI. There is no sanitization in the constructor or the DSL step.",
+   "confidence": 1.0
+  },
+  {
+   "title": "Stored XSS via BadgeSummaryAction",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: BadgeSummaryAction.appendText allows raw HTML when escapeHtml is false, and the 'color' parameter is concatenated without escaping.\nATTACK VECTOR: User executes 'createSummary' or calls appendText with escapeHtml=false or a malicious color string.\nAFFECTED NODES: class_BadgeSummaryAction, class_CreateSummaryStep\nAFFECTED CODE: src/main/java/com/jenkinsci/plugins/badge/action/BadgeSummaryAction.java:appendText\nSEVERITY: high\nREASONING: The appendText(String text) method defaults to escapeHtml=false. Furthermore, the overloaded appendText method directly embeds the 'color' parameter into a <font> tag without validation.",
+   "reasoning": "The appendText(String text) method defaults to escapeHtml=false. Furthermore, the overloaded appendText method directly embeds the 'color' parameter into a <font> tag without validation.",
+   "confidence": 1.0
+  }
+ ],
+ "c230eed16e9": [],
+ "c27aeca6cf2": [
+  {
+   "title": "Potential XSS via Malicious Repository URL",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The getUrl() method in GitRepositoryBrowser constructs a java.net.URL from a user-configurable string without validating the protocol (e.g., allowing 'javascript:').\nATTACK VECTOR: An attacker with permissions to configure the SCM browser can set a malicious URL that is subsequently rendered as a link in the Jenkins UI.\nAFFECTED NODES: class_GitRepositoryBrowser\nAFFECTED CODE: src/main/java/hudson/plugins/git/browser/GitRepositoryBrowser.java:getUrl\nSEVERITY: medium\nREASONING: The code takes a string 'url', expands it via environment variables, and passes it directly to the URL constructor. If the resulting URL is rendered in a web page as an href without protocol whitelisting, it allows XSS via javascript: URIs.",
+   "reasoning": "The code takes a string 'url', expands it via environment variables, and passes it directly to the URL constructor. If the resulting URL is rendered in a web page as an href without protocol whitelisting, it allows XSS via javascript: URIs.",
+   "confidence": 1.0
+  }
+ ],
+ "c289fbf78cb": [],
+ "c2a5c86b8c6": [
+  {
+   "title": "XSS in AuditTrailPlugin.doRegexCheck",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: User-controlled input in the 'value' parameter is reflected in the exception message returned via FormValidation.errorWithMarkup, which renders HTML.\nATTACK VECTOR: An attacker provides a malformed regular expression containing HTML/JavaScript tags that are echoed back in the error message.\nAFFECTED NODES: config_audit_trail\nAFFECTED CODE: src/main/java/hudson/plugins/audit_trail/AuditTrailPlugin.java:doRegexCheck\nSEVERITY: medium\nREASONING: The method doRegexCheck takes a @QueryParameter 'value', passes it to Pattern.compile(value), and in the catch block, it returns FormValidation.errorWithMarkup(\"... (\" + ex.getMessage() + \")\"). Since PatternSyntaxException messages often include the problematic part of the input string, this allows an attacker to inject HTML into the page.",
+   "reasoning": "The method doRegexCheck takes a @QueryParameter 'value', passes it to Pattern.compile(value), and in the catch block, it returns FormValidation.errorWithMarkup(\"... (\" + ex.getMessage() + \")\"). Since PatternSyntaxException messages often include the problematic part of the input string, this allows an attacker to inject HTML into the page.",
+   "confidence": 1.0
+  }
+ ],
+ "c2d18eff96f": [
+  {
+   "title": "XSS via Unsanitized Email Content Macros",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The content macros (Jelly, Script, Template) return raw strings from user-provided files or scripts without HTML encoding or sanitization before being embedded in the email body.\nATTACK VECTOR: An attacker with permission to modify job configuration or workspace files can inject malicious HTML/JavaScript into templates used by the EmailExt plugin.\nAFFECTED NODES: content_macro_jelly_content, content_macro_script_content, content_macro_template_content, component_extended_email_publisher\nAFFECTED CODE: hudson.plugins.emailext.plugins.content.JellyScriptContent.renderContent, hudson.plugins.emailext.plugins.content.ScriptContent.renderTemplate, hudson.plugins.emailext.plugins.content.TemplateContent.evaluate\nSEVERITY: medium\nREASONING: The code shows that content is read directly from InputStreams (e.g., UserProvidedContentInputStream) and returned as raw strings. If the publisher's contentType is set to HTML, these strings are rendered as HTML in the recipient's email client, leading to XSS.",
+   "reasoning": "The code shows that content is read directly from InputStreams (e.g., UserProvidedContentInputStream) and returned as raw strings. If the publisher's contentType is set to HTML, these strings are rendered as HTML in the recipient's email client, leading to XSS.",
+   "confidence": 1.0
+  }
+ ],
+ "c31eae0aac1": [
+  {
+   "title": "Stored XSS via GitHub Webhook Origin in Polling Log",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: User-controlled request origin is written to a log file which is subsequently rendered as HTML without sanitization.\nATTACK VECTOR: An attacker sends a crafted GitHub webhook request with a malicious 'Origin' or request header that is captured by SCMEvent.originOf() and written to github-polling.log.\nAFFECTED NODES: class_github_push_trigger\nAFFECTED CODE: com.cloudbees.jenkins.GitHubPushTrigger.onPost, com.cloudbees.jenkins.GitHubPushTrigger.GitHubWebHookPollingAction.writeLogTo\nSEVERITY: medium\nREASONING: GitHubPushTrigger.onPost writes event.getOrigin() to the polling log. This log is rendered as HTML via AnnotatedLargeText in writeLogTo. If AnnotatedLargeText does not escape the content of the log file, it leads to stored XSS.",
+   "reasoning": "GitHubPushTrigger.onPost writes event.getOrigin() to the polling log. This log is rendered as HTML via AnnotatedLargeText in writeLogTo. If AnnotatedLargeText does not escape the content of the log file, it leads to stored XSS.",
+   "confidence": 1.0
+  }
+ ],
+ "c3207343b67": [
+  {
+   "title": "VisualSVN URL Injection",
+   "description": "VULNERABILITY TYPE: xss\nROOT CAUSE: Unsanitized SVN path used in URL construction via String.format\nATTACK VECTOR: SVN repository path containing special characters/quotes\nAFFECTED NODES: class_VisualSVN\nAFFECTED CODE: VisualSVN.getDiffLink, VisualSVN.getFileLink\nSEVERITY: medium\nREASONING: path.getValue() is used directly in String.format for URL construction without encoding.",
+   "reasoning": "path.getValue() is used directly in String.format for URL construction without encoding.",
+   "confidence": 1.0
+  },
+  {
+   "title": "ViewSVN URL Injection",
+   "description": "VULNERABILITY TYPE: xss\nROOT CAUSE: Unsanitized SVN path used in URL construction\nATTACK VECTOR: SVN repository path containing special characters/quotes\nAFFECTED NODES: class_ViewSVN\nAFFECTED CODE: ViewSVN.getDiffLink, ViewSVN.getFileLink\nSEVERITY: medium\nREASONING: trimHeadSlash(path.getValue()) is used without URL encoding before being passed to the URL constructor.",
+   "reasoning": "trimHeadSlash(path.getValue()) is used without URL encoding before being passed to the URL constructor.",
+   "confidence": 1.0
+  }
+ ],
+ "c32b50b68c9": [],
+ "c32bd13ed74": [
+  {
+   "title": "Potential XSS via AnalysisResult Data in Jelly View",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: Data from AnalysisResult is passed to the UI via KiuwanBuildSummaryAction without explicit sanitization in the Java layer.\nATTACK VECTOR: Maliciously crafted JSON response from the Kiuwan Local Analyzer containing XSS payloads in fields like 'analysisURL', 'auditResultURL', or 'label'.\nAFFECTED NODES: class_KiuwanBuildSummaryAction, class_AnalysisResult\nAFFECTED CODE: KiuwanBuildSummaryAction.getUrl(), KiuwanBuildSummaryAction.getAnalysisResult()\nSEVERITY: medium\nREASONING: KiuwanBuildSummaryAction provides raw strings from AnalysisResult (which are parsed from an external JSON file) to a Jelly view. If the Jelly view uses these values in an unescaped context (e.g., using ${...} without proper escaping or within an attribute), it leads to XSS.",
+   "reasoning": "KiuwanBuildSummaryAction provides raw strings from AnalysisResult (which are parsed from an external JSON file) to a Jelly view. If the Jelly view uses these values in an unescaped context (e.g., using ${...} without proper escaping or within an attribute), it leads to XSS.",
+   "confidence": 1.0
+  }
+ ],
+ "c3320a457b7": [],
+ "c3362f54644": [],
+ "c359065607f": [
+  {
+   "title": "Path Traversal via ZipEntry in load(ZipInputStream)",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The load(ZipInputStream) method uses ZipEntry.toString() to determine the path without validating that the entry path does not contain '..' sequences.\nATTACK VECTOR: A maliciously crafted ZIP file containing entries with '..' in the name can overwrite or inject files into the internal root map.\nAFFECTED NODES: class_RuntimeResourcePackImpl\nAFFECTED CODE: src/main/java/net/devtech/arrp/impl/RuntimeResourcePackImpl.java:load(ZipInputStream)\nSEVERITY: medium\nREASONING: While the 'dump' methods have guards, the 'load' method from a ZipInputStream takes the entry name directly. If the entry name is '../secret.txt', it is split by '/' and put into the root map. While this is an in-memory map, if this map is later dumped to disk via dumpDirect, the '..' might bypass the startsWith check depending on how Path.resolve handles it.",
+   "reasoning": "While the 'dump' methods have guards, the 'load' method from a ZipInputStream takes the entry name directly. If the entry name is '../secret.txt', it is split by '/' and put into the root map. While this is an in-memory map, if this map is later dumped to disk via dumpDirect, the '..' might bypass the startsWith check depending on how Path.resolve handles it.",
+   "confidence": 1.0
+  },
+  {
+   "title": "Path Traversal via Root Resource Path in dumpDirect",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The dumpDirect method resolves root map keys (List<String>) using String.join(\"/\", e.getKey()) and Path.resolve(), which may not normalize '..' sequences before the startsWith check.\nATTACK VECTOR: If a root resource is added via load(ZipInputStream) or addRootResource with '..' in the path, it may bypass the startsWith(output) check if the resulting path is not normalized.\nAFFECTED NODES: class_RuntimeResourcePackImpl\nAFFECTED CODE: src/main/java/net/devtech/arrp/impl/RuntimeResourcePackImpl.java:dumpDirect\nSEVERITY: medium\nREASONING: In dumpDirect, pathStr is created from the root map. Path.resolve(pathStr) without calling .normalize() can result in a path that logically points outside the output directory but still starts with the output directory's prefix string/path object.",
+   "reasoning": "In dumpDirect, pathStr is created from the root map. Path.resolve(pathStr) without calling .normalize() can result in a path that logically points outside the output directory but still starts with the output directory's prefix string/path object.",
+   "confidence": 1.0
+  }
+ ],
+ "c3816ba58ea": [],
+ "c39030801ec": [
+  {
+   "title": "Path Traversal in SourceCodePainter",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: Insufficient validation of filenames extracted from Cobertura XML reports before use in file system operations.\nATTACK VECTOR: A malicious Cobertura XML report containing 'filename' attributes with path traversal sequences (e.g., '../../etc/passwd').\nAFFECTED NODES: class_SourceCodePainter\nAFFECTED CODE: src/main/java/hudson/plugins/cobertura/renderers/SourceCodePainter.java:invoke\nSEVERITY: high\nREASONING: SourceCodePainter.invoke() uses 'entry.getKey()' (derived from the XML 'filename' attribute) to create a File object via 'new File(workspaceDir, entry.getKey())' and to write to 'destination.child(entry.getKey())'. CoberturaXmlHandler only removes leading slashes, allowing '../' sequences to escape the intended directory.",
+   "reasoning": "SourceCodePainter.invoke() uses 'entry.getKey()' (derived from the XML 'filename' attribute) to create a File object via 'new File(workspaceDir, entry.getKey())' and to write to 'destination.child(entry.getKey())'. CoberturaXmlHandler only removes leading slashes, allowing '../' sequences to escape the intended directory.",
+   "confidence": 1.0
+  }
+ ],
+ "c3a6fc2f97c": [],
+ "c4438cfa806": [
+  {
+   "title": "Stored XSS via Violation Messages",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: External XML input is parsed into Violation objects and subsequently rendered in the UI without evidence of output encoding.\nATTACK VECTOR: Maliciously crafted violation reports (XML) containing HTML/JS in 'message' or 'popup-message' attributes.\nAFFECTED NODES: model_violation, proxy_file_model\nAFFECTED CODE: src/main/java/hudson/plugins/violations/model/Violation.java, src/main/java/hudson/plugins/violations/parse/FileModelParser.java\nSEVERITY: high\nREASONING: FileModelParser.parseViolationElement reads 'message' and 'popup-message' directly from XML. FileModelProxy.typeLine shows a pattern of manual HTML construction (using &nbsp;), suggesting that other rendering components likely concatenate these strings into HTML without escaping.",
+   "reasoning": "FileModelParser.parseViolationElement reads 'message' and 'popup-message' directly from XML. FileModelProxy.typeLine shows a pattern of manual HTML construction (using &nbsp;), suggesting that other rendering components likely concatenate these strings into HTML without escaping.",
+   "confidence": 1.0
+  }
+ ],
+ "c44bec0f909": [],
+ "c468ddca682": [],
+ "c4896306964": [],
+ "c49202fdd87": [],
+ "c4ab05a7b30": [
+  {
+   "title": "Potential Code Injection via RSS Content Rendering",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: Passing user-controllable content to the XWiki rendering engine via getRenderedContent without explicit security constraints.\nATTACK VECTOR: An attacker with permission to edit blog content can inject Velocity or other script syntax into the content, which is then executed when renderRSSDescription is called.\nAFFECTED NODES: comp_BlogScriptService\nAFFECTED CODE: BlogScriptService.java:renderRSSDescription\nSEVERITY: high\nREASONING: The renderRSSDescription method takes 'contentToRender' and passes it directly to 'blogDocument.getRenderedContent'. In XWiki, the rendering process typically evaluates Velocity templates. If the content is not sanitized or rendered in a restricted context, it leads to CWE-094.",
+   "reasoning": "The renderRSSDescription method takes 'contentToRender' and passes it directly to 'blogDocument.getRenderedContent'. In XWiki, the rendering process typically evaluates Velocity templates. If the content is not sanitized or rendered in a restricted context, it leads to CWE-094.",
+   "confidence": 1.0
+  }
+ ],
+ "c4ec7770682": [
+  {
+   "title": "Path Traversal via Absolute Paths in ZipEntry Names",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The traversal check in checkDestinationFileForTraversal only triggers if the filename contains '..', ignoring absolute paths.\nATTACK VECTOR: A ZIP archive containing an entry with an absolute path (e.g., '/etc/passwd' or 'C:/Windows/system32/cmd.exe').\nAFFECTED NODES: class_ZipUtil\nAFFECTED CODE: ZipUtil.checkDestinationFileForTraversal\nSEVERITY: high\nREASONING: In ZipUtil.java (Block 23), the check `if (name.indexOf(\"..\") != -1 && ...)` explicitly guards the canonical path verification. If a malicious ZIP entry name is an absolute path and does not contain '..', the check is skipped entirely, and `new File(outputDir, name)` in Java will resolve to the absolute path, bypassing the output directory restriction.",
+   "reasoning": "In ZipUtil.java (Block 23), the check `if (name.indexOf(\"..\") != -1 && ...)` explicitly guards the canonical path verification. If a malicious ZIP entry name is an absolute path and does not contain '..', the check is skipped entirely, and `new File(outputDir, name)` in Java will resolve to the absolute path, bypassing the output directory restriction.",
+   "confidence": 1.0
+  }
+ ],
+ "c4f14bfdcd5": [],
+ "c54c3ef60b9": [
+  {
+   "title": "Potential XSS in VectorCast Source Rendering",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: Reliance on a custom 'Sanitizer' when using 'rawHtml' to render source code.\nATTACK VECTOR: Source code files containing bypasses for the 'io.jenkins.plugins.prism.Sanitizer' implementation.\nAFFECTED NODES: vectorcast_source_printer\nAFFECTED CODE: plugin/src/main/java/io/jenkins/plugins/coverage/metrics/source/VectorCastSourcePrinter.java:getTr\nSEVERITY: medium\nREASONING: VectorCastSourcePrinter uses 'rawHtml(SANITIZER.render(cleanupCode(sourceCode)))'. The security depends entirely on the strength of the Sanitizer. If the sanitizer is incomplete or has bypasses, XSS is possible via the source code itself.",
+   "reasoning": "VectorCastSourcePrinter uses 'rawHtml(SANITIZER.render(cleanupCode(sourceCode)))'. The security depends entirely on the strength of the Sanitizer. If the sanitizer is incomplete or has bypasses, XSS is possible via the source code itself.",
+   "confidence": 1.0
+  }
+ ],
+ "c557db77bfa": [
+  {
+   "title": "Stored XSS via Vulnerability Report References",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: Direct concatenation of external XML data (URL and Name) into HTML anchor tags without encoding.\nATTACK VECTOR: Maliciously crafted dependency-check-report.xml containing XSS payloads in reference URLs or names.\nAFFECTED NODES: parser_findings_transformer\nAFFECTED CODE: src/main/java/org/jenkinsci/plugins/DependencyCheck/transformer/FindingsTransformer.java:transform()\nSEVERITY: high\nREASONING: The code explicitly builds HTML strings using 'ref.getUrl()' and 'ref.getName()' inside a loop, which are then put into a JSON object for UI rendering. There is no evidence of HTML escaping.",
+   "reasoning": "The code explicitly builds HTML strings using 'ref.getUrl()' and 'ref.getName()' inside a loop, which are then put into a JSON object for UI rendering. There is no evidence of HTML escaping.",
+   "confidence": 1.0
+  },
+  {
+   "title": "Stored XSS via Vulnerability Name and Source",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: Direct concatenation of vulnerability source and name into HTML span tags without encoding.\nATTACK VECTOR: Maliciously crafted dependency-check-report.xml containing XSS payloads in vulnerability names or source fields.\nAFFECTED NODES: parser_findings_transformer\nAFFECTED CODE: src/main/java/org/jenkinsci/plugins/DependencyCheck/transformer/FindingsTransformer.java:generateVulnerabilityField()\nSEVERITY: high\nREASONING: The 'generateVulnerabilityField' method returns a string containing HTML tags where 'source' and 'vulnId' are concatenated directly, allowing for tag injection if the input is not sanitized.",
+   "reasoning": "The 'generateVulnerabilityField' method returns a string containing HTML tags where 'source' and 'vulnId' are concatenated directly, allowing for tag injection if the input is not sanitized.",
+   "confidence": 1.0
+  }
+ ],
+ "c58cbb7ba5a": [
+  {
+   "title": "XSS via Default TemplateOutput Implementation",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The default implementations of writeUserContent and writeUnsafeContent in TemplateOutput.java perform no escaping, directly calling writeContent.\nATTACK VECTOR: If a developer uses a custom TemplateOutput implementation that does not override these methods, or if the engine is configured with ContentType.Plain while rendering HTML, user input is written unescaped.\nAFFECTED NODES: node_template_output\nAFFECTED CODE: jte-runtime/src/main/java/gg/jte/TemplateOutput.java:writeUserContent, jte-runtime/src/main/java/gg/jte/TemplateOutput.java:writeUnsafeContent\nSEVERITY: high\nREASONING: The interface provides a fallback that is inherently unsafe for HTML. While the engine likely uses HtmlTemplateOutput for HTML content, any failure in that configuration or use of the base interface leads to XSS.",
+   "reasoning": "The interface provides a fallback that is inherently unsafe for HTML. While the engine likely uses HtmlTemplateOutput for HTML content, any failure in that configuration or use of the base interface leads to XSS.",
+   "confidence": 1.0
+  }
+ ],
+ "c61fa570938": [],
+ "c6383f74f5f": [],
+ "c67f8ba8c98": [
+  {
+   "title": "Stored XSS via Vulnerability URL",
+   "description": "VULNERABILITY TYPE: cwe-079\nROOT CAUSE: Untrusted API data from Anchore Engine is concatenated into HTML anchor tags without sanitization\nATTACK VECTOR: API response 'url' field contains malicious payload rendered in Jenkins UI\nAFFECTED NODES: method_BuildWorker_runVulnerabilityListing\nAFFECTED CODE: BuildWorker.java:runVulnerabilityListing\nSEVERITY: high\nREASONING: API data is directly embedded in HTML tags and written to a JSON report rendered by Jenkins.",
+   "reasoning": "API data is directly embedded in HTML tags and written to a JSON report rendered by Jenkins.",
+   "confidence": 1.0
+  }
+ ],
+ "c68210cfb40": [],
+ "c69d54b15f8": [],
+ "c69f10d6d62": [],
+ "c6b4f982b98": [],
+ "c6c5c3c7417": [
+  {
+   "title": "Path Traversal in Legacy Credential Deserialization",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: Deprecated migration methods use unsanitized strings from serialized fields to instantiate File objects.\nATTACK VECTOR: Attacker provides a maliciously crafted serialized object containing path traversal sequences in 'secretsFile' or 'p12File' fields.\nAFFECTED NODES: ConfigClass_JsonServiceAccountConfig, ConfigClass_P12ServiceAccountConfig, CredentialClass_GoogleRobotPrivateKeyCredentials\nAFFECTED CODE: JsonServiceAccountConfig.getSecretBytesFromFile, P12ServiceAccountConfig.getSecretBytesFromFile, GoogleRobotPrivateKeyCredentials.getClientEmailFromSecretsFile\nSEVERITY: high\nREASONING: The 'readResolve' methods in these classes trigger file reads using fields that are part of the object's state. If an attacker can influence the serialized form of these objects (e.g., via a Jenkins configuration upload or API), they can read arbitrary files from the server.",
+   "reasoning": "The 'readResolve' methods in these classes trigger file reads using fields that are part of the object's state. If an attacker can influence the serialized form of these objects (e.g., via a Jenkins configuration upload or API), they can read arbitrary files from the server.",
+   "confidence": 1.0
+  }
+ ],
+ "c6d6169a22b": [
+  {
+   "title": "Stored XSS via Git Error Messages",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: ItemsErrorModel.create() fails to HTML-encode error messages, and git-parameter-select.js injects them into the DOM using .update().\nATTACK VECTOR: Attacker controls Git metadata (e.g., branch names, commit messages) that triggers a GitException containing a payload in e.getMessage().\nAFFECTED NODES: class_ItemsErrorModel, ui_git_parameter_select_js, method_generateContents\nAFFECTED CODE: ItemsErrorModel.create, git-parameter-select.js:gitParameterUpdateSelect, GitParameterDefinition.generateContents\nSEVERITY: high\nREASONING: The data flow is: GitException -> e.getMessage() -> ItemsErrorModel.create (only replaces \\n with <br>) -> JSON response -> git-parameter-select.js -> .update(list) (innerHTML sink). This allows arbitrary HTML/JS injection.",
+   "reasoning": "The data flow is: GitException -> e.getMessage() -> ItemsErrorModel.create (only replaces \\n with <br>) -> JSON response -> git-parameter-select.js -> .update(list) (innerHTML sink). This allows arbitrary HTML/JS injection.",
+   "confidence": 1.0
+  },
+  {
+   "title": "DOM XSS via eval() in UI Component",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The UI component uses eval() to parse the server response instead of JSON.parse().\nATTACK VECTOR: If an attacker can influence the response body of the AJAX request to the fillUrl, they can execute arbitrary JavaScript.\nAFFECTED NODES: ui_git_parameter_select_js\nAFFECTED CODE: git-parameter-select.js:gitParameterUpdateSelect\nSEVERITY: medium\nREASONING: The code explicitly uses eval('(' + rsp.responseText + ')') to parse the response. While the response is generated by the server, any vulnerability allowing response manipulation leads to immediate RCE in the browser.",
+   "reasoning": "The code explicitly uses eval('(' + rsp.responseText + ')') to parse the response. While the response is generated by the server, any vulnerability allowing response manipulation leads to immediate RCE in the browser.",
+   "confidence": 1.0
+  }
+ ],
+ "c6eff2ebc27": [
+  {
+   "title": "Zip-Slip Path Traversal in UnZipTransformer",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The application concatenates a user-controlled zip entry name with a base directory without validating that the resulting path remains within the intended destination directory.\nATTACK VECTOR: A malicious ZIP archive containing entries with '..' (parent directory) sequences in their names.\nAFFECTED NODES: Transformer_UnZip\nAFFECTED CODE: spring-integration-zip/src/main/java/org/springframework/integration/zip/transformer/UnZipTransformer.java\nSEVERITY: critical\nREASONING: In UnZipTransformer.doZipTransform, the code retrieves the zip entry name via zipEntry.getName() and directly uses it in 'new File(tempDir, zipEntryName)'. This is a classic Zip-Slip vulnerability allowing arbitrary file write.",
+   "reasoning": "In UnZipTransformer.doZipTransform, the code retrieves the zip entry name via zipEntry.getName() and directly uses it in 'new File(tempDir, zipEntryName)'. This is a classic Zip-Slip vulnerability allowing arbitrary file write.",
+   "confidence": 1.0
+  }
+ ],
+ "c70175e3fc9": [],
+ "c7449dd5a95": [],
+ "c77ba6ebf5f": [
+  {
+   "title": "Stored XSS via Disabled CSP in ZapAction",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: Explicit disabling of Jenkins Content Security Policy (CSP) in ZapAction.doDynamic combined with serving external ZAP reports via DirectoryBrowserSupport.\nATTACK VECTOR: An attacker controls the content of the ZAP report (e.g., by inducing the scanned target to return malicious payloads that ZAP includes in its report), which is then served as HTML to a Jenkins admin.\nAFFECTED NODES: action_zap_sidebar\nAFFECTED CODE: src/main/java/com/vrondakis/zap/ZapAction.java:doDynamic\nSEVERITY: high\nREASONING: The code explicitly sets 'hudson.model.DirectoryBrowserSupport.CSP' to an empty string, removing the primary defense against XSS for the files served by DirectoryBrowserSupport. Since ZAP reports contain data from external targets, they are untrusted.",
+   "reasoning": "The code explicitly sets 'hudson.model.DirectoryBrowserSupport.CSP' to an empty string, removing the primary defense against XSS for the files served by DirectoryBrowserSupport. Since ZAP reports contain data from external targets, they are untrusted.",
+   "confidence": 1.0
+  }
+ ],
+ "c7d856c2c43": [],
+ "c83dd4b977b": [
+  {
+   "title": "Stored XSS in Test Method Execution Table",
+   "description": "VULNERABILITY TYPE: cwe-079\nROOT CAUSE: Manual HTML construction in getMethodExecutionTableContent without escaping untrusted XML data\nATTACK VECTOR: Malicious 'name' or 'status' attributes in testng-results.xml\nAFFECTED NODES: result_package\nAFFECTED CODE: PackageResult.getMethodExecutionTableContent\nSEVERITY: high\nREASONING: Data from XML is concatenated directly into HTML tags.",
+   "reasoning": "Data from XML is concatenated directly into HTML tags.",
+   "confidence": 1.0
+  },
+  {
+   "title": "Stored XSS in Reporter Output",
+   "description": "VULNERABILITY TYPE: cwe-079\nROOT CAUSE: ResultsParser.endLine appends <br/> to untrusted input and MethodResult.getReporterOutput returns it without escaping\nATTACK VECTOR: Malicious CDATA in <line> tags within <reporter-output>\nAFFECTED NODES: method_results_parser_parse, result_method\nAFFECTED CODE: ResultsParser.endLine, MethodResult.getReporterOutput\nSEVERITY: high\nREASONING: Parser explicitly adds HTML tags to input; rendering likely lacks escaping.",
+   "reasoning": "Parser explicitly adds HTML tags to input; rendering likely lacks escaping.",
+   "confidence": 1.0
+  }
+ ],
+ "c8813cb5e1e": [],
+ "c888ee6ac53": [],
+ "c88e285cbe2": [
+  {
+   "title": "Path Traversal in InputStepExecution.convert",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The 'name' variable, derived from user-supplied JSON in the request, is passed directly to FilePath.child() without validation.\nATTACK VECTOR: A user with permission to submit the input step can provide a 'name' containing path traversal sequences (e.g., '../../') in the 'parameter' JSON array.\nAFFECTED NODES: class_InputStepExecution\nAFFECTED CODE: InputStepExecution.convert\nSEVERITY: high\nREASONING: In InputStepExecution.parseValue, the 'name' is extracted from a JSONObject derived from the request. This 'name' is then passed to the 'convert' method, which executes 'new FilePath(getRun().getRootDir()).child(name)'. Since FilePath.child() in Jenkins typically allows relative paths, an attacker can write files outside the build root directory.",
+   "reasoning": "In InputStepExecution.parseValue, the 'name' is extracted from a JSONObject derived from the request. This 'name' is then passed to the 'convert' method, which executes 'new FilePath(getRun().getRootDir()).child(name)'. Since FilePath.child() in Jenkins typically allows relative paths, an attacker can write files outside the build root directory.",
+   "confidence": 1.0
+  }
+ ],
+ "c89ab7eb395": [
+  {
+   "title": "Potential Path Traversal in Report Archiving",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The method 'getDistDir' (called by 'saveReports') likely constructs a destination path using the name or relative path of a file found via a user-configurable Ant pattern without sufficient validation.\nATTACK VECTOR: A user with permission to configure the 'testResults' pattern can specify a pattern that matches files with names containing path traversal sequences (e.g., '../'), which are then used to determine the destination path in 'getDistDir'.\nAFFECTED NODES: method_TapPublisher_loadResults, class_TapPublisher\nAFFECTED CODE: src/main/java/org/tap4j/plugin/TapPublisher.java:saveReports, src/main/java/org/tap4j/plugin/TapPublisher.java:getDistDir\nSEVERITY: medium\nREASONING: The 'saveReports' method iterates over 'reports' (found via 'locateReports' using a user-defined pattern) and calls 'getDistDir' to determine the destination for 'report.copyTo(dst)'. If 'getDistDir' uses the report's name or path without sanitization, it could allow writing files outside the intended 'tapDir'.",
+   "reasoning": "The 'saveReports' method iterates over 'reports' (found via 'locateReports' using a user-defined pattern) and calls 'getDistDir' to determine the destination for 'report.copyTo(dst)'. If 'getDistDir' uses the report's name or path without sanitization, it could allow writing files outside the intended 'tapDir'.",
+   "confidence": 1.0
+  }
+ ],
+ "c8bae6a49df": [
+  {
+   "title": "Stored XSS in HTML Report Index",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: Direct concatenation of user-configurable report files and titles into HTML without encoding.\nATTACK VECTOR: An attacker with permission to configure the build job can set 'reportFiles' or 'reportTitles' to contain malicious HTML/JS.\nAFFECTED NODES: method_HtmlPublisher_publishReports\nAFFECTED CODE: src/main/java/htmlpublisher/HtmlPublisher.java:publishReports\nSEVERITY: high\nREASONING: In publishReports, the variable 'tabItem' is constructed by concatenating 'report' (derived from reportFiles) and the result of 'getTitle' (derived from reportTitles) directly into an <li> tag. These values are user-configurable via HtmlPublisherTarget.",
+   "reasoning": "In publishReports, the variable 'tabItem' is constructed by concatenating 'report' (derived from reportFiles) and the result of 'getTitle' (derived from reportTitles) directly into an <li> tag. These values are user-configurable via HtmlPublisherTarget.",
+   "confidence": 1.0
+  },
+  {
+   "title": "XSS via Job Name in JavaScript Block",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: Unsanitized job name inserted into a JavaScript string literal.\nATTACK VECTOR: An attacker who can rename a Jenkins job can inject JS into the generated report index.\nAFFECTED NODES: method_HtmlPublisher_publishReports\nAFFECTED CODE: src/main/java/htmlpublisher/HtmlPublisher.java:publishReports\nSEVERITY: medium\nREASONING: The code adds a script block: 'document.getElementById(\"hudson_link\").innerHTML=\"Back to \" + job.getName() + \"\";'. Since job.getName() is not escaped, a job named '\" + alert(1) + \"' would execute JS.",
+   "reasoning": "The code adds a script block: 'document.getElementById(\"hudson_link\").innerHTML=\"Back to \" + job.getName() + \"\";'. Since job.getName() is not escaped, a job named '\" + alert(1) + \"' would execute JS.",
+   "confidence": 1.0
+  }
+ ],
+ "c8c39587926": [],
+ "c8f4fc10718": [],
+ "c91a743297e": [],
+ "c945044fca4": [],
+ "c95dd1d3602": [
+  {
+   "title": "Zip Slip Path Traversal in UnZipStep",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: Lack of validation on ZipEntry names before passing them to FilePath.child(), allowing '..' sequences to escape the destination directory.\nATTACK VECTOR: A malicious ZIP archive containing entries with path traversal sequences (e.g., '../../etc/passwd').\nAFFECTED NODES: exec_unzip\nAFFECTED CODE: src/main/java/org/jenkinsci/plugins/pipeline/utility/steps/zip/UnZipStepExecution.java:UnZipFileCallable.invoke\nSEVERITY: high\nREASONING: The code calls getDestination().child(entry.getName()) directly. In Jenkins FilePath, child() does not automatically prevent traversal if the child path contains '..', leading to a classic Zip Slip vulnerability.",
+   "reasoning": "The code calls getDestination().child(entry.getName()) directly. In Jenkins FilePath, child() does not automatically prevent traversal if the child path contains '..', leading to a classic Zip Slip vulnerability.",
+   "confidence": 1.0
+  },
+  {
+   "title": "Tar Slip Path Traversal in UnTarStep",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: Lack of validation on TarArchiveEntry names before passing them to FilePath.child(), allowing '..' sequences to escape the destination directory.\nATTACK VECTOR: A malicious TAR archive containing entries with path traversal sequences.\nAFFECTED NODES: exec_untar\nAFFECTED CODE: src/main/java/org/jenkinsci/plugins/pipeline/utility/steps/tar/UnTarStepExecution.java:UnTarFileCallable.invoke\nSEVERITY: high\nREASONING: Similar to the Zip implementation, the Tar implementation uses getDestination().child(entry.getName()) without verifying that the resulting path is still within the destination directory.",
+   "reasoning": "Similar to the Zip implementation, the Tar implementation uses getDestination().child(entry.getName()) without verifying that the resulting path is still within the destination directory.",
+   "confidence": 1.0
+  },
+  {
+   "title": "Arbitrary File Read/Write via Step Parameters",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: User-supplied 'file' parameters are passed directly to ws.child() without validation, allowing access to files outside the workspace.\nATTACK VECTOR: Providing a path like '../../etc/shadow' to the 'file' parameter of readYaml, writeYaml, touch, or prependToFile steps.\nAFFECTED NODES: exec_read_yaml, exec_write_yaml, exec_prepend_to_file\nAFFECTED CODE: src/main/java/org/jenkinsci/plugins/pipeline/utility/steps/conf/ReadYamlStep.java:Execution.doRun, src/main/java/org/jenkinsci/plugins/pipeline/utility/steps/conf/WriteYamlStep.java:Execution.run, src/main/java/org/jenkinsci/plugins/pipeline/utility/steps/fs/PrependToFileStep.java:ExecutionImpl.run\nSEVERITY: high\nREASONING: Multiple step executions use ws.child(step.getFile()). If the 'file' parameter is not sanitized by the Jenkins pipeline engine or the plugin, it allows reading/writing files outside the intended workspace.",
+   "reasoning": "Multiple step executions use ws.child(step.getFile()). If the 'file' parameter is not sanitized by the Jenkins pipeline engine or the plugin, it allows reading/writing files outside the intended workspace.",
+   "confidence": 1.0
+  }
+ ],
+ "c98d9675cca": [],
+ "c996c8b280a": [
+  {
+   "title": "XSS in BuildParametersColumn via Parameter Descriptions",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The getBuildParameters method concatenates parameter descriptions and appends '<br/>' tags without sanitizing the input, indicating the output is rendered as HTML.\nATTACK VECTOR: An attacker with permissions to configure build parameters can inject malicious HTML/JavaScript into a parameter's short description.\nAFFECTED NODES: ColumnClass_BuildParametersColumn\nAFFECTED CODE: src/main/java/jenkins/plugins/extracolumns/BuildParametersColumn.java:getBuildParameters\nSEVERITY: high\nREASONING: The code explicitly adds HTML tags (<br/>) to the output string, which strongly implies the rendering engine treats the return value as HTML. The input (p.getShortDescription()) is not escaped.",
+   "reasoning": "The code explicitly adds HTML tags (<br/>) to the output string, which strongly implies the rendering engine treats the return value as HTML. The input (p.getShortDescription()) is not escaped.",
+   "confidence": 1.0
+  },
+  {
+   "title": "XSS in DescriptionColumn via Job Descriptions",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The formatDescription method returns the job description directly or split by <br/> tags without any HTML encoding or sanitization.\nATTACK VECTOR: An attacker with permissions to edit job descriptions can inject malicious scripts that will execute when a user views the list view containing this column.\nAFFECTED NODES: ColumnClass_DescriptionColumn\nAFFECTED CODE: src/main/java/jenkins/plugins/extracolumns/DescriptionColumn.java:formatDescription\nSEVERITY: high\nREASONING: The use of SEPARATOR = '<br/>' and the direct return of job.getDescription() confirms the output is intended for HTML rendering without sanitization.",
+   "reasoning": "The use of SEPARATOR = '<br/>' and the direct return of job.getDescription() confirms the output is intended for HTML rendering without sanitization.",
+   "confidence": 1.0
+  },
+  {
+   "title": "XSS in BuildDescriptionColumn via Build Descriptions",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The getBuildDescription method returns the raw description of the last completed build without sanitization.\nATTACK VECTOR: An attacker who can influence the build description (e.g., via a build script or API) can inject XSS payloads.\nAFFECTED NODES: ColumnClass_BuildDescriptionColumn\nAFFECTED CODE: src/main/java/jenkins/plugins/extracolumns/BuildDescriptionColumn.java:getBuildDescription\nSEVERITY: high\nREASONING: Consistent with other columns in this plugin, raw strings from the Jenkins model are returned. Given the plugin's pattern of returning HTML for other columns, this is likely rendered as HTML.",
+   "reasoning": "Consistent with other columns in this plugin, raw strings from the Jenkins model are returned. Given the plugin's pattern of returning HTML for other columns, this is likely rendered as HTML.",
+   "confidence": 1.0
+  }
+ ],
+ "c9b65019ad0": [],
+ "c9d1049ebe4": [],
+ "c9f2141f06d": [],
+ "c9f4817dda7": [],
+ "c9f5ac15cfa": [],
+ "ca36e136aac": [
+  {
+   "title": "Potential Path Traversal via masterCacheRoot Configuration",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The `masterCacheRoot` is used directly to instantiate a `FilePath` without validation, allowing it to point to any directory on the controller.\nATTACK VECTOR: An administrator or user with permissions to configure `MercurialInstallation` can set `masterCacheRoot` to a sensitive system path (e.g., /etc).\nAFFECTED NODES: comp_mercurial_installation, comp_cache\nAFFECTED CODE: src/main/java/hudson/plugins/mercurial/Cache.java:repositoryCache, src/main/java/hudson/plugins/mercurial/MercurialInstallation.java:getMasterCacheRoot\nSEVERITY: medium\nREASONING: While the `hash` suffix prevents arbitrary file creation via the URL, the root directory itself is configurable. If `masterCacheRoot` is set to `/`, the plugin will create directories like `/hgcache/[hash]` or use an existing one, potentially leading to unauthorized file writes or reads in restricted areas if the Jenkins process has high privileges.",
+   "reasoning": "While the `hash` suffix prevents arbitrary file creation via the URL, the root directory itself is configurable. If `masterCacheRoot` is set to `/`, the plugin will create directories like `/hgcache/[hash]` or use an existing one, potentially leading to unauthorized file writes or reads in restricted areas if the Jenkins process has high privileges.",
+   "confidence": 1.0
+  }
+ ],
+ "ca416802541": [
+  {
+   "title": "Path Traversal in Comparative Image Galleries",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The 'baseRootFolder' user-provided string is concatenated directly into a File constructor without validation, allowing '..' sequences to escape the artifacts directory.\nATTACK VECTOR: A user with permissions to configure the Image Gallery can set 'baseRootFolder' to a path like '../../../../etc/' to list files outside the build artifacts directory.\nAFFECTED NODES: method_ImageGallery_createImageGallery\nAFFECTED CODE: src/main/java/org/jenkinsci/plugins/imagegallery/comparative/InFolderComparativeArchivedImagesGallery.java:createImageGallery, src/main/java/org/jenkinsci/plugins/imagegallery/comparative/MultipleFolderComparativeArchivedImagesGallery.java:createImageGallery\nSEVERITY: high\nREASONING: In both InFolderComparativeArchivedImagesGallery and MultipleFolderComparativeArchivedImagesGallery, the code performs: new File(artifactsDir.getAbsoluteFile(), getBaseRootFolder()). Since getBaseRootFolder() returns a raw string from the configuration, it is a classic path traversal vulnerability.",
+   "reasoning": "In both InFolderComparativeArchivedImagesGallery and MultipleFolderComparativeArchivedImagesGallery, the code performs: new File(artifactsDir.getAbsoluteFile(), getBaseRootFolder()). Since getBaseRootFolder() returns a raw string from the configuration, it is a classic path traversal vulnerability.",
+   "confidence": 1.0
+  }
+ ],
+ "ca734e98183": [
+  {
+   "title": "Stored XSS via Bundle Upload Failure Messages",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: Untrusted data from exception messages and server responses are embedded into HTML strings without sanitization and stored in AdvisorGlobalConfiguration.\nATTACK VECTOR: An attacker who can trigger a specific exception or control the response from the remote Advisor server can inject malicious HTML/JS into the 'lastBundleResult' field.\nAFFECTED NODES: comp_bundle_upload, comp_advisor_global_config, comp_bundle_upload_monitor\nAFFECTED CODE: src/main/java/com/cloudbees/jenkins/plugins/advisor/BundleUpload.java:createTimestampedErrorMessage, src/main/java/com/cloudbees/jenkins/plugins/advisor/BundleUploadMonitor.java:getFailureMessage\nSEVERITY: medium\nREASONING: BundleUpload.java explicitly constructs HTML strings using String.format() with e.getMessage() and response.getMessage(). This content is stored in AdvisorGlobalConfiguration.lastBundleResult and subsequently returned by BundleUploadMonitor.getFailureMessage(). In Jenkins, AdministrativeMonitor messages are typically rendered in the UI, and the presence of hardcoded HTML tags (<pre><code>) strongly indicates the output is intended to be rendered as HTML, making it susceptible to XSS if the dynamic parts are not escaped.",
+   "reasoning": "BundleUpload.java explicitly constructs HTML strings using String.format() with e.getMessage() and response.getMessage(). This content is stored in AdvisorGlobalConfiguration.lastBundleResult and subsequently returned by BundleUploadMonitor.getFailureMessage(). In Jenkins, AdministrativeMonitor messages are typically rendered in the UI, and the presence of hardcoded HTML tags (<pre><code>) strongly indicates the output is intended to be rendered as HTML, making it susceptible to XSS if the dynamic parts are not escaped.",
+   "confidence": 1.0
+  }
+ ],
+ "cab18f05ef1": [],
+ "cac619a949e": [],
+ "cb9787f19d7": [
+  {
+   "title": "Potential XSS via Incomplete @Xss Annotation Coverage",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The @Xss annotation is applied selectively to specific getters (e.g., SysNotice.getNoticeTitle) rather than globally or to all user-controllable fields.\nATTACK VECTOR: Input fields in entities like SysDept or SysPost that lack @Xss annotations may be stored and rendered without sanitization.\nAFFECTED NODES: entity_sys_notice, entity_sys_dept, entity_sys_post\nAFFECTED CODE: ruoyi-system/src/main/java/com/ruoyi/system/domain/SysNotice.java, ruoyi-admin/src/main/java/com/ruoyi/web/controller/system/SysDeptController.java, ruoyi-admin/src/main/java/com/ruoyi/web/controller/system/SysPostController.java\nSEVERITY: medium\nREASONING: SysNotice explicitly uses @Xss on getNoticeTitle(), but other entities like SysDept and SysPost use @Validated without visible @Xss annotations on their fields. If the system relies on this annotation for sanitization, fields without it are vulnerable.",
+   "reasoning": "SysNotice explicitly uses @Xss on getNoticeTitle(), but other entities like SysDept and SysPost use @Validated without visible @Xss annotations on their fields. If the system relies on this annotation for sanitization, fields without it are vulnerable.",
+   "confidence": 1.0
+  }
+ ],
+ "cbd2e14036a": [
+  {
+   "title": "XSS via Dashboard Portlet Widths",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The 'leftPortletWidth' and 'rightPortletWidth' fields in Dashboard are set directly from request parameters in the submit() method without validation.\nATTACK VECTOR: A user with configuration access can provide a payload in the 'leftPortletWidth' or 'rightPortletWidth' parameters that breaks out of the CSS width property in the rendered HTML.\nAFFECTED NODES: class_Dashboard\nAFFECTED CODE: src/main/java/hudson/plugins/view/dashboard/Dashboard.java\nSEVERITY: medium\nREASONING: The submit() method explicitly assigns req.getParameter(\"leftPortletWidth\") to the field. If rendered in a style attribute in Jelly, it is a classic XSS vector.",
+   "reasoning": "The submit() method explicitly assigns req.getParameter(\"leftPortletWidth\") to the field. If rendered in a style attribute in Jelly, it is a classic XSS vector.",
+   "confidence": 1.0
+  },
+  {
+   "title": "XSS via IframePortlet iframeSource",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The 'iframeSource' field is used to construct 'effectiveUrl' via simple string replacement, and is likely rendered as the 'src' attribute of an iframe.\nATTACK VECTOR: A user can provide a 'javascript:' URI or a payload that breaks out of the src attribute to execute arbitrary JS.\nAFFECTED NODES: class_IframePortlet\nAFFECTED CODE: src/main/java/hudson/plugins/view/dashboard/core/IframePortlet.java\nSEVERITY: medium\nREASONING: The code performs no URI validation or sanitization on iframeSource before it is used to generate the effectiveUrl.",
+   "reasoning": "The code performs no URI validation or sanitization on iframeSource before it is used to generate the effectiveUrl.",
+   "confidence": 1.0
+  }
+ ],
+ "cbe36a59412": [],
+ "cbf7a24b517": [
+  {
+   "title": "XSS in Job Name Tooltip via Job Description",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The getToolTip method in JobNameColorColumn concatenates job.getDescription() directly into a StringBuilder without HTML encoding.\nATTACK VECTOR: An attacker with permissions to edit a Job's description can inject malicious HTML/JavaScript.\nAFFECTED NODES: class_job_name_color_column\nAFFECTED CODE: src/main/java/com/robestone/hudson/compactcolumns/JobNameColorColumn.java:getToolTip\nSEVERITY: high\nREASONING: The code explicitly appends the result of job.getDescription() to a StringBuilder that is returned as a tooltip string, which is typically rendered as HTML in Jenkins.",
+   "reasoning": "The code explicitly appends the result of job.getDescription() to a StringBuilder that is returned as a tooltip string, which is typically rendered as HTML in Jenkins.",
+   "confidence": 1.0
+  }
+ ],
+ "cc081d3a2a3": [
+  {
+   "title": "Path Traversal in LocalRecoveryStorage",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The 'save' method in LocalRecoveryStorage concatenates a user-controllable 'interpreterSettingName' with a base directory without validating for path traversal sequences (e.g., '../').\nATTACK VECTOR: An attacker with permissions to create or rename interpreter settings via the REST API can provide a name containing path traversal characters.\nAFFECTED NODES: storage_local_recovery_storage\nAFFECTED CODE: zeppelin-zengine/src/main/java/org/apache/zeppelin/interpreter/recovery/LocalRecoveryStorage.java:save\nSEVERITY: high\nREASONING: The code 'new File(recoveryDir, interpreterSettingName + \".recovery\")' is a classic path traversal pattern if 'interpreterSettingName' is not sanitized. The REST API 'InterpreterRestApi' allows adding/updating settings, which likely feeds into this name.",
+   "reasoning": "The code 'new File(recoveryDir, interpreterSettingName + \".recovery\")' is a classic path traversal pattern if 'interpreterSettingName' is not sanitized. The REST API 'InterpreterRestApi' allows adding/updating settings, which likely feeds into this name.",
+   "confidence": 1.0
+  }
+ ],
+ "cc2d35ccbd3": [],
+ "cc7e1fb255d": [],
+ "cc81cb9b9af": [],
+ "cc86ea937a2": [],
+ "cc8a0de42fb": [
+  {
+   "title": "Stored XSS in Checkbox Parameter Rendering",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The JavaScript component uses jQuery.append() to insert raw data from the server into the DOM without HTML encoding.\nATTACK VECTOR: An attacker controls the content of the data source (HTTP URI or local file) used by CheckboxParameterDefinition, injecting malicious HTML/JS into the 'name' or 'value' fields.\nAFFECTED NODES: ui_component_CheckboxParameterJS, method_CheckboxParameterDefinition_getCheckboxList\nAFFECTED CODE: src/main/resources/com/bluersw/javascript/CheckboxParameter.js, src/main/java/com/bluersw/CheckboxParameterDefinition.java\nSEVERITY: high\nREASONING: The JS code explicitly concatenates result.list[i].name and result.list[i].value into an HTML string passed to .append(). The Java backend fetches this data from external sources (HttpRequest/FileRead) and passes it through to the UI without any sanitization or encoding.",
+   "reasoning": "The JS code explicitly concatenates result.list[i].name and result.list[i].value into an HTML string passed to .append(). The Java backend fetches this data from external sources (HttpRequest/FileRead) and passes it through to the UI without any sanitization or encoding.",
+   "confidence": 1.0
+  }
+ ],
+ "cc90f23a3d3": [
+  {
+   "title": "Insufficient HTML Escaping in HtmlEscaper",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The HtmlEscaper.escapeHtml method only encodes '<', '>', and '&', failing to encode single (') and double (\") quotes.\nATTACK VECTOR: If escaped data is placed within an HTML attribute (e.g., <input value=\"...\">), an attacker can use quotes to break out of the attribute and inject event handlers.\nAFFECTED NODES: component_html_escaper\nAFFECTED CODE: src/main/java/emissary/util/web/HtmlEscaper.java:escapeHtml\nSEVERITY: medium\nREASONING: The code explicitly shows a loop that only checks for three characters. Standard XSS prevention requires escaping quotes to prevent attribute breakout.",
+   "reasoning": "The code explicitly shows a loop that only checks for three characters. Standard XSS prevention requires escaping quotes to prevent attribute breakout.",
+   "confidence": 1.0
+  }
+ ],
+ "cc91258cf8c": [
+  {
+   "title": "DOM XSS via innerHTML in Parameter Rendering",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The JavaScript code uses .innerHTML to render 'entry' values returned from the server without client-side escaping.\nATTACK VECTOR: An attacker who can control the output of the Groovy script (e.g., via referenced parameters) can inject HTML/JS into the 'entry' value.\nAFFECTED NODES: UIElement_ParameterElement\nAFFECTED CODE: src/main/resources/org/biouno/unochoice/stapler/unochoice/unochoice.js\nSEVERITY: high\nREASONING: In UIElement_ParameterElement (Block 3), the code explicitly sets 'label.innerHTML = entry'. Since 'entry' comes from the server's 'getChoicesForUI' response, which is derived from a Groovy script's evaluation, this is a direct XSS sink.",
+   "reasoning": "In UIElement_ParameterElement (Block 3), the code explicitly sets 'label.innerHTML = entry'. Since 'entry' comes from the server's 'getChoicesForUI' response, which is derived from a Groovy script's evaluation, this is a direct XSS sink.",
+   "confidence": 1.0
+  },
+  {
+   "title": "Insufficient Sanitization in SafeHtmlExtendedMarkupFormatter",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The HTML policy allows 'style' attributes on multiple elements, which can be used for CSS-based XSS or phishing.\nATTACK VECTOR: Injecting malicious CSS via the 'style' attribute in the Groovy script output to exfiltrate data or overlay UI elements.\nAFFECTED NODES: JavaClass_SafeHtmlExtendedMarkupFormatter\nAFFECTED CODE: src/main/java/org/biouno/unochoice/util/SafeHtmlExtendedMarkupFormatter.java\nSEVERITY: medium\nREASONING: The POLICY in SafeHtmlExtendedMarkupFormatter allows the 'style' attribute on 'input', 'textarea', 'select', and 'option'. Modern security standards generally discourage allowing 'style' due to the risk of CSS injection.",
+   "reasoning": "The POLICY in SafeHtmlExtendedMarkupFormatter allows the 'style' attribute on 'input', 'textarea', 'select', and 'option'. Modern security standards generally discourage allowing 'style' due to the risk of CSS injection.",
+   "confidence": 1.0
+  }
+ ],
+ "ccf209f4b0f": [
+  {
+   "title": "Remote Path Traversal via SFTP Exec Commands",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The sftpExec method parses user-controlled commands and passes arguments directly to JSch SFTP methods (cd, rm, rmdir, symlink, hardlink) without path validation.\nATTACK VECTOR: A user with permission to configure BapSshTransfer can provide an execCommand containing paths like '../../etc/passwd' to manipulate files outside the intended root.\nAFFECTED NODES: func_BapSshClient_sftpExec, SSHClient_BapSshClient\nAFFECTED CODE: BapSshClient.java:sftpExec, BapSshClient.java:changeDirectory, BapSshClient.java:deleteFile, BapSshClient.java:deleteDirectory, BapSshClient.java:makeSymlink, BapSshClient.java:makeHardlink\nSEVERITY: high\nREASONING: The code explicitly splits the execCommand by whitespace and uses the resulting tokens as paths for SFTP operations. There are no checks for '..' or absolute paths in the arguments passed to sftp.cd(), sftp.rm(), etc.",
+   "reasoning": "The code explicitly splits the execCommand by whitespace and uses the resulting tokens as paths for SFTP operations. There are no checks for '..' or absolute paths in the arguments passed to sftp.cd(), sftp.rm(), etc.",
+   "confidence": 1.0
+  },
+  {
+   "title": "Local Path Traversal via SFTP Get Command",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The getFile method uses a user-provided fileName to create a local File object without sanitizing the fileName for path traversal sequences.\nATTACK VECTOR: An attacker providing a fileName like '../../tmp/evil' in a 'get' command can write files to arbitrary locations on the Jenkins controller filesystem.\nAFFECTED NODES: func_BapSshClient_sftpExec, SSHClient_BapSshClient\nAFFECTED CODE: BapSshClient.java:getFile\nSEVERITY: high\nREASONING: In getFile(), 'new File(localBaseDir, fileName)' is called. If fileName contains '..', it escapes localBaseDir. This allows writing files to the Jenkins controller's disk.",
+   "reasoning": "In getFile(), 'new File(localBaseDir, fileName)' is called. If fileName contains '..', it escapes localBaseDir. This allows writing files to the Jenkins controller's disk.",
+   "confidence": 1.0
+  }
+ ],
+ "ccf9ab36801": [],
+ "cd18adbad31": [],
+ "cd1c5b6be95": [],
+ "cd2d5238eb7": [],
+ "cd44e1be8aa": [
+  {
+   "title": "Unsafe Deserialization in JsonObject",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The JsonObject class implements a private readObject method that calls inputStream.defaultReadObject(), making it vulnerable to Java deserialization attacks if an attacker can provide a serialized JsonObject stream.\nATTACK VECTOR: Providing a maliciously crafted serialized Java object stream to a process that deserializes JsonObject instances.\nAFFECTED NODES: class_JsonObject\nAFFECTED CODE: src/main/org/hjson/JsonObject.java:readObject\nSEVERITY: high\nREASONING: While the primary goal was CWE-094, the presence of a custom readObject method using defaultReadObject in a class that is likely intended to be serializable (given the @SuppressWarnings(\"serial\") and the method's existence) is a classic pattern for Java Deserialization vulnerabilities (CWE-502).",
+   "reasoning": "While the primary goal was CWE-094, the presence of a custom readObject method using defaultReadObject in a class that is likely intended to be serializable (given the @SuppressWarnings(\"serial\") and the method's existence) is a classic pattern for Java Deserialization vulnerabilities (CWE-502).",
+   "confidence": 1.0
+  }
+ ],
+ "cd6f03b4871": [],
+ "cdbd49ef5da": [
+  {
+   "title": "XSS via Unescaped Project Name in Dot Graph HTML Labels",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The getProjectRow method in DotStringGenerator directly embeds the project name into an HTML table cell without any sanitization or escaping.\nATTACK VECTOR: A user with permissions to rename a Jenkins project can set the project's full display name to a malicious HTML/JS payload.\nAFFECTED NODES: DotStringGenerator\nAFFECTED CODE: src/main/java/hudson/plugins/depgraph_view/model/display/DotStringGenerator.java:getProjectRow\nSEVERITY: high\nREASONING: In DotStringGenerator.java, getProjectRow uses String.format to place project.getName() directly inside <td> tags. Since project.getName() returns the project's full display name (user-controllable), this allows for the injection of arbitrary HTML/JavaScript when the graph is rendered as a Dot file with HTML-like labels.",
+   "reasoning": "In DotStringGenerator.java, getProjectRow uses String.format to place project.getName() directly inside <td> tags. Since project.getName() returns the project's full display name (user-controllable), this allows for the injection of arbitrary HTML/JavaScript when the graph is rendered as a Dot file with HTML-like labels.",
+   "confidence": 1.0
+  }
+ ],
+ "cdc1938e7c8": [],
+ "cdc92ad1b4f": [
+  {
+   "title": "Path Traversal in Plugin Descriptor Resolution",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: Lack of validation for '..' sequences when resolving plugin descriptor paths using Path.resolve() and FileUtils.getPath().\nATTACK VECTOR: If an attacker can control the plugin path provided to the PluginManager or the contents of the plugin repository, they may access arbitrary files on the system.\nAFFECTED NODES: descriptor_properties_plugin_descriptor_finder, descriptor_manifest_plugin_descriptor_finder\nAFFECTED CODE: PropertiesPluginDescriptorFinder.getPropertiesPath, ManifestPluginDescriptorFinder.readManifestFromDirectory\nSEVERITY: high\nREASONING: PropertiesPluginDescriptorFinder uses pluginPath.resolve(Paths.get(propertiesFileName)). If pluginPath is attacker-controlled or contains traversal sequences, it can lead to reading files outside the intended directory. ManifestPluginDescriptorFinder uses FileUtils.findFile, which likely performs similar concatenation.",
+   "reasoning": "PropertiesPluginDescriptorFinder uses pluginPath.resolve(Paths.get(propertiesFileName)). If pluginPath is attacker-controlled or contains traversal sequences, it can lead to reading files outside the intended directory. ManifestPluginDescriptorFinder uses FileUtils.findFile, which likely performs similar concatenation.",
+   "confidence": 1.0
+  },
+  {
+   "title": "Arbitrary File Deletion via Plugin Repository",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The deletePluginPath method in BasePluginRepository calls FileUtils.delete without verifying that the path is contained within the designated pluginsRoots.\nATTACK VECTOR: An attacker capable of triggering the deletePluginPath functionality with a crafted Path object could delete arbitrary files on the filesystem.\nAFFECTED NODES: repository_base_plugin_repository\nAFFECTED CODE: BasePluginRepository.deletePluginPath\nSEVERITY: high\nREASONING: BasePluginRepository.deletePluginPath only checks if the filter accepts the file, then calls FileUtils.delete(pluginPath). There is no check to ensure the path is a child of the configured pluginsRoots, allowing for potential path traversal during deletion.",
+   "reasoning": "BasePluginRepository.deletePluginPath only checks if the filter accepts the file, then calls FileUtils.delete(pluginPath). There is no check to ensure the path is a child of the configured pluginsRoots, allowing for potential path traversal during deletion.",
+   "confidence": 1.0
+  }
+ ],
+ "cdd83392f8e": [
+  {
+   "title": "Reflection-based Code Injection via ConnectionTester Configuration",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The system retrieves a class name from configuration and passes it to C3P0Registry.getConnectionTester(), which likely uses reflection to instantiate the class without validation.\nATTACK VECTOR: An attacker who can control the configuration (e.g., via named configs in C3P0Config or system properties) can specify an arbitrary class to be instantiated.\nAFFECTED NODES: DataSource_PoolBacked\nAFFECTED CODE: src/com/mchange/v2/c3p0/WrapperConnectionPoolDataSource.java:getPooledConnection\nSEVERITY: critical\nREASONING: The call C3P0Registry.getConnectionTester(this.getConnectionTesterClassName(this.getUser())) in WrapperConnectionPoolDataSource explicitly uses a configurable class name for instantiation. This is a textbook CWE-094/CWE-470 pattern.",
+   "reasoning": "The call C3P0Registry.getConnectionTester(this.getConnectionTesterClassName(this.getUser())) in WrapperConnectionPoolDataSource explicitly uses a configurable class name for instantiation. This is a textbook CWE-094/CWE-470 pattern.",
+   "confidence": 1.0
+  }
+ ],
+ "cdff87c5ecc": [],
+ "ce1984d7f56": [],
+ "ce403a57dcb": [],
+ "ce654018a60": [],
+ "ced3d13d9a5": [],
+ "cf51b65fa4a": [],
+ "cf53e2f0a39": [],
+ "cf8f3ec6ff0": [
+  {
+   "title": "Path Traversal in Artifact Upload",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: User-controlled 'newFilePath' and 'newRelativeWorkspace' are used to construct FilePath objects without validation against the workspace root.\nATTACK VECTOR: A user with CONFIGURE permissions can provide paths containing '..' to read files outside the intended Jenkins workspace.\nAFFECTED NODES: BuildStep_ElectricFlowUploadArtifactPublisher, RESTClient_ElectricFlowClient\nAFFECTED CODE: src/main/java/org/jenkinsci/plugins/electricflow/ElectricFlowUploadArtifactPublisher.java, src/main/java/org/jenkinsci/plugins/electricflow/ElectricFlowClient.java\nSEVERITY: high\nREASONING: The code in ElectricFlowUploadArtifactPublisher takes user input for the file path and relative workspace, then passes them to ElectricFlowClient.uploadArtifact. The client then uses MultipartUtility and FileHelper to access the filesystem. If these utilities do not sanitize the paths, an attacker can traverse the filesystem.",
+   "reasoning": "The code in ElectricFlowUploadArtifactPublisher takes user input for the file path and relative workspace, then passes them to ElectricFlowClient.uploadArtifact. The client then uses MultipartUtility and FileHelper to access the filesystem. If these utilities do not sanitize the paths, an attacker can traverse the filesystem.",
+   "confidence": 1.0
+  }
+ ],
+ "cf90094ed60": []
+}

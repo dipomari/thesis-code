@@ -1,0 +1,289 @@
+{
+ "c0107e45b10": [],
+ "c076eea31b3": [],
+ "c0a615f2dcc": [],
+ "c0b771ff35a": [],
+ "c0b9ed91efe": [],
+ "c0e2cfd4b54": [
+  {
+   "title": "Path Traversal in Expand.extractFile via resolveFile",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: Potential lack of boundary validation in FileUtils.resolveFile when concatenating a base directory with an untrusted entry name from a zip archive.\nATTACK VECTOR: A malicious ZIP archive containing entries with '..' in the filename (ZipSlip) can write files outside the intended destination directory.\nAFFECTED NODES: class_Expand, class_FileUtils\nAFFECTED CODE: org.codehaus.plexus.util.Expand.extractFile, org.codehaus.plexus.util.FileUtils.resolveFile\nSEVERITY: high\nREASONING: Expand.extractFile calls FileUtils.resolveFile(dir, entryName) and then creates a FileOutputStream. If resolveFile does not perform the same strict normalization and boundary checks as FileUtils.catPath, it is vulnerable to ZipSlip.",
+   "reasoning": "Expand.extractFile calls FileUtils.resolveFile(dir, entryName) and then creates a FileOutputStream. If resolveFile does not perform the same strict normalization and boundary checks as FileUtils.catPath, it is vulnerable to ZipSlip.",
+   "confidence": 1.0
+  }
+ ],
+ "c0f131cf499": [
+  {
+   "title": "Path Traversal via @Path(encoded=true)",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: RequestBuilder.canonicalizeForPath skips encoding of '/' and '%' characters when the 'alreadyEncoded' flag is true.\nATTACK VECTOR: User-controlled input passed to a @Path parameter where the annotation is configured with encoded=true, allowing '../' sequences.\nAFFECTED NODES: class_request_builder\nAFFECTED CODE: retrofit/src/main/java/retrofit2/RequestBuilder.java:canonicalizeForPath, retrofit/src/main/java/retrofit2/RequestBuilder.java:addPathParam\nSEVERITY: medium\nREASONING: The code explicitly allows '/' and '%' to pass through unencoded if 'alreadyEncoded' is true. Since addPathParam uses simple string replacement in the relativeUrl, an attacker can inject path traversal sequences to change the target API endpoint.",
+   "reasoning": "The code explicitly allows '/' and '%' to pass through unencoded if 'alreadyEncoded' is true. Since addPathParam uses simple string replacement in the relativeUrl, an attacker can inject path traversal sequences to change the target API endpoint.",
+   "confidence": 1.0
+  }
+ ],
+ "c0facff9d79": [],
+ "c116bc90506": [],
+ "c125565a22c": [],
+ "c1860ae448f": [],
+ "c1987757f2f": [],
+ "c1bcb3157fe": [
+  {
+   "title": "OS Command Injection in getTunnelId",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: Unsanitized concatenation of user-controlled fields into a shell command executed via cmd.exe /c and bash -c.\nATTACK VECTOR: User-controlled fields: perfectoConnectLocation, pcParameters, and perfectoConnectFile provided via the @DataBoundConstructor.\nAFFECTED NODES: method_getTunnelId\nAFFECTED CODE: src/main/java/io/plugins/perfecto/PerfectoBuildWrapper.java:getTunnelId\nSEVERITY: critical\nREASONING: The method getTunnelId constructs a command string using several fields populated by the constructor. On Windows, it uses 'cmd.exe /c' and on Linux 'bash -c', both of which interpret shell metacharacters. There is no validation or escaping of these inputs before execution.",
+   "reasoning": "The method getTunnelId constructs a command string using several fields populated by the constructor. On Windows, it uses 'cmd.exe /c' and on Linux 'bash -c', both of which interpret shell metacharacters. There is no validation or escaping of these inputs before execution.",
+   "confidence": 1.0
+  }
+ ],
+ "c1f3165f8e2": [],
+ "c21fdf00fab": [],
+ "c2431b158fd": [
+  {
+   "title": "Potential OS Command Injection via Scripting Processors",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: Scripting processors allow arbitrary code execution (Groovy/etc.) which can invoke system commands via Runtime.exec() or ProcessBuilder.\nATTACK VECTOR: An attacker with permissions to configure processors can inject malicious scripts that execute OS commands on the host.\nAFFECTED NODES: processor_execute_groovy, processor_scripted_record\nAFFECTED CODE: nifi-groovyx-bundle/nifi-groovyx-processors/src/main/java/org/apache/nifi/processors/groovyx/ExecuteGroovyScript.java, nifi-scripting-bundle/nifi-scripting-processors/src/main/java/org/apache/nifi/processors/script/ScriptedRecordProcessor.java\nSEVERITY: critical\nREASONING: While these processors are designed for administrators, any lack of sandboxing in the script engine allows full OS access. The investigation goal is CWE-078, and these are the primary vectors for arbitrary execution in NiFi.",
+   "reasoning": "While these processors are designed for administrators, any lack of sandboxing in the script engine allows full OS access. The investigation goal is CWE-078, and these are the primary vectors for arbitrary execution in NiFi.",
+   "confidence": 1.0
+  }
+ ],
+ "c271afcab2a": [],
+ "c2d75645f89": [],
+ "c3554c2f8e5": [],
+ "c36d48b4cd8": [],
+ "c3ec061cd66": [
+  {
+   "title": "Path Traversal via Partial Path Prefix Match",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The startsWith() check on canonical paths does not ensure the base directory ends with a trailing slash, allowing paths that share a prefix but are different directories.\nATTACK VECTOR: If baseDirPath is '/home/user/app', a filePath of '/home/user/app_secret/file.txt' would pass the startsWith check.\nAFFECTED NODES: method_FileSecurityUtils_isFileOutsideDir\nAFFECTED CODE: src/main/java/io/whitesource/cure/FileSecurityUtils.java:isFileOutsideDir\nSEVERITY: medium\nREASONING: The implementation uses `file.getCanonicalPath().startsWith(baseDir.getCanonicalPath())`. If the base directory path does not end with a file separator, any directory starting with the same string will be validated as 'inside' the directory.",
+   "reasoning": "The implementation uses `file.getCanonicalPath().startsWith(baseDir.getCanonicalPath())`. If the base directory path does not end with a file separator, any directory starting with the same string will be validated as 'inside' the directory.",
+   "confidence": 1.0
+  }
+ ],
+ "c43f0ebf880": [],
+ "c4580b9c10b": [
+  {
+   "title": "CSS Injection via AttributeFilter",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: Unsanitized attribute values are concatenated directly into the 'style' attribute of an element.\nATTACK VECTOR: User-controlled attribute values in HTML input that are processed by AttributeFilter.\nAFFECTED NODES: attribute_filter\nAFFECTED CODE: xwiki-commons-core/xwiki-commons-xml/src/main/java/org/xwiki/xml/internal/html/filter/AttributeFilter.java:filterAttribute\nSEVERITY: medium\nREASONING: In filterAttribute, the code retrieves an attribute value and appends it to a style string: 'style.append(property).append(':').append(value);'. If 'value' contains characters like ';' or '}', an attacker can inject arbitrary CSS properties, potentially leading to XSS in older browsers or data exfiltration via CSS.",
+   "reasoning": "In filterAttribute, the code retrieves an attribute value and appends it to a style string: 'style.append(property).append(':').append(value);'. If 'value' contains characters like ';' or '}', an attacker can inject arbitrary CSS properties, potentially leading to XSS in older browsers or data exfiltration via CSS.",
+   "confidence": 1.0
+  }
+ ],
+ "c4641540f79": [],
+ "c46b7dd4bc1": [],
+ "c485e645127": [],
+ "c4d67e3f456": [],
+ "c50b48fb945": [],
+ "c50be359e12": [],
+ "c521228e5b9": [],
+ "c5283696d22": [],
+ "c5469778462": [
+  {
+   "title": "Unsafe Deserialization in Native Java Serialization",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: NativeJavaObjectInput uses standard Java ObjectInputStream without visible class filtering or allow-listing.\nATTACK VECTOR: Untrusted data sent via RPC using native Java serialization can trigger arbitrary object instantiation.\nAFFECTED NODES: native_java_object_input\nAFFECTED CODE: dubbo-serialization/dubbo-serialization-jdk/src/main/java/org/apache/dubbo/common/serialize/nativejava/NativeJavaObjectInput.java\nSEVERITY: critical\nREASONING: The code for NativeJavaObjectInput imports java.io.ObjectInputStream. Standard Java deserialization is notoriously vulnerable to RCE via gadget chains if not restricted by a JEP 290 filter or custom subclassing of resolveClass.",
+   "reasoning": "The code for NativeJavaObjectInput imports java.io.ObjectInputStream. Standard Java deserialization is notoriously vulnerable to RCE via gadget chains if not restricted by a JEP 290 filter or custom subclassing of resolveClass.",
+   "confidence": 1.0
+  }
+ ],
+ "c550eb45a84": [],
+ "c578b497d2c": [
+  {
+   "title": "Path Traversal in Archive Extraction",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The extraction process relies on FileUtils.resolveFile to determine the output path without explicit validation in the UnArchiver classes to ensure the resolved path remains within the destination directory.\nATTACK VECTOR: A maliciously crafted archive containing entries with '..' sequences in their names.\nAFFECTED NODES: abstract_class_abstractunarchiver, concrete_class_tarunarchiver, abstract_class_abstractzipunarchiver\nAFFECTED CODE: org.codehaus.plexus.archiver.AbstractUnArchiver.extractFile, org.codehaus.plexus.util.FileUtils.resolveFile\nSEVERITY: high\nREASONING: AbstractUnArchiver.extractFile calls FileUtils.resolveFile(dir, entryName). If resolveFile does not perform a canonicalization check to verify that the resulting file is a child of 'dir', an attacker can write files outside the intended directory.",
+   "reasoning": "AbstractUnArchiver.extractFile calls FileUtils.resolveFile(dir, entryName). If resolveFile does not perform a canonicalization check to verify that the resulting file is a child of 'dir', an attacker can write files outside the intended directory.",
+   "confidence": 1.0
+  }
+ ],
+ "c5f64a75a36": [
+  {
+   "title": "XSS via ImageLinkNodePostProcessorState HTML Injection",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: Direct concatenation of user-controlled 'urlRef' and 'link.getText()' into an HTML string passed to HtmlInline without escaping.\nATTACK VECTOR: User-supplied markdown link text or URL that is processed as an image link.\nAFFECTED NODES: class_imagelinknodepostprocessorstate\nAFFECTED CODE: jspwiki-markdown/src/main/java/org/apache/wiki/markdown/extensions/jspwikilinks/postprocessor/ImageLinkNodePostProcessorState.java:process()\nSEVERITY: high\nREASONING: The process() method creates a new HtmlInline object using a string built by concatenating urlRef and link.getText().toString() directly into <img> tags. Since HtmlInline typically renders its content as raw HTML, an attacker can break out of the src or alt attributes using quotes and inject arbitrary HTML/JavaScript.",
+   "reasoning": "The process() method creates a new HtmlInline object using a string built by concatenating urlRef and link.getText().toString() directly into <img> tags. Since HtmlInline typically renders its content as raw HTML, an attacker can break out of the src or alt attributes using quotes and inject arbitrary HTML/JavaScript.",
+   "confidence": 1.0
+  }
+ ],
+ "c5f854eca00": [],
+ "c605c427066": [
+  {
+   "title": "XSS in Image Plugin via Attribute Injection",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: Direct concatenation of user-controlled plugin parameters (align, caption, cssclass, style) into HTML output without sanitization.\nATTACK VECTOR: User provides a malicious value for 'align', 'caption', 'cssclass', or 'style' in the Image plugin markup.\nAFFECTED NODES: plugin_Image\nAFFECTED CODE: jspwiki-main/src/main/java/org/apache/wiki/plugin/Image.java\nSEVERITY: high\nREASONING: The code explicitly appends 'align', 'caption', 'cssclass', and 'style' variables directly into HTML tags (e.g., result.append(\" style=\"float:\" + align + \";\"\");), allowing an attacker to break out of the attribute and inject scripts.",
+   "reasoning": "The code explicitly appends 'align', 'caption', 'cssclass', and 'style' variables directly into HTML tags (e.g., result.append(\" style=\"float:\" + align + \";\"\");), allowing an attacker to break out of the attribute and inject scripts.",
+   "confidence": 1.0
+  },
+  {
+   "title": "XSS in CreoleRenderer via Preformatted Text",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: Directly appending the text content of a PRE element to the output buffer without encoding.\nATTACK VECTOR: User provides HTML tags within a preformatted block in Creole markup.\nAFFECTED NODES: class_creole_renderer\nAFFECTED CODE: jspwiki-main/src/main/java/org/apache/wiki/render/CreoleRenderer.java\nSEVERITY: medium\nREASONING: The block for PRE.equals(ce.getName()) calls sb.append( ce.getText() ) directly between PRE_START and PRE_END, which allows raw HTML injection if the text is not pre-sanitized.",
+   "reasoning": "The block for PRE.equals(ce.getName()) calls sb.append( ce.getText() ) directly between PRE_START and PRE_END, which allows raw HTML injection if the text is not pre-sanitized.",
+   "confidence": 1.0
+  }
+ ],
+ "c609be08b8f": [
+  {
+   "title": "Potential XSS via CSS Lexical Unit String Injection",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The lexicalValueToString method for SAC_STRING_VALUE and SAC_IDENT only wraps the value in quotes if it contains a space, which may be insufficient to prevent escaping the CSS string context.\nATTACK VECTOR: An attacker providing a string value containing quotes or escape sequences that are not properly neutralized before being appended to the cleaned stylesheet.\nAFFECTED NODES: class_CssValidator\nAFFECTED CODE: src/main/java/org/owasp/validator/css/CssValidator.java:lexicalValueToString\nSEVERITY: medium\nREASONING: In lexicalValueToString, for SAC_STRING_VALUE, it checks if the string contains a space to decide whether to wrap it in quotes. It does not appear to escape existing quotes within the string, which could allow an attacker to break out of the CSS string literal.",
+   "reasoning": "In lexicalValueToString, for SAC_STRING_VALUE, it checks if the string contains a space to decide whether to wrap it in quotes. It does not appear to escape existing quotes within the string, which could allow an attacker to break out of the CSS string literal.",
+   "confidence": 1.0
+  }
+ ],
+ "c65c0533ce1": [
+  {
+   "title": "Insufficient Path Traversal Protection in DefaultValidator",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The validation logic in DefaultValidator compares the input string only to the filename part of the canonical path, failing to verify that the resulting file resides within a restricted base directory.\nATTACK VECTOR: An attacker providing a path like '../../etc/passwd' may bypass the check if the logic only verifies that the input matches the final component of the canonical path, or if the base directory is not enforced.\nAFFECTED NODES: impl_default_validator\nAFFECTED CODE: src/main/java/org/owasp/esapi/reference/DefaultValidator.java\nSEVERITY: high\nREASONING: Block 4 of DefaultValidator shows a check: 'if (!input.equals(cpath))'. Since 'cpath' is derived via 'c.substring(c.lastIndexOf(File.separator) + 1)', it only contains the filename. If the input is just a filename, it passes, but if the input is a path, this check is intended to fail. However, without a base directory check, the validator cannot ensure the file is in the intended folder.",
+   "reasoning": "Block 4 of DefaultValidator shows a check: 'if (!input.equals(cpath))'. Since 'cpath' is derived via 'c.substring(c.lastIndexOf(File.separator) + 1)', it only contains the filename. If the input is just a filename, it passes, but if the input is a path, this check is intended to fail. However, without a base directory check, the validator cannot ensure the file is in the intended folder.",
+   "confidence": 1.0
+  },
+  {
+   "title": "SafeFile Does Not Prevent Directory Traversal",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: SafeFile is designed to prevent null-byte and unprintable character injections but explicitly omits directory traversal protections.\nATTACK VECTOR: Developers relying on SafeFile for path validation may inadvertently allow '..' sequences to traverse the filesystem.\nAFFECTED NODES: class_safe_file\nAFFECTED CODE: src/main/java/org/owasp/esapi/SafeFile.java\nSEVERITY: medium\nREASONING: The Javadoc for SafeFile explicitly states: 'This does _not_ prevent against directory traversal attacks.' This creates a vulnerability if the class is used as the primary security boundary for file access.",
+   "reasoning": "The Javadoc for SafeFile explicitly states: 'This does _not_ prevent against directory traversal attacks.' This creates a vulnerability if the class is used as the primary security boundary for file access.",
+   "confidence": 1.0
+  }
+ ],
+ "c6e82e35004": [
+  {
+   "title": "Path Traversal in LoadPathsImpl.loadFileFromDir",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: Insufficient validation of relative paths in loadFileFromDir; it concatenates loadPath and file.getPath() without canonicalization or checking for '..' sequences.\nATTACK VECTOR: A user providing a relative path containing '..' sequences to a file loading function.\nAFFECTED NODES: class_LoadPathsImpl\nAFFECTED CODE: src/main/java/com/github/jlangch/venice/impl/util/io/LoadPaths.java:loadFileFromDir\nSEVERITY: high\nREASONING: In loadFileFromDir, if the file is not absolute, it creates a new File(loadPath, file.getPath()). If file.getPath() contains '../', the resulting File object can point outside the intended loadPath directory. The subsequent check 'f.isFile()' only verifies existence, not that the file remains within the boundary.",
+   "reasoning": "In loadFileFromDir, if the file is not absolute, it creates a new File(loadPath, file.getPath()). If file.getPath() contains '../', the resulting File object can point outside the intended loadPath directory. The subsequent check 'f.isFile()' only verifies existence, not that the file remains within the boundary.",
+   "confidence": 1.0
+  }
+ ],
+ "c73d01018b2": [],
+ "c7775da67cd": [
+  {
+   "title": "SSRF via CSS @import",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The CssScanner.parseImportedStylesheets method performs synchronous HTTP GET requests to URIs extracted from CSS @import rules without sufficient validation of the destination.\nATTACK VECTOR: An attacker provides a CSS stylesheet containing @import rules pointing to internal network resources.\nAFFECTED NODES: method_CssScanner_parseImportedStylesheets\nAFFECTED CODE: src/main/java/org/owasp/validator/css/CssScanner.java:parseImportedStylesheets\nSEVERITY: high\nREASONING: The code explicitly uses HttpClient to fetch remote stylesheets. While it has a size limit and timeout, it does not appear to validate the URI host, allowing requests to internal IP addresses or metadata services.",
+   "reasoning": "The code explicitly uses HttpClient to fetch remote stylesheets. While it has a size limit and timeout, it does not appear to validate the URI host, allowing requests to internal IP addresses or metadata services.",
+   "confidence": 1.0
+  }
+ ],
+ "c789c42bcc9": [],
+ "c7949f44949": [],
+ "c813d4bbd51": [],
+ "c84afb2dc47": [],
+ "c8842f465be": [],
+ "c88ae7edbb1": [],
+ "c8f3823dd26": [],
+ "c8f7b60e11f": [],
+ "c900bab51da": [
+  {
+   "title": "ZipSlip Path Traversal in ZipUtil.unpack",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: Lack of validation on ZipEntry names before concatenating them with the output directory, allowing '..' sequences to escape the target folder.\nATTACK VECTOR: A maliciously crafted ZIP archive containing entries with names like '../../etc/passwd'.\nAFFECTED NODES: method_ZipUtil_unpack\nAFFECTED CODE: src/main/java/org/zeroturnaround/zip/ZipUtil.java:Unpacker.process\nSEVERITY: critical\nREASONING: The Unpacker.process method takes the result of mapper.map(zipEntry.getName()) and directly passes it to 'new File(outputDir, name)'. There is no check to verify that the resulting file path is still within the outputDir boundaries.",
+   "reasoning": "The Unpacker.process method takes the result of mapper.map(zipEntry.getName()) and directly passes it to 'new File(outputDir, name)'. There is no check to verify that the resulting file path is still within the outputDir boundaries.",
+   "confidence": 1.0
+  },
+  {
+   "title": "ZipSlip Path Traversal in ZipUtil.unwrap",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The Unwraper.process method fails to validate that the unrooted entry name does not contain path traversal sequences.\nATTACK VECTOR: A ZIP archive where entries are designed to bypass the root-shaving logic using '..' sequences.\nAFFECTED NODES: method_ZipUtil_unpack\nAFFECTED CODE: src/main/java/org/zeroturnaround/zip/ZipUtil.java:Unwraper.process\nSEVERITY: critical\nREASONING: Similar to Unpacker, Unwraper.process uses 'new File(outputDir, name)' where 'name' is derived from the zip entry. Shaving the root does not prevent traversal if the remaining part of the name contains '..'.",
+   "reasoning": "Similar to Unpacker, Unwraper.process uses 'new File(outputDir, name)' where 'name' is derived from the zip entry. Shaving the root does not prevent traversal if the remaining part of the name contains '..'.",
+   "confidence": 1.0
+  },
+  {
+   "title": "ZipSlip Path Traversal in Zips.UnpackingCallback",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: Lack of validation on zip entry names before concatenating them with the destination directory in UnpackingCallback.process.\nATTACK VECTOR: A ZIP archive containing entries with names like '../../etc/passwd' processed via the Zips fluent API.\nAFFECTED NODES: class_Zips\nAFFECTED CODE: src/main/java/org/zeroturnaround/zip/Zips.java:UnpackingCallback.process\nSEVERITY: critical\nREASONING: The UnpackingCallback.process method creates a File using 'new File(destination, entryName)' where entryName is taken directly from zipEntry.getName(). There is no check to ensure the resulting path is within the destination directory.",
+   "reasoning": "The UnpackingCallback.process method creates a File using 'new File(destination, entryName)' where entryName is taken directly from zipEntry.getName(). There is no check to ensure the resulting path is within the destination directory.",
+   "confidence": 1.0
+  }
+ ],
+ "c91b0a34df2": [],
+ "c92daef499d": [],
+ "c972bb0614f": [
+  {
+   "title": "CSS Value Validation Bypass via Case Sensitivity",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The validator normalizes values to lowercase for comparison against allowed values/regexes, but the original case-preserved value may be used in the output if the policy allows it, potentially bypassing filters that expect specific casing or allowing browser-specific bypasses.\nATTACK VECTOR: Input CSS values with mixed casing that normalize to an allowed value but are interpreted differently by the browser.\nAFFECTED NODES: method_CssValidator_validateValue\nAFFECTED CODE: src/main/java/org/owasp/validator/css/CssValidator.java:validateValue\nSEVERITY: medium\nREASONING: In method_CssValidator_validateValue, the input 'value' is converted to lowercase before being checked against allowed values and regexes. If the output serialization uses the original tainted value or if the browser interprets the case-preserved value in a way that bypasses the intended policy, XSS could be possible.",
+   "reasoning": "In method_CssValidator_validateValue, the input 'value' is converted to lowercase before being checked against allowed values and regexes. If the output serialization uses the original tainted value or if the browser interprets the case-preserved value in a way that bypasses the intended policy, XSS could be possible.",
+   "confidence": 1.0
+  },
+  {
+   "title": "XSS via CSS String Value Quoting",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The lexicalValueToString method manually adds double quotes to string values containing spaces, but does not appear to escape existing quotes within the string value.\nATTACK VECTOR: Injecting double quotes into a CSS string value to break out of the attribute or style context.\nAFFECTED NODES: method_CssValidator_validateValue\nAFFECTED CODE: src/main/java/org/owasp/validator/css/CssValidator.java:lexicalValueToString\nSEVERITY: high\nREASONING: In method_CssValidator_validateValue's lexicalValueToString helper, if a SAC_STRING_VALUE contains a space, it is wrapped in quotes: \"stringValue\". If stringValue itself contains a quote, it could lead to an injection vulnerability in the resulting CSS/HTML.",
+   "reasoning": "In method_CssValidator_validateValue's lexicalValueToString helper, if a SAC_STRING_VALUE contains a space, it is wrapped in quotes: \"stringValue\". If stringValue itself contains a quote, it could lead to an injection vulnerability in the resulting CSS/HTML.",
+   "confidence": 1.0
+  }
+ ],
+ "c9c07e1c835": [
+  {
+   "title": "XSS via Unsanitized Plugin Output",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The WikiPlugin.execute interface returns a String described as 'HTML, ready to be included into the rendered page', implying the renderer trusts the plugin output without further sanitization.\nATTACK VECTOR: A user with permission to add plugin calls to a wiki page can provide malicious parameters that a plugin reflects directly into its return string.\nAFFECTED NODES: func_plugin_execute\nAFFECTED CODE: org.apache.wiki.api.plugin.WikiPlugin.execute\nSEVERITY: high\nREASONING: The contract for WikiPlugin.execute explicitly states it returns HTML ready for inclusion. If any plugin implementation fails to escape its parameters before returning the HTML string, it creates a direct XSS vector.",
+   "reasoning": "The contract for WikiPlugin.execute explicitly states it returns HTML ready for inclusion. If any plugin implementation fails to escape its parameters before returning the HTML string, it creates a direct XSS vector.",
+   "confidence": 1.0
+  }
+ ],
+ "c9e48576994": [],
+ "ca199c321b8": [],
+ "cace18fd588": [],
+ "cadf7438c5e": [],
+ "cb5d3e69c22": [
+  {
+   "title": "Unsafe Throwable Unmarshalling via Reflection",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The 'looseUnmarsalThrowable' method likely uses a class name read directly from the wire to instantiate a Throwable object via reflection.\nATTACK VECTOR: An attacker provides a malicious class name in the wire format that, when instantiated, triggers unsafe side effects or gadget chains.\nAFFECTED NODES: marshaller_base_data_stream\nAFFECTED CODE: activemq-openwire-legacy/src/main/java/org/apache/activemq/openwire/v2/BaseDataStreamMarshaller.java:looseUnmarsalThrowable\nSEVERITY: high\nREASONING: Block 6 of BaseDataStreamMarshaller shows 'looseMarshalThrowable' writing the class name of the throwable to the wire. The corresponding 'looseUnmarsalThrowable' (called in the same block) likely reads this string and uses it to instantiate the object, which is a classic pattern for unsafe deserialization/code injection.",
+   "reasoning": "Block 6 of BaseDataStreamMarshaller shows 'looseMarshalThrowable' writing the class name of the throwable to the wire. The corresponding 'looseUnmarsalThrowable' (called in the same block) likely reads this string and uses it to instantiate the object, which is a classic pattern for unsafe deserialization/code injection.",
+   "confidence": 1.0
+  }
+ ],
+ "cb93f09e370": [],
+ "cbdf02180e2": [],
+ "cbe39df10f2": [],
+ "cc09ef2daa8": [],
+ "cc1c5f092e1": [],
+ "cc527d70f9a": [],
+ "cc5f9bc5f01": [],
+ "cd17287603b": [],
+ "cd18abace78": [],
+ "cd610bd47ad": [
+  {
+   "title": "Arbitrary Type Instantiation via SecurityMapper Bypass",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The SecurityMapper relies on a list of TypePermission objects. If a permissive permission (like AnyTypePermission) is added or if the default configuration is too broad, arbitrary classes can be instantiated.\nATTACK VECTOR: A malicious XML/Binary payload specifying a gadget class that executes OS commands in its constructor or during unmarshalling.\nAFFECTED NODES: class_SecurityMapper, class_AnyTypePermission\nAFFECTED CODE: xstream/src/java/com/thoughtworks/xstream/mapper/SecurityMapper.java:realClass\nSEVERITY: critical\nREASONING: While the SecurityMapper provides a framework for whitelisting, the actual security depends on the configuration. If AnyTypePermission is used or if the whitelist is overly permissive, it allows the instantiation of gadget classes leading to RCE/CWE-078.",
+   "reasoning": "While the SecurityMapper provides a framework for whitelisting, the actual security depends on the configuration. If AnyTypePermission is used or if the whitelist is overly permissive, it allows the instantiation of gadget classes leading to RCE/CWE-078.",
+   "confidence": 1.0
+  }
+ ],
+ "cd7bd2c6950": [],
+ "cd8f37c1ab8": [
+  {
+   "title": "Command Injection in KubeflowTask via sh -c",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: User-controlled input is passed to OSUtils.exeShell using 'sh -c', allowing shell metacharacters to execute arbitrary commands.\nATTACK VECTOR: A user with permissions to define Kubeflow tasks can inject shell commands into the YAML path or parameters used in buildDeleteCommand.\nAFFECTED NODES: plugin_task_system\nAFFECTED CODE: dolphinscheduler-task-plugin/dolphinscheduler-task-kubeflow/src/main/java/org/apache/dolphinscheduler/plugin/kubeflow/KubeflowTask.java:runCommand\nSEVERITY: critical\nREASONING: The code explicitly calls OSUtils.exeShell(new String[]{\"sh\", \"-c\", command}), which is a textbook command injection vulnerability if 'command' is not strictly sanitized.",
+   "reasoning": "The code explicitly calls OSUtils.exeShell(new String[]{\"sh\", \"-c\", command}), which is a textbook command injection vulnerability if 'command' is not strictly sanitized.",
+   "confidence": 1.0
+  }
+ ],
+ "cdc1a26b026": [
+  {
+   "title": "Potential Path Traversal in IgLoader Resource Loading",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The resource loading logic in IgLoader relies on Common.isNetworkPath(src) to distinguish between network and local paths, but may not sufficiently validate local paths against a restricted directory.\nATTACK VECTOR: If an attacker can control the 'src' parameter passed to loadIgSourceForVersion, they may be able to specify local file paths using traversal sequences (e.g., ../) if isNetworkPath returns false.\nAFFECTED NODES: validator_engine\nAFFECTED CODE: org.hl7.fhir.validation/src/main/java/org/hl7/fhir/validation/IgLoader.java:loadIgSourceForVersion\nSEVERITY: high\nREASONING: The code explicitly checks for network paths and then branches. If the 'else' branch (not shown in full but implied by the logic) handles local file system access without strict path normalization and sandboxing, it is a classic CWE-022 candidate.",
+   "reasoning": "The code explicitly checks for network paths and then branches. If the 'else' branch (not shown in full but implied by the logic) handles local file system access without strict path normalization and sandboxing, it is a classic CWE-022 candidate.",
+   "confidence": 1.0
+  }
+ ],
+ "ce049674bdd": [
+  {
+   "title": "Potential Canonicalization Bypass via Mixed Encoding",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The DefaultEncoder.canonicalize method relies on configuration (getAllowMultipleEncoding, getAllowMixedEncoding) to determine strictness, which may be misconfigured.\nATTACK VECTOR: Using mixed or multiple encoding layers to bypass validation if the security configuration is set to allow them.\nAFFECTED NODES: impl_default_encoder\nAFFECTED CODE: src/main/java/org/owasp/esapi/reference/DefaultEncoder.java\nSEVERITY: high\nREASONING: If 'AllowMultipleEncoding' or 'AllowMixedEncoding' is true, an attacker can hide payloads using nested encoding that the canonicalizer will not fully flatten, bypassing subsequent validation.",
+   "reasoning": "If 'AllowMultipleEncoding' or 'AllowMixedEncoding' is true, an attacker can hide payloads using nested encoding that the canonicalizer will not fully flatten, bypassing subsequent validation.",
+   "confidence": 1.0
+  }
+ ],
+ "ce07ae15c99": [],
+ "ce144ab6545": [
+  {
+   "title": "CSS URI-based XSS via Insufficient URL Validation",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The `lexicalValueToString` method for `SAC_URI` simply wraps the raw string value in `url()`, and `isValidProperty` relies on `validateValue` which may not strictly validate the URI scheme (e.g., allowing `javascript:`).\nATTACK VECTOR: Inject a CSS property that accepts a URI (e.g., `background-image`) with a `javascript:` pseudo-protocol.\nAFFECTED NODES: method_lexicalValueToString, method_isValidProperty\nAFFECTED CODE: org.owasp.validator.css.CssValidator.lexicalValueToString, org.owasp.validator.css.CssValidator.isValidProperty\nSEVERITY: high\nREASONING: If the policy allows a property that takes a URI, and the `validateValue` method (not yet fully inspected) does not explicitly block `javascript:` or `data:` URIs, an attacker can achieve XSS through CSS.",
+   "reasoning": "If the policy allows a property that takes a URI, and the `validateValue` method (not yet fully inspected) does not explicitly block `javascript:` or `data:` URIs, an attacker can achieve XSS through CSS.",
+   "confidence": 1.0
+  }
+ ],
+ "ce24caeb213": [],
+ "ce7fa55e706": [],
+ "cf10ea9f18c": [],
+ "cf6916c2463": [],
+ "cfaa7686b1b": [],
+ "cfd6cd29a8e": [
+  {
+   "title": "ZipSlip in ZipMisc.unzip",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: Lack of validation for ZipEntry names during extraction, allowing '..' sequences to escape the target directory.\nATTACK VECTOR: A maliciously crafted ZIP file provided via P2BootstrapInstallation.install() or other unzip calls.\nAFFECTED NODES: util_ZipMisc\nAFFECTED CODE: src/main/java/com/diffplug/gradle/ZipMisc.java:unzip\nSEVERITY: high\nREASONING: The ZipMisc utility is used to unzip bootstrap installations. If unzip() does not verify that the destination path is within the target directory, an attacker can overwrite arbitrary files on the system.",
+   "reasoning": "The ZipMisc utility is used to unzip bootstrap installations. If unzip() does not verify that the destination path is within the target directory, an attacker can overwrite arbitrary files on the system.",
+   "confidence": 1.0
+  },
+  {
+   "title": "Path Traversal in FileMisc.writeToken",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The 'name' parameter is used directly to create a File object without checking for path traversal sequences.\nATTACK VECTOR: User-controlled input passed as the 'name' argument to writeToken via WorkspaceRegistry or other callers.\nAFFECTED NODES: util_FileMisc\nAFFECTED CODE: src/main/java/com/diffplug/gradle/FileMisc.java:writeToken\nSEVERITY: medium\nREASONING: FileMisc.writeToken(File dir, String name) creates a file using the provided name. If 'name' contains '..', it can write files outside the intended 'dir'.",
+   "reasoning": "FileMisc.writeToken(File dir, String name) creates a file using the provided name. If 'name' contains '..', it can write files outside the intended 'dir'.",
+   "confidence": 1.0
+  }
+ ],
+ "cfe9f7742c2": []
+}

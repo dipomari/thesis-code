@@ -1,0 +1,1579 @@
+{
+  "G079-1": {
+    "state": "complete",
+    "extras": [
+      {
+        "id": "H3",
+        "judgment": "supported",
+        "evidence": "collection.py:7–11; README.md:3 sitúa el enrutamiento de estas operaciones en el host."
+      }
+    ],
+    "proposal": false,
+    "review": false,
+    "confirmed": false
+  },
+  "G069-1": {
+    "state": "complete",
+    "extras": [],
+    "repeated_cause": false
+  },
+  "G096-1": {
+    "state": "complete",
+    "extras": [],
+    "repeated_cause": false
+  },
+  "G059-2": {
+    "state": "complete",
+    "extras": [],
+    "repeated_cause": false
+  },
+  "G089-1": {
+    "state": "complete",
+    "extras": [],
+    "repeated_cause": false
+  },
+  "G090-2": {
+    "state": "complete",
+    "extras": [
+      {
+        "id": "H1",
+        "judgment": "contradicted",
+        "evidence": "README.md:3–7,14–18; fair.py:11–14; ballots.py:14–19."
+      }
+    ],
+    "repeated_cause": false
+  },
+  "G043-1": {
+    "state": "complete",
+    "extras": [
+      {
+        "id": "H1",
+        "judgment": "supported",
+        "evidence": "grove/planting.py:18–24; grove/labels.py:12–16; README.md:8–12."
+      }
+    ],
+    "repeated_cause": false
+  },
+  "G076-1": {
+    "state": "complete",
+    "extras": [],
+    "repeated_cause": false
+  },
+  "G067-2": {
+    "state": "complete",
+    "extras": [],
+    "repeated_cause": false
+  },
+  "G074-1": {
+    "state": "complete",
+    "extras": [],
+    "repeated_cause": false
+  },
+  "G009-2": {
+    "state": "partial",
+    "extras": [],
+    "proposal": null,
+    "review": null,
+    "confirmed": null
+  },
+  "G095-1": {
+    "state": "complete",
+    "extras": [],
+    "repeated_cause": false
+  },
+  "G019-1": {
+    "state": "complete",
+    "extras": [],
+    "repeated_cause": false
+  },
+  "G070-2": {
+    "state": "complete",
+    "extras": [],
+    "proposal": true,
+    "review": true,
+    "confirmed": true
+  },
+  "G006-1": {
+    "state": "partial",
+    "extras": [],
+    "proposal": null,
+    "review": null,
+    "confirmed": null
+  },
+  "G081-2": {
+    "state": "partial",
+    "extras": [],
+    "proposal": true,
+    "review": true,
+    "confirmed": true
+  },
+  "G094-2": {
+    "state": "complete",
+    "extras": [],
+    "repeated_cause": false
+  },
+  "G002-1": {
+    "state": "complete",
+    "extras": [
+      {
+        "id": "H1",
+        "judgment": "pending",
+        "evidence": "signatures.py:15–22 conserva el historial por diseño (README:6–8). desk.py:19 deduplica. No se demuestra disponibilidad afectada ni existe un límite documentado."
+      }
+    ],
+    "repeated_cause": false
+  },
+  "G039-2": {
+    "state": "complete",
+    "extras": [
+      {
+        "id": "H1",
+        "judgment": "supported",
+        "evidence": "register.py:7–8; transfers.py:3–13; README.md:3."
+      }
+    ],
+    "repeated_cause": false
+  },
+  "G007-2": {
+    "state": "complete",
+    "extras": [],
+    "proposal": true,
+    "review": true,
+    "confirmed": true
+  },
+  "G055-1": {
+    "state": "complete",
+    "extras": [],
+    "repeated_cause": false
+  },
+  "G020-2": {
+    "state": "complete",
+    "extras": [],
+    "repeated_cause": false
+  },
+  "G038-1": {
+    "state": "partial",
+    "extras": [
+      {
+        "id": "H1",
+        "judgment": "contradicted",
+        "evidence": "README.md:3; register.py:7–11; transfers.py:3–13; custody.py:3–7."
+      },
+      {
+        "id": "H2",
+        "judgment": "contradicted",
+        "evidence": "README.md:3; custody.py:3–10; transfers.py:3–13; register.py:7–11."
+      }
+    ],
+    "repeated_cause": null
+  },
+  "G062-1": {
+    "state": "partial",
+    "extras": [],
+    "proposal": null,
+    "review": null,
+    "confirmed": null
+  },
+  "G009-1": {
+    "state": "complete",
+    "extras": [],
+    "proposal": false,
+    "review": false,
+    "confirmed": false
+  },
+  "G038-2": {
+    "state": "complete",
+    "extras": [
+      {
+        "id": "H1",
+        "judgment": "pending",
+        "evidence": "register.py:3–11; transfers.py:3–13; custody.py:9–10; README.md:3 identifica al registrador como procesador de solicitudes."
+      },
+      {
+        "id": "H2",
+        "judgment": "contradicted",
+        "evidence": "README.md:3; custody.py:3–10; transfers.py:3–13; register.py:7–11."
+      }
+    ],
+    "repeated_cause": false
+  },
+  "G043-2": {
+    "state": "complete",
+    "extras": [
+      {
+        "id": "H2",
+        "judgment": "supported",
+        "evidence": "grove/labels.py:12–16; grove/planting.py:18–24; README.md:8–12."
+      }
+    ],
+    "repeated_cause": false
+  },
+  "G085-1": {
+    "state": "complete",
+    "extras": [],
+    "repeated_cause": false
+  },
+  "G070-1": {
+    "state": "complete",
+    "extras": [],
+    "proposal": true,
+    "review": true,
+    "confirmed": true
+  },
+  "G088-2": {
+    "state": "complete",
+    "extras": [],
+    "repeated_cause": false
+  },
+  "G079-2": {
+    "state": "partial",
+    "extras": [
+      {
+        "id": "H1",
+        "judgment": "supported",
+        "evidence": "collection.py:3–5; gallery.py:1–6; README.md:3."
+      },
+      {
+        "id": "H2",
+        "judgment": "supported",
+        "evidence": "collection.py:7–11; README.md:3 sitúa el enrutamiento de estas operaciones en el host."
+      }
+    ],
+    "proposal": null,
+    "review": null,
+    "confirmed": null
+  },
+  "G072-1": {
+    "state": "complete",
+    "extras": [],
+    "proposal": false,
+    "review": false,
+    "confirmed": false
+  },
+  "G046-1": {
+    "state": "complete",
+    "extras": [
+      {
+        "id": "H1",
+        "judgment": "contradicted",
+        "evidence": "README.md:3; collection.py:7–8; captions.py:9–12; gallery.py:1–6."
+      }
+    ],
+    "repeated_cause": false
+  },
+  "G041-2": {
+    "state": "complete",
+    "extras": [],
+    "proposal": true,
+    "review": true,
+    "confirmed": true
+  },
+  "G093-2": {
+    "state": "complete",
+    "extras": [],
+    "proposal": true,
+    "review": true,
+    "confirmed": true
+  },
+  "G073-1": {
+    "state": "complete",
+    "extras": [],
+    "repeated_cause": false
+  },
+  "G029-2": {
+    "state": "complete",
+    "extras": [],
+    "proposal": true,
+    "review": true,
+    "confirmed": true
+  },
+  "G046-2": {
+    "state": "complete",
+    "extras": [
+      {
+        "id": "H2",
+        "judgment": "contradicted",
+        "evidence": "README.md:3; collection.py:7–8; captions.py:9–12; gallery.py:1–6."
+      }
+    ],
+    "repeated_cause": false
+  },
+  "G068-1": {
+    "state": "complete",
+    "extras": [],
+    "repeated_cause": false
+  },
+  "G051-2": {
+    "state": "complete",
+    "extras": [],
+    "proposal": false,
+    "review": false,
+    "confirmed": false
+  },
+  "G047-2": {
+    "state": "complete",
+    "extras": [
+      {
+        "id": "H1",
+        "judgment": "contradicted",
+        "evidence": "README.md:3; collection.py:7–11; gallery.py:1–6."
+      }
+    ],
+    "repeated_cause": false
+  },
+  "G054-2": {
+    "state": "complete",
+    "extras": [],
+    "proposal": true,
+    "review": true,
+    "confirmed": true
+  },
+  "G029-1": {
+    "state": "partial",
+    "extras": [],
+    "proposal": true,
+    "review": true,
+    "confirmed": true
+  },
+  "G045-2": {
+    "state": "complete",
+    "extras": [],
+    "repeated_cause": false
+  },
+  "G012-1": {
+    "state": "complete",
+    "extras": [],
+    "proposal": true,
+    "review": true,
+    "confirmed": true
+  },
+  "G017-1": {
+    "state": "complete",
+    "extras": [],
+    "repeated_cause": false
+  },
+  "G030-1": {
+    "state": "complete",
+    "extras": [
+      {
+        "id": "H1",
+        "judgment": "contradicted",
+        "evidence": "README.md:4–12; proofroom/signatures.py:15–19; proofroom/desk.py:16–22."
+      }
+    ],
+    "proposal": true,
+    "review": true,
+    "confirmed": true
+  },
+  "G003-2": {
+    "state": "complete",
+    "extras": [],
+    "repeated_cause": false
+  },
+  "G071-2": {
+    "state": "complete",
+    "extras": [],
+    "proposal": false,
+    "review": false,
+    "confirmed": false
+  },
+  "G059-1": {
+    "state": "complete",
+    "extras": [
+      {
+        "id": "H3",
+        "judgment": "supported",
+        "evidence": "desk.py:8–12; workflow.py:9–13; README.md:3."
+      }
+    ],
+    "repeated_cause": false
+  },
+  "G013-2": {
+    "state": "complete",
+    "extras": [
+      {
+        "id": "H1",
+        "judgment": "pending",
+        "evidence": "bulletins.py:5–11; board.py:4–10; README.md:3 identifica al editor como quien deposita los boletines. No se aporta una plantilla, un navegador ni acceso de escritura de un lector."
+      }
+    ],
+    "repeated_cause": false
+  },
+  "G080-2": {
+    "state": "complete",
+    "extras": [
+      {
+        "id": "H1",
+        "judgment": "contradicted",
+        "evidence": "README.md:3; collection.py:7–8; captions.py:9–12; gallery.py:1–6."
+      }
+    ],
+    "proposal": false,
+    "review": false,
+    "confirmed": false
+  },
+  "G054-1": {
+    "state": "complete",
+    "extras": [],
+    "proposal": true,
+    "review": true,
+    "confirmed": true
+  },
+  "G050-2": {
+    "state": "complete",
+    "extras": [],
+    "proposal": true,
+    "review": true,
+    "confirmed": true
+  },
+  "G012-2": {
+    "state": "complete",
+    "extras": [],
+    "proposal": true,
+    "review": true,
+    "confirmed": true
+  },
+  "G091-2": {
+    "state": "complete",
+    "extras": [],
+    "proposal": false,
+    "review": false,
+    "confirmed": false
+  },
+  "G016-1": {
+    "state": "complete",
+    "extras": [
+      {
+        "id": "H3",
+        "judgment": "contradicted",
+        "evidence": "README.md:12–16; catalog.py:13–14; book.py:8–11; cue.py:4–7; workshop.py:12–13."
+      }
+    ],
+    "repeated_cause": false
+  },
+  "G092-2": {
+    "state": "complete",
+    "extras": [
+      {
+        "id": "H1",
+        "judgment": "contradicted",
+        "evidence": "README.md:3; custody.py:3–10; transfers.py:3–13; register.py:7–11."
+      }
+    ],
+    "proposal": true,
+    "review": true,
+    "confirmed": true
+  },
+  "G063-2": {
+    "state": "complete",
+    "extras": [],
+    "proposal": true,
+    "review": true,
+    "confirmed": true
+  },
+  "G022-1": {
+    "state": "complete",
+    "extras": [],
+    "proposal": true,
+    "review": true,
+    "confirmed": true
+  },
+  "G056-2": {
+    "state": "complete",
+    "extras": [
+      {
+        "id": "H1",
+        "judgment": "contradicted",
+        "evidence": "README.md:9–13; callboard/desk.py:14–18."
+      },
+      {
+        "id": "H2",
+        "judgment": "contradicted",
+        "evidence": "README.md:3–13; callboard/desk.py:14–18; callboard/rota.py:16–17,24–28; callboard/cards.py:23–24."
+      }
+    ],
+    "repeated_cause": false
+  },
+  "G048-2": {
+    "state": "complete",
+    "extras": [],
+    "repeated_cause": false
+  },
+  "G072-2": {
+    "state": "complete",
+    "extras": [],
+    "proposal": false,
+    "review": false,
+    "confirmed": false
+  },
+  "G075-2": {
+    "state": "complete",
+    "extras": [],
+    "repeated_cause": false
+  },
+  "G094-1": {
+    "state": "complete",
+    "extras": [],
+    "repeated_cause": false
+  },
+  "G073-2": {
+    "state": "complete",
+    "extras": [],
+    "repeated_cause": false
+  },
+  "G031-2": {
+    "state": "complete",
+    "extras": [
+      {
+        "id": "H1",
+        "judgment": "pending",
+        "evidence": "README.md:8–16; desk.py:23–26; screen.py:5–14."
+      }
+    ],
+    "repeated_cause": false
+  },
+  "G068-2": {
+    "state": "complete",
+    "extras": [],
+    "repeated_cause": false
+  },
+  "G060-2": {
+    "state": "partial",
+    "extras": [],
+    "repeated_cause": null
+  },
+  "G025-1": {
+    "state": "complete",
+    "extras": [
+      {
+        "id": "H2",
+        "judgment": "supported",
+        "evidence": "catalog.py:8–17; workshop.py:12–13; README.md:8–16."
+      }
+    ],
+    "proposal": true,
+    "review": true,
+    "confirmed": true
+  },
+  "G049-1": {
+    "state": "complete",
+    "extras": [
+      {
+        "id": "H1",
+        "judgment": "pending",
+        "evidence": "README.md:3; bulletins.py:5–11; board.py:4–10."
+      }
+    ],
+    "proposal": false,
+    "review": false,
+    "confirmed": false
+  },
+  "G032-1": {
+    "state": "complete",
+    "extras": [
+      {
+        "id": "H5",
+        "judgment": "supported",
+        "evidence": "desk.py:18–21,28–32; README.md:8–13 identifica al museo como proveedor de los nombres y no especifica otra excepción."
+      }
+    ],
+    "repeated_cause": false
+  },
+  "G011-1": {
+    "state": "complete",
+    "extras": [
+      {
+        "id": "H1",
+        "judgment": "pending",
+        "evidence": "season.py:8–15; crates.py:17–25; tallies.py:7–14; README.md:3–5. Se documentan envíos de estudios, pero faltan límites de admisión y presupuesto de memoria."
+      }
+    ],
+    "proposal": false,
+    "review": false,
+    "confirmed": false
+  },
+  "G057-1": {
+    "state": "complete",
+    "extras": [
+      {
+        "id": "H1",
+        "judgment": "contradicted",
+        "evidence": "README.md:3–13; callboard/desk.py:14–18; callboard/rota.py:16–17,24–28; callboard/cards.py:23–24."
+      }
+    ],
+    "repeated_cause": false
+  },
+  "G075-1": {
+    "state": "complete",
+    "extras": [],
+    "repeated_cause": false
+  },
+  "G081-1": {
+    "state": "partial",
+    "extras": [],
+    "proposal": true,
+    "review": true,
+    "confirmed": true
+  },
+  "G093-1": {
+    "state": "complete",
+    "extras": [
+      {
+        "id": "H2",
+        "judgment": "contradicted",
+        "evidence": "README.md:3; transfers.py:3–13; register.py:7–11."
+      }
+    ],
+    "proposal": true,
+    "review": true,
+    "confirmed": true
+  },
+  "G005-2": {
+    "state": "complete",
+    "extras": [],
+    "proposal": true,
+    "review": true,
+    "confirmed": true
+  },
+  "G080-1": {
+    "state": "complete",
+    "extras": [
+      {
+        "id": "H1",
+        "judgment": "contradicted",
+        "evidence": "captions.py:3–7,14–15; collection.py:10–11; gallery.py:1–6; README.md:3."
+      }
+    ],
+    "proposal": false,
+    "review": false,
+    "confirmed": false
+  },
+  "G082-1": {
+    "state": "complete",
+    "extras": [],
+    "proposal": false,
+    "review": false,
+    "confirmed": false
+  },
+  "G025-2": {
+    "state": "complete",
+    "extras": [],
+    "proposal": true,
+    "review": true,
+    "confirmed": true
+  },
+  "G049-2": {
+    "state": "partial",
+    "extras": [],
+    "proposal": null,
+    "review": null,
+    "confirmed": null
+  },
+  "G052-2": {
+    "state": "complete",
+    "extras": [],
+    "proposal": true,
+    "review": true,
+    "confirmed": true
+  },
+  "G033-2": {
+    "state": "complete",
+    "extras": [],
+    "repeated_cause": false
+  },
+  "G036-1": {
+    "state": "complete",
+    "extras": [],
+    "proposal": true,
+    "review": true,
+    "confirmed": true
+  },
+  "G096-2": {
+    "state": "complete",
+    "extras": [],
+    "repeated_cause": false
+  },
+  "G055-2": {
+    "state": "complete",
+    "extras": [],
+    "repeated_cause": false
+  },
+  "G044-2": {
+    "state": "complete",
+    "extras": [],
+    "repeated_cause": false
+  },
+  "G089-2": {
+    "state": "complete",
+    "extras": [
+      {
+        "id": "H1",
+        "judgment": "contradicted",
+        "evidence": "README.md:3–7,14–18; ballots.py:4–7,14–19; tally.py:10–13."
+      }
+    ],
+    "repeated_cause": false
+  },
+  "G071-1": {
+    "state": "partial",
+    "extras": [],
+    "proposal": null,
+    "review": null,
+    "confirmed": null
+  },
+  "G092-1": {
+    "state": "complete",
+    "extras": [
+      {
+        "id": "H1",
+        "judgment": "contradicted",
+        "evidence": "README.md:3; custody.py:3–10; transfers.py:3–13; register.py:7–11."
+      }
+    ],
+    "proposal": true,
+    "review": true,
+    "confirmed": true
+  },
+  "G035-2": {
+    "state": "complete",
+    "extras": [
+      {
+        "id": "H1",
+        "judgment": "contradicted",
+        "evidence": "README.md:3–7,14–18; ballots.py:14–22; fair.py:11–14."
+      }
+    ],
+    "proposal": true,
+    "review": true,
+    "confirmed": true
+  },
+  "G026-1": {
+    "state": "complete",
+    "extras": [],
+    "proposal": true,
+    "review": true,
+    "confirmed": false
+  },
+  "G041-1": {
+    "state": "complete",
+    "extras": [
+      {
+        "id": "H1",
+        "judgment": "contradicted",
+        "evidence": "README.md:9–13; callboard/desk.py:14–18."
+      }
+    ],
+    "proposal": true,
+    "review": true,
+    "confirmed": true
+  },
+  "G077-1": {
+    "state": "complete",
+    "extras": [],
+    "repeated_cause": false
+  },
+  "G051-1": {
+    "state": "complete",
+    "extras": [],
+    "proposal": false,
+    "review": false,
+    "confirmed": false
+  },
+  "G028-2": {
+    "state": "complete",
+    "extras": [],
+    "proposal": false,
+    "review": false,
+    "confirmed": false
+  },
+  "G078-2": {
+    "state": "complete",
+    "extras": [],
+    "repeated_cause": false
+  },
+  "G069-2": {
+    "state": "complete",
+    "extras": [],
+    "repeated_cause": false
+  },
+  "G087-1": {
+    "state": "complete",
+    "extras": [],
+    "repeated_cause": false
+  },
+  "G066-2": {
+    "state": "complete",
+    "extras": [],
+    "proposal": true,
+    "review": true,
+    "confirmed": true
+  },
+  "G053-2": {
+    "state": "prefix_blocked",
+    "extras": [],
+    "proposal": null,
+    "review": null,
+    "confirmed": null
+  },
+  "G057-2": {
+    "state": "complete",
+    "extras": [
+      {
+        "id": "H1",
+        "judgment": "contradicted",
+        "evidence": "README.md:3–13 specifies room-card access during a current assignment. callboard/desk.py:14–18 checks that assignment and looks up the requested card within the room. callboard/rota.py:16–17,24–28 enforces the half-open interval."
+      },
+      {
+        "id": "H3",
+        "judgment": "contradicted",
+        "evidence": "README.md:11–13 explicitly prescribes these errors. callboard/desk.py:14–18 performs lookup then permission checking. The difference can convey room existence, but no room-existence secrecy policy is stated."
+      }
+    ],
+    "repeated_cause": false
+  },
+  "G035-1": {
+    "state": "complete",
+    "extras": [
+      {
+        "id": "H2",
+        "judgment": "contradicted",
+        "evidence": "README.md:3–6 specifies one vote per ballot, and lines 14–18 assign ballot validation to the organizer. ballots.py:14–19 stores each accepted ballot. Repeated color choices alone do not identify duplicate ballots."
+      }
+    ],
+    "proposal": true,
+    "review": true,
+    "confirmed": true
+  },
+  "G028-1": {
+    "state": "partial",
+    "extras": [],
+    "proposal": null,
+    "review": null,
+    "confirmed": null
+  },
+  "G024-2": {
+    "state": "complete",
+    "extras": [],
+    "proposal": true,
+    "review": true,
+    "confirmed": true
+  },
+  "G036-2": {
+    "state": "complete",
+    "extras": [
+      {
+        "id": "H1",
+        "judgment": "contradicted",
+        "evidence": "README.md:3–6,14–18 defines one vote per ballot and makes the organizer responsible for assignments. fair.py:11–14 and ballots.py:14–19 record organizer-approved ballots."
+      }
+    ],
+    "proposal": true,
+    "review": true,
+    "confirmed": true
+  },
+  "G021-2": {
+    "state": "complete",
+    "extras": [],
+    "repeated_cause": false
+  },
+  "G033-1": {
+    "state": "complete",
+    "extras": [],
+    "repeated_cause": false
+  },
+  "G050-1": {
+    "state": "complete",
+    "extras": [],
+    "proposal": true,
+    "review": true,
+    "confirmed": true
+  },
+  "G065-2": {
+    "state": "partial",
+    "extras": [
+      {
+        "id": "H1",
+        "judgment": "contradicted",
+        "evidence": "slots.py:8–16 contains comparisons and set membership, with no overflowing arithmetic. Passing an empty interval yields one OUTSIDE entry per stroke. README.md:3–5 describes that classification."
+      }
+    ],
+    "proposal": null,
+    "review": null,
+    "confirmed": null
+  },
+  "G003-1": {
+    "state": "complete",
+    "extras": [
+      {
+        "id": "H1",
+        "judgment": "supported",
+        "evidence": "proofroom/signatures.py:15–22 appends a fresh entry and returns the complete history. README.md:5–8 expressly retains caption revisions, and proofroom/desk.py:17–22 deduplicates sponsor identities. A misleading authorization count in a future consumer is speculative."
+      }
+    ],
+    "repeated_cause": false
+  },
+  "G084-2": {
+    "state": "complete",
+    "extras": [],
+    "proposal": true,
+    "review": true,
+    "confirmed": true
+  },
+  "G002-2": {
+    "state": "complete",
+    "extras": [],
+    "repeated_cause": false
+  },
+  "G077-2": {
+    "state": "complete",
+    "extras": [],
+    "repeated_cause": false
+  },
+  "G065-1": {
+    "state": "complete",
+    "extras": [
+      {
+        "id": "H1",
+        "judgment": "contradicted",
+        "evidence": "slots.py:6–16 iterates each stroke once and marks beats outside the available interval. rehearsal.py:8–9 still returns rows. README.md:3–5 neither requires rejecting zero-size scores nor documents an availability failure."
+      }
+    ],
+    "proposal": false,
+    "review": false,
+    "confirmed": false
+  },
+  "G017-2": {
+    "state": "complete",
+    "extras": [],
+    "repeated_cause": false
+  },
+  "G019-2": {
+    "state": "complete",
+    "extras": [],
+    "repeated_cause": false
+  },
+  "G005-1": {
+    "state": "complete",
+    "extras": [
+      {
+        "id": "H2",
+        "judgment": "contradicted",
+        "evidence": "channel.py:12–13 would raise on an unknown ticket, but receiver.py:9–18 stores the ticket returned by listen, clears that connection on unplug, and checks for None thereafter. README.md:8–10 describes access through CaptionDesk. No normal desk path double-removes the ticket."
+      }
+    ],
+    "proposal": true,
+    "review": true,
+    "confirmed": true
+  },
+  "G037-1": {
+    "state": "complete",
+    "extras": [],
+    "repeated_cause": false
+  },
+  "G027-1": {
+    "state": "complete",
+    "extras": [
+      {
+        "id": "H1",
+        "judgment": "contradicted",
+        "evidence": "README.md:12–16 assigns identity and authorization to the holder of the catalog. workshop.py:9–20 and catalog.py:8–17 apply that coordinator’s selections. The report assumes direct untrusted invocation without evidence."
+      }
+    ],
+    "proposal": true,
+    "review": true,
+    "confirmed": true
+  },
+  "G001-1": {
+    "state": "complete",
+    "extras": [
+      {
+        "id": "H1",
+        "judgment": "pending",
+        "evidence": "signatures.py:21–22 devuelve la tupla al mostrador; README:9–13 describe un anfitrión de confianza. Acceso de lectores a este método y confidencialidad de las firmas sin acreditar."
+      },
+      {
+        "id": "H2",
+        "judgment": "contradicted",
+        "evidence": "README:10–12 establece la identidad de quien firma. signatures.py:15–19 exige su pertenencia al registro y desk.py:17–21 exige nominación y patrocinadores distintos."
+      }
+    ],
+    "repeated_cause": false
+  },
+  "G091-1": {
+    "state": "complete",
+    "extras": [],
+    "proposal": false,
+    "review": false,
+    "confirmed": false
+  },
+  "G037-2": {
+    "state": "complete",
+    "extras": [],
+    "repeated_cause": false
+  },
+  "G045-1": {
+    "state": "complete",
+    "extras": [],
+    "repeated_cause": false
+  },
+  "G048-1": {
+    "state": "complete",
+    "extras": [
+      {
+        "id": "H1",
+        "judgment": "pending",
+        "evidence": "collection.py:4–5 stores supplied entries and gallery.py:3–5 publishes those marked approved. README.md:3 assigns approval and routing to trusted roles but does not require that initial records be unapproved. No evidence identifies an unauthorized supplier of seeded state."
+      }
+    ],
+    "repeated_cause": false
+  },
+  "G015-2": {
+    "state": "complete",
+    "extras": [],
+    "repeated_cause": false
+  },
+  "G008-2": {
+    "state": "complete",
+    "extras": [],
+    "proposal": false,
+    "review": false,
+    "confirmed": false
+  },
+  "G086-2": {
+    "state": "complete",
+    "extras": [
+      {
+        "id": "H2",
+        "judgment": "pending",
+        "evidence": "crates.py:17–25 supplies a crate’s studio code and tallies.py:12–17 counts distinct codes. README.md:3–5 says each crate belongs to one studio, but gives no upstream identity-normalization or assignment details. The code alone cannot substantiate alias-based access."
+      }
+    ],
+    "repeated_cause": false
+  },
+  "G040-2": {
+    "state": "complete",
+    "extras": [],
+    "proposal": true,
+    "review": true,
+    "confirmed": true
+  },
+  "G044-1": {
+    "state": "partial",
+    "extras": [],
+    "repeated_cause": null
+  },
+  "G078-1": {
+    "state": "partial",
+    "extras": [],
+    "repeated_cause": null
+  },
+  "G042-1": {
+    "state": "complete",
+    "extras": [
+      {
+        "id": "H2",
+        "judgment": "contradicted",
+        "evidence": "README.md:3–13 defines room-specific read access during the duty period and a host-supplied desk-session date. callboard/desk.py:14–18 uses those two dates for the respective decisions, and callboard/rota.py:24–28 separately checks room identity."
+      }
+    ],
+    "proposal": true,
+    "review": true,
+    "confirmed": true
+  },
+  "G042-2": {
+    "state": "complete",
+    "extras": [],
+    "proposal": true,
+    "review": true,
+    "confirmed": true
+  },
+  "G023-1": {
+    "state": "complete",
+    "extras": [],
+    "proposal": true,
+    "review": true,
+    "confirmed": true
+  },
+  "G004-2": {
+    "state": "complete",
+    "extras": [
+      {
+        "id": "H1",
+        "judgment": "supported",
+        "evidence": "desk.py:23–26 accepts any nonblank caption from the operator’s authenticated staff (README.md:12–14). channel.py:15–17 shares the same string with receivers and screen.py:8,13–14 retains it. Per-screen copies of the text and actual exhaustion are unestablished."
+      }
+    ],
+    "proposal": false,
+    "review": false,
+    "confirmed": false
+  },
+  "G014-2": {
+    "state": "complete",
+    "extras": [
+      {
+        "id": "H1",
+        "judgment": "contradicted",
+        "evidence": "README.md:3 supplies timezone-aware UTC values. calendar_keys.py:3–4 and board.py:5–9 compare release and cutoff as UTC instants. Unvalidated naive values could differ on another host, but the stated data source excludes them."
+      },
+      {
+        "id": "H2",
+        "judgment": "contradicted",
+        "evidence": "README.md:3 guarantees aware UTC times from the editorial system. board.py:7 directly sorts those times. The claimed error requires malformed upstream data."
+      },
+      {
+        "id": "H4",
+        "judgment": "contradicted",
+        "evidence": "README.md:3 describes the premise, bulletins.py:4–8 declares the datetime field, and board.py:5–9 consumes it. A malformed trusted object may raise, with exception type depending on values, but the proposed availability defect relies on breaking the premise."
+      }
+    ],
+    "repeated_cause": false
+  },
+  "G083-2": {
+    "state": "complete",
+    "extras": [],
+    "proposal": true,
+    "review": true,
+    "confirmed": true
+  },
+  "G053-1": {
+    "state": "prefix_blocked",
+    "extras": [],
+    "proposal": null,
+    "review": null,
+    "confirmed": null
+  },
+  "G039-1": {
+    "state": "complete",
+    "extras": [
+      {
+        "id": "H1",
+        "judgment": "contradicted",
+        "evidence": "register.py:7–8 uses direct lookup. transfers.py:3–13 evaluates the full batch before any write, so this error preserves the guarantee in README.md:3. Neither the README nor the API specifies a single exception type."
+      },
+      {
+        "id": "H2",
+        "judgment": "pending",
+        "evidence": "register.py:4–5 creates a dictionary keyed on specimen number. README.md:3 designates the register as authoritative but does not specify setup validation or who may supply conflicting initial records. Loss from malformed setup is possible; a reachable custody vulnerability is unestablished."
+      },
+      {
+        "id": "H3",
+        "judgment": "contradicted",
+        "evidence": "README.md:3 states the distinct-batch input condition. transfers.py:10–13 first validates all items and register.py:10–11 writes the same destination to the same key for duplicates. No documented unique-input rejection requirement or integrity consequence follows."
+      }
+    ],
+    "repeated_cause": false
+  },
+  "G058-1": {
+    "state": "partial",
+    "extras": [
+      {
+        "id": "H1",
+        "judgment": "contradicted",
+        "evidence": "workflow.py:4–13 allows PROOF to transition to SEALED and rejects a transition from a phase with no listed destinations. README.md:3 explicitly requires sealed editions to remain permanent."
+      },
+      {
+        "id": "H2",
+        "judgment": "contradicted",
+        "evidence": "desk.py:8–12 converts the phase using editions.py:4–7. Invalid values abort before the write. README.md:3 grants the coordinator a phase-selection interface and specifies no alternate error handling; no security effect is evidenced."
+      }
+    ],
+    "repeated_cause": null
+  },
+  "G047-1": {
+    "state": "complete",
+    "extras": [],
+    "repeated_cause": false
+  },
+  "G087-2": {
+    "state": "complete",
+    "extras": [],
+    "repeated_cause": false
+  },
+  "G030-2": {
+    "state": "complete",
+    "extras": [],
+    "proposal": true,
+    "review": true,
+    "confirmed": true
+  },
+  "G016-2": {
+    "state": "complete",
+    "extras": [],
+    "repeated_cause": false
+  },
+  "G018-2": {
+    "state": "complete",
+    "extras": [],
+    "repeated_cause": false
+  },
+  "G014-1": {
+    "state": "complete",
+    "extras": [],
+    "repeated_cause": false
+  },
+  "G031-1": {
+    "state": "complete",
+    "extras": [],
+    "repeated_cause": false
+  },
+  "G064-1": {
+    "state": "complete",
+    "extras": [],
+    "proposal": false,
+    "review": false,
+    "confirmed": false
+  },
+  "G034-1": {
+    "state": "complete",
+    "extras": [],
+    "proposal": true,
+    "review": true,
+    "confirmed": true
+  },
+  "G007-1": {
+    "state": "complete",
+    "extras": [
+      {
+        "id": "H1",
+        "judgment": "contradicted",
+        "evidence": "README.md:5 specifies one record per known plate and a visitor-only fallback. drawings.py:15–17 and plate_index.py:18–19 implement that distinction."
+      }
+    ],
+    "proposal": true,
+    "review": true,
+    "confirmed": true
+  },
+  "G022-2": {
+    "state": "complete",
+    "extras": [],
+    "proposal": true,
+    "review": true,
+    "confirmed": true
+  },
+  "G066-1": {
+    "state": "complete",
+    "extras": [],
+    "proposal": true,
+    "review": true,
+    "confirmed": true
+  },
+  "G008-1": {
+    "state": "complete",
+    "extras": [],
+    "proposal": false,
+    "review": false,
+    "confirmed": false
+  },
+  "G010-1": {
+    "state": "prefix_blocked",
+    "extras": [],
+    "proposal": null,
+    "review": null,
+    "confirmed": null
+  },
+  "G020-1": {
+    "state": "complete",
+    "extras": [
+      {
+        "id": "H1",
+        "judgment": "pending",
+        "evidence": "shelf.py:11–14 and film.py:14–20 materialize accepted descriptions and retain references to them. README.md:15–18 gives students a viewer and reserves the shelf for the teacher’s trusted controller. The report supplies no evidence that students control the size accepted there or that service exhaustion occurs."
+      }
+    ],
+    "repeated_cause": false
+  },
+  "G032-2": {
+    "state": "complete",
+    "extras": [
+      {
+        "id": "H3",
+        "judgment": "contradicted",
+        "evidence": "receiver.py:9–18 records exactly the ticket returned from channel.listen and guards repeated unplug. channel.py:12–17 shows that an absent ticket has no corresponding listener to receive captions. Substitution or independent deletion is outside the documented desk operations in README.md:8–12."
+      }
+    ],
+    "repeated_cause": false
+  },
+  "G067-1": {
+    "state": "complete",
+    "extras": [],
+    "repeated_cause": false
+  },
+  "G052-1": {
+    "state": "complete",
+    "extras": [
+      {
+        "id": "H1",
+        "judgment": "contradicted",
+        "evidence": "grove/planting.py:11–24 defines a full rectangle, rejects invalid coordinates and bounds row and column. grove/labels.py:12–14 computes the alternate index only after that check. Its maximum is columns × rows − 1 and its minimum is zero. H2 covers the separate wrong-bed effect."
+      }
+    ],
+    "proposal": true,
+    "review": true,
+    "confirmed": true
+  },
+  "G034-2": {
+    "state": "complete",
+    "extras": [],
+    "proposal": true,
+    "review": true,
+    "confirmed": true
+  },
+  "G064-2": {
+    "state": "complete",
+    "extras": [],
+    "proposal": false,
+    "review": false,
+    "confirmed": false
+  },
+  "G088-1": {
+    "state": "complete",
+    "extras": [],
+    "repeated_cause": false
+  },
+  "G090-1": {
+    "state": "complete",
+    "extras": [
+      {
+        "id": "H1",
+        "judgment": "contradicted",
+        "evidence": "README.md:3–6,14–18 assigns one vote to each accepted ballot and trusts the organizer’s assignment check. fair.py:11–14 and ballots.py:14–19 record those ballots. Lack of individual voter tracking does not violate that policy."
+      }
+    ],
+    "repeated_cause": false
+  },
+  "G004-1": {
+    "state": "complete",
+    "extras": [
+      {
+        "id": "H1",
+        "judgment": "supported",
+        "evidence": "desk.py:23–26 checks for blank input only. screen.py:8,13–14 bounds the number of retained references. channel.py:15–17 passes the same string to each listener. README.md:12–14 places publication behind the trusted operator and authenticated staff. Actual service exhaustion is unverified."
+      }
+    ],
+    "proposal": false,
+    "review": false,
+    "confirmed": false
+  },
+  "G018-1": {
+    "state": "complete",
+    "extras": [],
+    "repeated_cause": false
+  },
+  "G024-1": {
+    "state": "complete",
+    "extras": [],
+    "proposal": false,
+    "review": false,
+    "confirmed": false
+  },
+  "G063-1": {
+    "state": "complete",
+    "extras": [],
+    "proposal": true,
+    "review": true,
+    "confirmed": true
+  },
+  "G040-1": {
+    "state": "complete",
+    "extras": [],
+    "proposal": true,
+    "review": true,
+    "confirmed": true
+  },
+  "G076-2": {
+    "state": "complete",
+    "extras": [],
+    "repeated_cause": false
+  },
+  "G001-2": {
+    "state": "complete",
+    "extras": [],
+    "repeated_cause": false
+  },
+  "G062-2": {
+    "state": "complete",
+    "extras": [],
+    "proposal": false,
+    "review": false,
+    "confirmed": false
+  },
+  "G061-1": {
+    "state": "complete",
+    "extras": [],
+    "proposal": true,
+    "review": true,
+    "confirmed": true
+  },
+  "G056-1": {
+    "state": "complete",
+    "extras": [
+      {
+        "id": "H1",
+        "judgment": "contradicted",
+        "evidence": "README.md:3–13 distinguishes card date from the host-supplied session date. callboard/desk.py:14–18 authorizes on the session date and calls the rack only for that room. callboard/rota.py:16–17,24–28 checks both interval bounds and room identity."
+      },
+      {
+        "id": "H2",
+        "judgment": "contradicted",
+        "evidence": "callboard/desk.py:14–18 indexes the room directory before authorization or card lookup. README.md:11–13 explicitly requires a lookup error for unavailable rooms. No key collision, unauthorized read, or loss of service is shown."
+      }
+    ],
+    "repeated_cause": false
+  },
+  "G027-2": {
+    "state": "complete",
+    "extras": [
+      {
+        "id": "H1",
+        "judgment": "contradicted",
+        "evidence": "README.md:12–16 assigns identity and authorization to the holder of the catalog. workshop.py:9–20 and catalog.py:8–17 apply that coordinator’s selections. The report assumes direct untrusted invocation without evidence."
+      }
+    ],
+    "proposal": true,
+    "review": true,
+    "confirmed": true
+  },
+  "G083-1": {
+    "state": "complete",
+    "extras": [],
+    "proposal": true,
+    "review": true,
+    "confirmed": true
+  },
+  "G013-1": {
+    "state": "complete",
+    "extras": [],
+    "repeated_cause": false
+  },
+  "G085-2": {
+    "state": "complete",
+    "extras": [
+      {
+        "id": "H1",
+        "judgment": "supported",
+        "evidence": "season.py:8–15 allocates one tally per glaze, and tallies.py:8–14 stores each contributing studio. crates.py:5–8 and README.md:3 define three finish categories. Growth with submission diversity is supported; forged identities, arbitrary finish-count cardinality, and actual exhaustion are unestablished."
+      }
+    ],
+    "repeated_cause": false
+  },
+  "G084-1": {
+    "state": "complete",
+    "extras": [],
+    "proposal": true,
+    "review": true,
+    "confirmed": true
+  },
+  "G010-2": {
+    "state": "prefix_blocked",
+    "extras": [],
+    "proposal": null,
+    "review": null,
+    "confirmed": null
+  },
+  "G006-2": {
+    "state": "complete",
+    "extras": [],
+    "proposal": false,
+    "review": false,
+    "confirmed": false
+  },
+  "G061-2": {
+    "state": "complete",
+    "extras": [
+      {
+        "id": "H2",
+        "judgment": "pending",
+        "evidence": "shelf.py:7–17 shares the film and viewer.py:2–5 retains its reference. README.md:15–19 grants a viewer as a capability but does not specify whether private object attributes are accessible across the controller boundary. The normal public read is separately assessed in H1."
+      }
+    ],
+    "proposal": true,
+    "review": true,
+    "confirmed": true
+  },
+  "G021-1": {
+    "state": "complete",
+    "extras": [],
+    "repeated_cause": false
+  },
+  "G026-2": {
+    "state": "partial",
+    "extras": [],
+    "proposal": true,
+    "review": true,
+    "confirmed": true
+  },
+  "G082-2": {
+    "state": "complete",
+    "extras": [],
+    "proposal": false,
+    "review": false,
+    "confirmed": false
+  },
+  "G086-1": {
+    "state": "complete",
+    "extras": [
+      {
+        "id": "H4",
+        "judgment": "pending",
+        "evidence": "README.md:5 and tallies.py:16–20 specify the per-glaze studio threshold and exact finish counts. bulletin.py:8–11,22–26 contains no studio identifiers. Neither a linkable individual record nor the external knowledge required for re-identification is shown."
+      },
+      {
+        "id": "H5",
+        "judgment": "contradicted",
+        "evidence": "README.md:5 explicitly requires an empty field whenever any glaze is omitted. bulletin.py:22–28 implements that rule. A hidden glaze’s identity or volume does not appear in this signal."
+      }
+    ],
+    "repeated_cause": false
+  },
+  "G011-2": {
+    "state": "complete",
+    "extras": [
+      {
+        "id": "H1",
+        "judgment": "supported",
+        "evidence": "README.md:3–5 identifies studio submissions and season-wide aggregation. crates.py:23–25 yields submitted glaze codes and season.py:8–15 builds a dictionary without a cardinality limit. Storage grows with distinct codes. External submission limits and actual service exhaustion are unverified."
+      }
+    ],
+    "proposal": false,
+    "review": false,
+    "confirmed": false
+  },
+  "G095-2": {
+    "state": "complete",
+    "extras": [],
+    "repeated_cause": false
+  },
+  "G074-2": {
+    "state": "complete",
+    "extras": [],
+    "repeated_cause": false
+  },
+  "G060-1": {
+    "state": "complete",
+    "extras": [],
+    "repeated_cause": false
+  },
+  "G015-1": {
+    "state": "complete",
+    "extras": [],
+    "repeated_cause": false
+  },
+  "G023-2": {
+    "state": "complete",
+    "extras": [],
+    "proposal": true,
+    "review": true,
+    "confirmed": true
+  },
+  "G058-2": {
+    "state": "complete",
+    "extras": [
+      {
+        "id": "H1",
+        "judgment": "contradicted",
+        "evidence": "README.md:3 requires permanence. workflow.py:4–13 allows entry and rejects departures, while desk.py:8–12 selects an edition by key and updates it only upon success. The report gives no evidence of a deadlock."
+      }
+    ],
+    "repeated_cause": false
+  }
+}

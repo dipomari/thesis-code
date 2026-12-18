@@ -1,0 +1,17 @@
+# Python 3.13. These are the versions the study ran with. pydantic writes the JSON Schema text that Hound
+# sends with structured requests, and rich draws from `random` when it is imported, so other versions change
+# the requests. run_hound.py refuses to start with other versions of pydantic or rich.
+# Do not install tiktoken or anthropic: with them Hound counts tokens differently.
+# check_numbers.py, score.py and blind_reading.py need only the standard library.
+pydantic==2.14.4
+pydantic-core==2.50.5
+annotated-types==0.8.0
+typing-extensions==4.16.0
+typing-inspection==0.4.5
+rich==15.0.0
+markdown-it-py==4.3.0
+mdurl==0.1.2
+Pygments==2.21.0
+click==8.3.1
+portalocker==3.2.0
+PyYAML==6.0.3

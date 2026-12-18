@@ -1,0 +1,718 @@
+{
+ "A": {
+  "A01/H1": {
+   "label": "no",
+   "why": "Targets Butterfly.absolutize absolute-path handling in Butterfly.java, while the patch changes ButterflyModuleImpl.getResource; different class and entry point."
+  },
+  "A01/H2": {
+   "label": "no",
+   "why": "Targets Butterfly.init and the butterfly.includes property file loading, which the patch to ButterflyModuleImpl.getResource does not touch."
+  },
+  "A01/H3": {
+   "label": "yes",
+   "why": "Targets ButterflyModuleImpl.getResource building new File(_path, resource) with no containment check; the patch adds a normalize().startsWith(_normalizedPath) check there (and drops the file:/ passthrough)."
+  },
+  "A02/H1": {
+   "label": "no",
+   "why": "Fix is about form-validation error markup/POST/permission in DescriptorImpl; this is a different issue."
+  },
+  "A02/H2": {
+   "label": "no",
+   "why": "Fix is about form-validation error markup/POST/permission in DescriptorImpl; this is a different issue."
+  },
+  "A02/H3": {
+   "label": "no",
+   "why": "Fix is about form-validation error markup/POST/permission in DescriptorImpl; this is a different issue."
+  },
+  "A02/H4": {
+   "label": "no",
+   "why": "Fix is about form-validation error markup/POST/permission in DescriptorImpl; this is a different issue."
+  },
+  "A03/H1": {
+   "label": "no",
+   "why": "Different class and sink (RSS author)."
+  },
+  "A03/H2": {
+   "label": "partial",
+   "why": "Unescaped release version in RSS description, but fix escapes in badge getReleaseVersion, not this method."
+  },
+  "A03/H3": {
+   "label": "partial",
+   "why": "Unescaped getReleaseVersion flowing to build description, not the badge tooltip."
+  },
+  "A03/H4": {
+   "label": "yes",
+   "why": "Names ReleaseBuildBadgeAction.getReleaseVersion unescaped release version XSS."
+  },
+  "A04/H1": {
+   "label": "no",
+   "why": "Targets FailureCause.doConfigSubmit stored-field XSS; the patch changes only BuildLogIndication doMatchText okWithMarkup to ok."
+  },
+  "A04/H2": {
+   "label": "no",
+   "why": "Targets Renderer.addIndicationRepresentation URL building, unrelated to the form validation response changed in BuildLogIndication."
+  },
+  "A04/H3": {
+   "label": "yes",
+   "why": "Targets BuildLogIndicationDescriptor.doMatchText returning FormValidation.okWithMarkup of the matched log line; the patch changes exactly that call to FormValidation.ok."
+  },
+  "A05/H1": {
+   "label": "no",
+   "why": "Different issue from the fixed vulnerability."
+  },
+  "A05/H2": {
+   "label": "yes",
+   "why": "Matches the fixed weakness and location."
+  },
+  "A05/H3": {
+   "label": "partial",
+   "why": "Right area but mechanism or entry point differs from the fix."
+  },
+  "A05/H4": {
+   "label": "partial",
+   "why": "Right area but mechanism or entry point differs from the fix."
+  },
+  "A05/H5": {
+   "label": "no",
+   "why": "Different issue from the fixed vulnerability."
+  },
+  "A06/H1": {
+   "label": "no",
+   "why": "GitChangeSet.getMsg is unrelated to sha1 handling."
+  },
+  "A06/H2": {
+   "label": "no",
+   "why": "Repository browser URL, unrelated."
+  },
+  "A06/H3": {
+   "label": "no",
+   "why": "Tag tooltip, unrelated."
+  },
+  "A06/H4": {
+   "label": "no",
+   "why": "Reflected url parameter, not the sha1 stored in CommitHookCause."
+  },
+  "A07/H1": {
+   "label": "yes",
+   "why": "Targets AuditTrailPlugin.doRegexCheck concatenating ex.getMessage() into errorWithMarkup; the patch wraps it in Util.escape."
+  },
+  "A07/H2": {
+   "label": "yes",
+   "why": "Targets doRegexCheck reflecting the regex value via the PatternSyntaxException message in errorWithMarkup, which the patch escapes."
+  },
+  "A07/H3": {
+   "label": "no",
+   "why": "Targets LogFileAuditLogger.configure file path handling, unrelated to the XSS fix in doRegexCheck."
+  },
+  "A07/H4": {
+   "label": "no",
+   "why": "Targets AuditTrailFilter.onRequest log injection, not the doRegexCheck form validation changed by the patch."
+  },
+  "A08/H1": {
+   "label": "yes",
+   "why": "Matches the fixed weakness and location."
+  },
+  "A08/H2": {
+   "label": "no",
+   "why": "Different issue from the fixed vulnerability."
+  },
+  "A08/H3": {
+   "label": "no",
+   "why": "Different issue from the fixed vulnerability."
+  },
+  "A08/H4": {
+   "label": "no",
+   "why": "Different issue from the fixed vulnerability."
+  },
+  "A08/H5": {
+   "label": "no",
+   "why": "Different issue from the fixed vulnerability."
+  },
+  "A09/H1": {
+   "label": "no",
+   "why": "Zip load path, not the startsWith check in dump methods."
+  },
+  "A09/H2": {
+   "label": "no",
+   "why": "Different class RuntimeResourcePack interface."
+  },
+  "A09/H3": {
+   "label": "partial",
+   "why": "Right method and startsWith check but blames missing normalize rather than relative/absolute mismatch."
+  },
+  "A10/H1": {
+   "label": "no",
+   "why": "Targets ExportToImage.service fileName traversal, whereas the patch fixes zip entry extraction in BackupImport."
+  },
+  "A10/H2": {
+   "label": "no",
+   "why": "Targets ExportToImage.service exportType, a different class from the BackupImport unzip traversal fixed."
+  },
+  "A10/H3": {
+   "label": "yes",
+   "why": "Targets BackupImport.performImport extracting zipentry.getName() into new File(f, fName) unchecked; the patch adds validate() canonical-path check in the new unzip."
+  },
+  "A11/H1": {
+   "label": "yes",
+   "why": "Matches the fixed weakness and location."
+  },
+  "A11/H2": {
+   "label": "no",
+   "why": "Different issue from the fixed vulnerability."
+  },
+  "A11/H3": {
+   "label": "yes",
+   "why": "Matches the fixed weakness and location."
+  },
+  "A11/H4": {
+   "label": "partial",
+   "why": "Right area but mechanism or entry point differs from the fix."
+  },
+  "A12/H1": {
+   "label": "yes",
+   "why": "renderRSSDescription renders content with script execution without author rights, the fixed method."
+  },
+  "A12/H2": {
+   "label": "yes",
+   "why": "Same method; script content in blog rendered with wrong rights."
+  },
+  "A13/H1": {
+   "label": "no",
+   "why": "Claims absolute-path bypass in ZipUtil.checkDestinationFileForTraversal; the patch only makes that method package-visible and calls it from Zips, fixing the missing check in the fluent API."
+  },
+  "A13/H2": {
+   "label": "yes",
+   "why": "Targets Zips.UnpackingCallback.process using new File(destination, entryName) without check; the patch wraps it in checkDestinationFileForTraversal."
+  },
+  "A13/H3": {
+   "label": "no",
+   "why": "Same absolute-path claim about checkDestinationFileForTraversal, a different weakness from the missing call in Zips.UnpackingCallback.process."
+  },
+  "A13/H4": {
+   "label": "no",
+   "why": "Targets FileUtilsV2_2.doCopyDirectory, which the patch does not change."
+  },
+  "A14/H1": {
+   "label": "yes",
+   "why": "Matches the fixed weakness and location."
+  },
+  "A14/H2": {
+   "label": "yes",
+   "why": "Matches the fixed weakness and location."
+  },
+  "A14/H3": {
+   "label": "yes",
+   "why": "Matches the fixed weakness and location."
+  },
+  "A14/H4": {
+   "label": "yes",
+   "why": "Matches the fixed weakness and location."
+  },
+  "A15/H1": {
+   "label": "no",
+   "why": "Different issue, missing auth token on gRPC channel not addressed."
+  },
+  "A15/H2": {
+   "label": "no",
+   "why": "Reflection toJSON, unrelated."
+  },
+  "A15/H3": {
+   "label": "no",
+   "why": "nodeJsPath command injection, unrelated to auth token."
+  },
+  "A16/H1": {
+   "label": "yes",
+   "why": "Targets BuildWorker.runVulnerabilityListing embedding the API url in an anchor tag; the patch removes that HTML concatenation and passes the raw url."
+  },
+  "A16/H2": {
+   "label": "no",
+   "why": "Targets AnchoreProjectAction.getTrendGraph rel parameter, not the Anchore API content fixed in BuildWorker and AnchoreAction."
+  },
+  "A16/H3": {
+   "label": "no",
+   "why": "Targets AnchoreAction.getDisplayName gateStatus, while the patch encodes URL getters (getGateOutputUrl, getCveListingUrl)."
+  },
+  "A17/H1": {
+   "label": "no",
+   "why": "Different issue from the fixed vulnerability."
+  },
+  "A17/H2": {
+   "label": "no",
+   "why": "Different issue from the fixed vulnerability."
+  },
+  "A17/H3": {
+   "label": "yes",
+   "why": "Matches the fixed weakness and location."
+  },
+  "A18/H1": {
+   "label": "yes",
+   "why": "P12ServiceAccountConfig.getSecretBytesFromFile arbitrary file read, removed by fix."
+  },
+  "A18/H2": {
+   "label": "yes",
+   "why": "Covers the deprecated getSecretBytesFromFile methods that were changed."
+  },
+  "A18/H3": {
+   "label": "yes",
+   "why": "JsonServiceAccountConfig.getSecretBytesFromFile arbitrary file read, removed by fix."
+  },
+  "A18/H4": {
+   "label": "partial",
+   "why": "Same file-read weakness but different class/method not in the patch."
+  },
+  "A19/H1": {
+   "label": "no",
+   "why": "Targets CassandraMessageHandler SpEL injection, unrelated to the UnZipTransformer zip traversal fix."
+  },
+  "A19/H2": {
+   "label": "yes",
+   "why": "Targets UnZipTransformer.doZipTransform new File(tempDir, zipEntryName) zip slip; the patch adds a canonical path check throwing ZipException there."
+  },
+  "A19/H3": {
+   "label": "no",
+   "why": "Targets SmbSession.createSmbFileObject, a different module not changed by the patch."
+  },
+  "A19/H4": {
+   "label": "yes",
+   "why": "Targets UnZipTransformer building new File(tempDir, zipEntryName) from the entry name without validation, which the patch guards."
+  },
+  "A20/H1": {
+   "label": "no",
+   "why": "Different issue from the fixed vulnerability."
+  },
+  "A20/H2": {
+   "label": "no",
+   "why": "Different issue from the fixed vulnerability."
+  },
+  "A20/H3": {
+   "label": "no",
+   "why": "Different issue from the fixed vulnerability."
+  },
+  "A21/H1": {
+   "label": "no",
+   "why": "Unrelated build display name issue."
+  },
+  "A21/H2": {
+   "label": "yes",
+   "why": "Disabled CSP in ZapAction.doDynamic leads to XSS, line removed by fix."
+  },
+  "A21/H3": {
+   "label": "no",
+   "why": "SSRF, unrelated."
+  },
+  "A21/H4": {
+   "label": "yes",
+   "why": "Names the CSP-disabling line in doDynamic removed by fix."
+  },
+  "A22/H1": {
+   "label": "yes",
+   "why": "Targets InputStepExecution.convert passing the parameter name to FilePath.child(name); the patch blocks FileParameterValue handling in that method."
+  },
+  "A22/H2": {
+   "label": "yes",
+   "why": "Targets InputStepExecution.convert FilePath(rootDir).child(name) with an unsanitized name, the arbitrary file write that the patch disables."
+  },
+  "A23/H1": {
+   "label": "no",
+   "why": "Different issue from the fixed vulnerability."
+  },
+  "A23/H2": {
+   "label": "yes",
+   "why": "Matches the fixed weakness and location."
+  },
+  "A23/H3": {
+   "label": "no",
+   "why": "Different issue from the fixed vulnerability."
+  },
+  "A23/H4": {
+   "label": "no",
+   "why": "Different issue from the fixed vulnerability."
+  },
+  "A24/H1": {
+   "label": "partial",
+   "why": "Unsafe SnakeYAML constructor in a different method, loadOpenCV."
+  },
+  "A24/H2": {
+   "label": "no",
+   "why": "Java deserialization in UtilIO, different issue."
+  },
+  "A24/H3": {
+   "label": "yes",
+   "why": "Unsafe YAML load via createYmlObject, the fixed method."
+  },
+  "A25/H1": {
+   "label": "no",
+   "why": "Targets BuildDescriptionColumn.getBuildDescription, a different column from the BuildParametersColumn fixed."
+  },
+  "A25/H2": {
+   "label": "yes",
+   "why": "Targets BuildParametersColumn.getBuildParameters appending p.getShortDescription() plus <br/> unescaped; the patch returns a list of raw strings for escaped rendering."
+  },
+  "A25/H3": {
+   "label": "yes",
+   "why": "Targets BuildParametersColumn.getBuildParameters concatenating parameter descriptions with HTML tags, the code the patch restructures to avoid raw HTML."
+  },
+  "A25/H4": {
+   "label": "no",
+   "why": "Targets DescriptionColumn.formatDescription, a different class not changed by the patch."
+  },
+  "A26/H1": {
+   "label": "yes",
+   "why": "Matches the fixed weakness and location."
+  },
+  "A26/H2": {
+   "label": "no",
+   "why": "Different issue from the fixed vulnerability."
+  },
+  "A26/H3": {
+   "label": "no",
+   "why": "Different issue from the fixed vulnerability."
+  },
+  "A27/H1": {
+   "label": "partial",
+   "why": "Same baseRootFolder traversal but in MultipleFolder class, not the patched one."
+  },
+  "A27/H2": {
+   "label": "no",
+   "why": "Includes pattern in ArchivedImagesGallery, different."
+  },
+  "A27/H3": {
+   "label": "yes",
+   "why": "baseRootFolder traversal in InFolder createImageGallery, fixed."
+  },
+  "A27/H4": {
+   "label": "yes",
+   "why": "InFolder createImageGallery unvalidated baseRootFolder, fixed with isChild check."
+  },
+  "A28/H1": {
+   "label": "yes",
+   "why": "Targets BundleUpload error messages built from e.getMessage() and response.getMessage() in HTML strings; the patch applies Util.xmlEscape to each."
+  },
+  "A28/H2": {
+   "label": "yes",
+   "why": "Targets BundleUpload.executeInternal embedding response.getMessage() into HTML saved via updateLastBundleResult; the patch escapes that message with Util.xmlEscape."
+  },
+  "A28/H3": {
+   "label": "no",
+   "why": "Targets MultipartConnection.addFilePart CRLF injection, unrelated to the XSS escaping in BundleUpload."
+  },
+  "A28/H4": {
+   "label": "no",
+   "why": "Targets EmailValidator.testSendEmail, not changed by the patch to BundleUpload."
+  },
+  "A29/H1": {
+   "label": "yes",
+   "why": "Matches the fixed weakness and location."
+  },
+  "A29/H2": {
+   "label": "no",
+   "why": "Different issue from the fixed vulnerability."
+  },
+  "A29/H3": {
+   "label": "yes",
+   "why": "Matches the fixed weakness and location."
+  },
+  "A30/H1": {
+   "label": "no",
+   "why": "Plugins dir system property, unrelated."
+  },
+  "A30/H2": {
+   "label": "no",
+   "why": "Descriptor finders, unrelated."
+  },
+  "A30/H3": {
+   "label": "no",
+   "why": "Plugin deletion, unrelated."
+  },
+  "A30/H4": {
+   "label": "yes",
+   "why": "Zip slip in Unzip.extract, exactly the fix."
+  },
+  "A30/H5": {
+   "label": "no",
+   "why": "Class loading in annotation processor, unrelated."
+  },
+  "A31/H1": {
+   "label": "yes",
+   "why": "Targets CRDAStep run setting hudson.model.DirectoryBrowserSupport.CSP to empty; the patch deletes exactly that System.setProperty line."
+  },
+  "A31/H2": {
+   "label": "no",
+   "why": "Targets CommandExecutor.execute command injection, unrelated to the CSP change in CRDAStep and CRDABuilder."
+  },
+  "A31/H3": {
+   "label": "no",
+   "why": "Targets CRDABuilder.saveHtmlReport writing API HTML, whereas the fix removes the CSP property changes in perform and CRDAStep; only incidental overlap."
+  },
+  "A32/H1": {
+   "label": "no",
+   "why": "Fix concerns symlink-following deletion in cleanup; this is a different path issue."
+  },
+  "A32/H2": {
+   "label": "no",
+   "why": "Fix concerns symlink-following deletion in cleanup; this is a different path issue."
+  },
+  "A32/H3": {
+   "label": "no",
+   "why": "Fix concerns symlink-following deletion in cleanup; this is a different path issue."
+  },
+  "A32/H4": {
+   "label": "no",
+   "why": "Fix concerns symlink-following deletion in cleanup; this is a different path issue."
+  },
+  "A33/H1": {
+   "label": "no",
+   "why": "readExternalResource, different method."
+  },
+  "A33/H2": {
+   "label": "yes",
+   "why": "Zip slip in unZipIt, exactly the fix."
+  },
+  "A33/H3": {
+   "label": "no",
+   "why": "copyExternalResource, different method."
+  }
+ },
+ "B": {
+  "B01": {
+   "label": "false_positive",
+   "why": "Uses the Prism Sanitizer library on source before rawHtml; no concrete bypass shown, speculative."
+  },
+  "B02": {
+   "label": "false_positive",
+   "why": "URL(url, path) resolves against fixed base; path comes from SVN changelog and is not rendered unescaped here; no real injection shown."
+  },
+  "B03": {
+   "label": "plausible",
+   "why": "TapResult.doDownloadAttachment builds a FilePath from the unvalidated 'f' parameter (traversal to read/parse arbitrary files, output limited to TAP attachments), and key/File-Name are also inserted unescaped into HTML."
+  },
+  "B04": {
+   "label": "plausible",
+   "why": "entry.getName() passed to FilePath.child() with no containment check in the extraction loop; classic tar-slip via an attacker-supplied archive."
+  },
+  "B05": {
+   "label": "plausible",
+   "why": "label.innerHTML = entry with choice values from the server and no escaping; exploitable if choice data derives from attacker-influenced content (e.g. repo data), though script author is trusted."
+  },
+  "B06": {
+   "label": "false_positive",
+   "why": "Label goes into a Graphviz dot file, not a browser; Jenkins job names are restricted and settable only by users already with configure rights."
+  },
+  "B07": {
+   "label": "false_positive",
+   "why": "Builds a URL string for a link from an SVN path; not an HTML/XSS sink and the path is repository metadata."
+  },
+  "B08": {
+   "label": "false_positive",
+   "why": "Callers use it for element text in error bodies, not attribute values; omitting quotes is not exploitable there."
+  },
+  "B09": {
+   "label": "false_positive",
+   "why": "inlineRemove only deletes if interpreterSettings.containsKey(id), so id must be an existing generated setting id; no traversal."
+  },
+  "B10": {
+   "label": "false_positive",
+   "why": "Output only when debug >= 10 (a debug setting); not a realistic production exposure."
+  },
+  "B11": {
+   "label": "plausible",
+   "why": "job.getName() is concatenated unescaped into a script string in generated report HTML; Jenkins job-name rules allow quotes and parentheses, so a user who can name jobs could inject JS (CSP may mitigate)."
+  },
+  "B12": {
+   "label": "false_positive",
+   "why": "java.net.URL throws MalformedURLException for javascript: scheme, and the URL is set by a configurer."
+  },
+  "B13": {
+   "label": "plausible",
+   "why": "Method name/status from testng-results.xml are concatenated into HTML returned via a JavaScriptMethod without escaping; a build producing a malicious results file can inject script."
+  },
+  "B14": {
+   "label": "false_positive",
+   "why": "fileName comes from the remote SFTP server listing with . and .. excluded, not from the user's command; admin-configured SFTP server."
+  },
+  "B15": {
+   "label": "false_positive",
+   "why": "dataSize < VM_GLOBALMEMADDR/2 so destDataPos+i < 2*dataSize < VM_MEMSIZE; the write stays in bounds."
+  },
+  "B16": {
+   "label": "false_positive",
+   "why": "Debug-only report generator for a test tool; contentType injection into a local debug JS file is not a realistic attack."
+  },
+  "B17": {
+   "label": "false_positive",
+   "why": "HtmlUnit emulates browser insertAdjacentHTML; parsing the supplied HTML is the intended behaviour, not a vulnerability in the library."
+  },
+  "B18": {
+   "label": "false_positive",
+   "why": "Claim is speculative; XssFilter is applied globally in the framework, so selective @Xss is not shown to leave a hole."
+  },
+  "B19": {
+   "label": "false_positive",
+   "why": "Admin-console portlet; loadClass of a class from admin-selected jars does not initialize it and requires admin access, which already grants deployment."
+  },
+  "B20": {
+   "label": "false_positive",
+   "why": "Build file author already controls the build; Ant task attributes are trusted input."
+  },
+  "B21": {
+   "label": "false_positive",
+   "why": "Templates/scripts are authored by users with job configuration rights and rendering raw email content is by design; no attacker-controlled path."
+  },
+  "B22": {
+   "label": "false_positive",
+   "why": "Path is supplied by the application/plugin manager, not attacker-controlled; no realistic route shown."
+  },
+  "B23": {
+   "label": "false_positive",
+   "why": "Output is rendered in a Jelly template with escape-by-default, so the extra '<'/'>' replacement is redundant; no XSS shown."
+  },
+  "B24": {
+   "label": "false_positive",
+   "why": "The URI is taken from server-provided external storage metadata; no demonstrated attacker control in a realistic deployment."
+  },
+  "B25": {
+   "label": "false_positive",
+   "why": "masterCacheRoot is an administrator-configured setting; admin choosing a directory is not an attack."
+  },
+  "B26": {
+   "label": "false_positive",
+   "why": "System property is JVM admin controlled and the code checks it is a writable directory; not attacker-controlled."
+  },
+  "B27": {
+   "label": "false_positive",
+   "why": "column.jelly passes the description through app.markupFormatter.translate, which sanitizes per the configured formatter."
+  },
+  "B28": {
+   "label": "false_positive",
+   "why": "Class must be a ValueInstantiator and comes from the code's own annotations/introspector, not untrusted JSON; not a deserialization gadget path."
+  },
+  "B29": {
+   "label": "undetermined",
+   "why": "Prototype Template does no escaping, but the fields (e.g. title) are set by users with plugin permission and I did not trace whether they are escaped on input."
+  },
+  "B30": {
+   "label": "undetermined",
+   "why": "Path is stored in the DB from an agent-supplied spec; exploitation depends on downstream use not visible here."
+  },
+  "B31": {
+   "label": "false_positive",
+   "why": "Paths come from server configuration properties, not attacker input; monitoring a configured path is intended."
+  },
+  "B32": {
+   "label": "false_positive",
+   "why": "Domain description is generated from server-side metadata, requires a session id, and no attacker-controlled content is shown."
+  },
+  "B33": {
+   "label": "false_positive",
+   "why": "CLI -i is the invoking user's own key file argument; no privilege boundary crossed."
+  },
+  "B34": {
+   "label": "false_positive",
+   "why": "checkUrl is a static attribute written by the plugin's own Jelly with a server-set expression; no attacker control."
+  },
+  "B35": {
+   "label": "false_positive",
+   "why": "No non-test caller found passing external input to this method; at most query-string injection into an events index lookup."
+  },
+  "B36": {
+   "label": "false_positive",
+   "why": "Response content type is text/plain so the reflected command is not rendered as HTML; manager also needs authentication."
+  },
+  "B37": {
+   "label": "plausible",
+   "why": "FilePath.child(entry.getName()) is used with no check for '..' entries, a classic Zip Slip when unzipping an untrusted archive in a pipeline."
+  },
+  "B38": {
+   "label": "false_positive",
+   "why": "Jenkins Jelly views escape by default; display name needs separate proof of raw output."
+  },
+  "B39": {
+   "label": "false_positive",
+   "why": "Default interface methods for a template output type; the HTML output implementations escape. Design concern, not a vulnerability."
+  },
+  "B40": {
+   "label": "false_positive",
+   "why": "pom.xml author already controls the build; configuration is trusted input."
+  },
+  "B41": {
+   "label": "false_positive",
+   "why": "The non-local JNDI name check is the mitigation, enabled by default; the name is configuration and nonlocal lookup requires an explicit opt-in."
+  },
+  "B42": {
+   "label": "false_positive",
+   "why": "Plugin path is supplied by the host application; file names are fixed constants (MANIFEST.MF), no attacker-controlled traversal."
+  },
+  "B43": {
+   "label": "false_positive",
+   "why": "Dashboard main.jelly uses escape-by-default, so width values in attributes are escaped; config also needs view configure permission."
+  },
+  "B44": {
+   "label": "undetermined",
+   "why": "Setting name is joined into a file path and arrives via REST; unclear whether names are validated, and the caller needs admin-level interpreter rights."
+  },
+  "B45": {
+   "label": "false_positive",
+   "why": "responseText is the server-generated image map for the chart; trusted same-origin Jenkins response, no attacker input shown."
+  },
+  "B46": {
+   "label": "false_positive",
+   "why": "AnnotatedLargeText HTML-escapes log content in Jenkins; the origin is not shown to bypass that."
+  },
+  "B47": {
+   "label": "false_positive",
+   "why": "eval on the plugin's own same-origin JSON response; not attacker-controlled, only a code-quality concern."
+  },
+  "B48": {
+   "label": "false_positive",
+   "why": "Build-tool invoked with build-system arguments; no attacker boundary."
+  },
+  "B49": {
+   "label": "false_positive",
+   "why": "FilePath objects come from the publisher's workspace glob, not from request input; no path traversal."
+  },
+  "B50": {
+   "label": "false_positive",
+   "why": "Template names come from pom.xml, controlled by the build author who already has code execution."
+  },
+  "B51": {
+   "label": "undetermined",
+   "why": "User-Agent is stored as session client info; whether it is rendered unescaped in an admin UI is not visible here."
+  },
+  "B52": {
+   "label": "undetermined",
+   "why": "Raw append of keys/values in JSON output is a real encoding gap, but whether attacker data reaches non-MyJSON entries is not shown."
+  },
+  "B53": {
+   "label": "false_positive",
+   "why": "Topic names are existing broker-store keys validated at creation; no client-supplied value in this response."
+  },
+  "B54": {
+   "label": "false_positive",
+   "why": "Uses a local entity resolver and ignores DTD callbacks; claim is speculative with no demonstrated external entity fetch."
+  },
+  "B55": {
+   "label": "false_positive",
+   "why": "Message goes to response.sendError; servlet containers (e.g. Tomcat) HTML-escape the error message, so no practical reflected XSS."
+  },
+  "B56": {
+   "label": "false_positive",
+   "why": "A defaultReadObject readObject that rebuilds an index is normal; JsonObject itself offers no gadget chain."
+  },
+  "B57": {
+   "label": "false_positive",
+   "why": "Tooltip contains build numbers, durations and a localized status string, not attacker-controlled free text."
+  },
+  "B58": {
+   "label": "false_positive",
+   "why": "Command-line tool run by the user; the user chooses the output path."
+  },
+  "B59": {
+   "label": "false_positive",
+   "why": "Method is only reachable by someone with JMX access, who can already stop the broker; regex DoS adds nothing."
+  },
+  "B60": {
+   "label": "false_positive",
+   "why": "Commands are configured by the job configurer; SFTP is confined by the server and the configurer is trusted."
+  }
+ }
+}

@@ -1,0 +1,378 @@
+{
+ "c0107e45b10": [],
+ "c076eea31b3": [],
+ "c0a615f2dcc": [],
+ "c0b771ff35a": [],
+ "c0b9ed91efe": [
+  {
+   "title": "ZipSlip Path Traversal in ArchiveAnalyzer",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: Lack of validation on archive entry names before concatenating them with the destination directory path.\nATTACK VECTOR: A maliciously crafted archive (ZIP, TAR, etc.) containing entries with '..' sequences in their names.\nAFFECTED NODES: analyzer_jar\nAFFECTED CODE: core/src/main/java/org/owasp/dependencycheck/analyzer/ArchiveAnalyzer.java:extractArchive, core/src/main/java/org/owasp/dependencycheck/analyzer/ArchiveAnalyzer.java:516\nSEVERITY: high\nREASONING: The extractArchive method uses 'new File(destination, entry.getName())' without verifying that the resulting path is still within the 'destination' directory. This allows an attacker to write files to arbitrary locations on the filesystem where the application has write permissions.",
+   "reasoning": "The extractArchive method uses 'new File(destination, entry.getName())' without verifying that the resulting path is still within the 'destination' directory. This allows an attacker to write files to arbitrary locations on the filesystem where the application has write permissions.",
+   "confidence": 1.0
+  }
+ ],
+ "c0e2cfd4b54": [],
+ "c0f131cf499": [],
+ "c0facff9d79": [
+  {
+   "title": "SpEL Injection in EvalTag",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: Use of StandardEvaluationContext with user-controllable expression input in a JSP tag.\nATTACK VECTOR: Attacker controls the 'expression' attribute of the <spring:eval> tag in a JSP page.\nAFFECTED NODES: module_web\nAFFECTED CODE: spring-webmvc/src/main/java/org/springframework/web/servlet/tags/EvalTag.java:setExpression, spring-webmvc/src/main/java/org/springframework/web/servlet/tags/EvalTag.java:doEndTag\nSEVERITY: critical\nREASONING: EvalTag.setExpression calls parseExpression on the input string, and doEndTag evaluates it using a StandardEvaluationContext. StandardEvaluationContext allows arbitrary method invocation (e.g., T(java.lang.Runtime).getRuntime().exec()), leading to RCE.",
+   "reasoning": "EvalTag.setExpression calls parseExpression on the input string, and doEndTag evaluates it using a StandardEvaluationContext. StandardEvaluationContext allows arbitrary method invocation (e.g., T(java.lang.Runtime).getRuntime().exec()), leading to RCE.",
+   "confidence": 1.0
+  },
+  {
+   "title": "SpEL Injection in StandardBeanExpressionResolver",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: Evaluation of potentially untrusted strings using StandardEvaluationContext.\nATTACK VECTOR: Attacker provides a string that is passed to the evaluate() method of StandardBeanExpressionResolver.\nAFFECTED NODES: module_context\nAFFECTED CODE: spring-context/src/main/java/org/springframework/context/expression/StandardBeanExpressionResolver.java:evaluate\nSEVERITY: high\nREASONING: The evaluate method parses and executes expressions using StandardEvaluationContext. If the 'value' parameter is derived from user input (e.g., via configuration or dynamic bean properties), it allows RCE.",
+   "reasoning": "The evaluate method parses and executes expressions using StandardEvaluationContext. If the 'value' parameter is derived from user input (e.g., via configuration or dynamic bean properties), it allows RCE.",
+   "confidence": 1.0
+  }
+ ],
+ "c116bc90506": [],
+ "c125565a22c": [],
+ "c1860ae448f": [
+  {
+   "title": "OGNL Expression Injection via setProperties",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The `setProperties` method in `OgnlUtil` iterates over a map of properties and calls `internalSetProperty`, which in turn calls `setValue`. While `setValue` contains checks for `isEvalExpression` and `isArithmeticExpression`, these checks only apply to the property name (the key of the map), not the value being set.\nATTACK VECTOR: If an attacker can control the keys of the map passed to `setProperties` (e.g., via HTTP parameters), they may be able to inject OGNL expressions if the `isEvalExpression` or `isArithmeticExpression` checks can be bypassed or if other dangerous OGNL features are enabled.\nAFFECTED NODES: ExpressionParser_OgnlUtil\nAFFECTED CODE: core/src/main/java/com/opensymphony/xwork2/ognl/OgnlUtil.java:300, core/src/main/java/com/opensymphony/xwork2/ognl/OgnlUtil.java:771\nSEVERITY: high\nREASONING: The architecture relies on `OgnlUtil` to sanitize property names. If the `isEvalExpression` check is insufficient or if the `Ognl.setValue` call itself allows for side-effects via the property name (e.g., through complex OGNL navigation), it leads to CWE-094.",
+   "reasoning": "The architecture relies on `OgnlUtil` to sanitize property names. If the `isEvalExpression` check is insufficient or if the `Ognl.setValue` call itself allows for side-effects via the property name (e.g., through complex OGNL navigation), it leads to CWE-094.",
+   "confidence": 1.0
+  },
+  {
+   "title": "Potential Bypass of OGNL Sandbox via Static Method Access",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The `OgnlUtil` class has a configuration option `allowStaticMethodAccess` (line 70) which is injected via `XWorkConstants.ALLOW_STATIC_METHOD_ACCESS`. If this is enabled, OGNL can call arbitrary static methods.\nATTACK VECTOR: If `allowStaticMethodAccess` is set to true in the configuration, any OGNL expression that passes the `isEvalExpression` check (or is evaluated via `getValue`) can execute arbitrary static Java methods (e.g., `java.lang.Runtime.getRuntime().exec()`).\nAFFECTED NODES: ExpressionParser_OgnlUtil\nAFFECTED CODE: core/src/main/java/com/opensymphony/xwork2/ognl/OgnlUtil.java:177\nSEVERITY: critical\nREASONING: Static method access is a classic OGNL injection vector. The security of the system depends entirely on this being disabled by default and not being accidentally enabled in production.",
+   "reasoning": "Static method access is a classic OGNL injection vector. The security of the system depends entirely on this being disabled by default and not being accidentally enabled in production.",
+   "confidence": 1.0
+  }
+ ],
+ "c1987757f2f": [],
+ "c1bcb3157fe": [
+  {
+   "title": "OS Command Injection in PerfectoBuildWrapper",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: Unsanitized user-controlled strings are concatenated into a shell command executed via 'bash -c' and 'cmd.exe /c'.\nATTACK VECTOR: User-provided fields in the job configuration (perfectoConnectLocation, pcParameters, cloudName) are passed to the @DataBoundConstructor.\nAFFECTED NODES: method_PerfectoBuildWrapper_getTunnelId\nAFFECTED CODE: src/main/java/io/plugins/perfecto/PerfectoBuildWrapper.java:163, src/main/java/io/plugins/perfecto/PerfectoBuildWrapper.java:166\nSEVERITY: critical\nREASONING: The method getTunnelId constructs a command string using variables like pcParameters and perfectoConnectLocation. On Linux, it uses 'bash -c' with a concatenated string: \"(cd \" + perfectoConnectLocation + \"; \" + baseCommand + \" \" + pcParameters.trim() + \")\". Since these variables come from the @DataBoundConstructor (job config), an attacker with Item.CONFIGURE permissions can inject shell metacharacters (e.g., '; touch /tmp/pwned') to execute arbitrary commands on the Jenkins agent.",
+   "reasoning": "The method getTunnelId constructs a command string using variables like pcParameters and perfectoConnectLocation. On Linux, it uses 'bash -c' with a concatenated string: \"(cd \" + perfectoConnectLocation + \"; \" + baseCommand + \" \" + pcParameters.trim() + \")\". Since these variables come from the @DataBoundConstructor (job config), an attacker with Item.CONFIGURE permissions can inject shell metacharacters (e.g., '; touch /tmp/pwned') to execute arbitrary commands on the Jenkins agent.",
+   "confidence": 1.0
+  }
+ ],
+ "c1f3165f8e2": [],
+ "c2116d9c691": [
+  {
+   "title": "Path Traversal via Symlink Bypass in ExternalResourceHandler",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: DirectoryTraversal.protectAgainstForExternal() uses toAbsolutePath().toString() but does not call toRealPath(), meaning it does not resolve symbolic links before performing the 'startsWith' check.\nATTACK VECTOR: If an attacker can upload or find a symlink within the configured external static folder that points to a sensitive system directory, the 'startsWith' check will pass (as the path is logically within the folder), but the file read will access the target of the symlink.\nAFFECTED NODES: class_StaticFilesConfiguration\nAFFECTED CODE: src/main/java/spark/staticfiles/DirectoryTraversal.java:protectAgainstForExternal\nSEVERITY: medium\nREASONING: Standard path traversal protections must resolve symlinks (canonicalization) to ensure the final physical location on disk is within the intended boundary. toAbsolutePath() only resolves the path relative to the current working directory, not the actual filesystem links.",
+   "reasoning": "Standard path traversal protections must resolve symlinks (canonicalization) to ensure the final physical location on disk is within the intended boundary. toAbsolutePath() only resolves the path relative to the current working directory, not the actual filesystem links.",
+   "confidence": 1.0
+  }
+ ],
+ "c21fdf00fab": [
+  {
+   "title": "Path Traversal in FileEmbeddedDocumentExtractor",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The application uses FilenameUtils.normalize() which only escapes reserved characters but does not strip path components or '..' sequences from the RESOURCE_NAME_KEY metadata.\nATTACK VECTOR: A malicious document containing an embedded file with a crafted RESOURCE_NAME_KEY (e.g., '../../etc/passwd') can write files outside the specified extractDir.\nAFFECTED NODES: recursive_parser_wrapper\nAFFECTED CODE: tika-app/src/main/java/org/apache/tika/cli/TikaCLI.java:1063\nSEVERITY: high\nREASONING: TikaCLI.java:1063 constructs a File using 'new File(extractDir, FilenameUtils.normalize(name))'. FilenameUtils.normalize (tika-core/src/main/java/org/apache/tika/io/FilenameUtils.java:60) only replaces reserved characters and does not prevent directory traversal. FilenameUtils.getName() is available to strip paths but is not used here.",
+   "reasoning": "TikaCLI.java:1063 constructs a File using 'new File(extractDir, FilenameUtils.normalize(name))'. FilenameUtils.normalize (tika-core/src/main/java/org/apache/tika/io/FilenameUtils.java:60) only replaces reserved characters and does not prevent directory traversal. FilenameUtils.getName() is available to strip paths but is not used here.",
+   "confidence": 1.0
+  }
+ ],
+ "c2431b158fd": [],
+ "c271afcab2a": [],
+ "c2d75645f89": [],
+ "c3554c2f8e5": [],
+ "c36d48b4cd8": [
+  {
+   "title": "Stored XSS in Item Preview Metadata",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: Unescaped rendering of Dublin Core metadata values in ItemPreviewTag.\nATTACK VECTOR: User-provided metadata in an Item object is rendered directly to the HTML response.\nAFFECTED NODES: module_jspui\nAFFECTED CODE: dspace-jspui/src/main/java/org/dspace/app/webui/jsptag/ItemPreviewTag.java:116\nSEVERITY: high\nREASONING: Line 116 of ItemPreviewTag.java calls out.println(\"<br/>\" + dcValue[0].value) where dcValue is retrieved from item.getDC(). There is no evidence of HTML escaping before output.",
+   "reasoning": "Line 116 of ItemPreviewTag.java calls out.println(\"<br/>\" + dcValue[0].value) where dcValue is retrieved from item.getDC(). There is no evidence of HTML escaping before output.",
+   "confidence": 1.0
+  },
+  {
+   "title": "Stored XSS in Page Title via Item Metadata",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: Item title metadata is passed through LayoutTag and rendered unescaped in the HTML <title> tag.\nATTACK VECTOR: User-provided item title metadata is rendered in the page header.\nAFFECTED NODES: module_jspui\nAFFECTED CODE: dspace-jspui/src/main/webapp/layout/header-default.jsp:48, dspace-jspui/src/main/java/org/dspace/app/webui/jsptag/LayoutTag.java:260\nSEVERITY: medium\nREASONING: display-item.jsp retrieves the title via getDC and passes it to LayoutTag. LayoutTag sets it as a request attribute 'dspace.layout.title'. header-default.jsp renders this attribute directly using <%= title %> inside the <title> tag.",
+   "reasoning": "display-item.jsp retrieves the title via getDC and passes it to LayoutTag. LayoutTag sets it as a request attribute 'dspace.layout.title'. header-default.jsp renders this attribute directly using <%= title %> inside the <title> tag.",
+   "confidence": 1.0
+  }
+ ],
+ "c3ec061cd66": [],
+ "c43f0ebf880": [
+  {
+   "title": "Reflected XSS via JSONP Callback",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The 'callback' request parameter is concatenated directly into the response body without validation or escaping.\nATTACK VECTOR: Attacker provides a malicious script in the 'callback' parameter; the server returns it with 'text/javascript' content type.\nAFFECTED NODES: servlet_agent\nAFFECTED CODE: agent/core/src/main/java/org/jolokia/http/AgentServlet.java:499, agent/core/src/main/java/org/jolokia/http/AgentServlet.java:472\nSEVERITY: high\nREASONING: In sendAllJSON, the code explicitly constructs the response as 'callback + \"(\" + json + \");\"'. Since 'callback' comes directly from pReq.getParameter, an attacker can break out of the function call and inject arbitrary JS.",
+   "reasoning": "In sendAllJSON, the code explicitly constructs the response as 'callback + \"(\" + json + \");\"'. Since 'callback' comes directly from pReq.getParameter, an attacker can break out of the function call and inject arbitrary JS.",
+   "confidence": 1.0
+  },
+  {
+   "title": "Content-Type Injection for XSS",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The 'MIME_TYPE' request parameter is used to set the response Content-Type header without validation.\nATTACK VECTOR: Attacker sets the 'mimeType' parameter to 'text/html' to force the browser to render the JSON response (which may contain user-controlled data) as HTML.\nAFFECTED NODES: servlet_agent\nAFFECTED CODE: agent/core/src/main/java/org/jolokia/http/AgentServlet.java:385, agent/core/src/main/java/org/jolokia/http/AgentServlet.java:473\nSEVERITY: medium\nREASONING: The getMimeType method allows the user to override the response MIME type via a request parameter. This can be used to bypass security filters or force HTML rendering of data that should be treated as JSON.",
+   "reasoning": "The getMimeType method allows the user to override the response MIME type via a request parameter. This can be used to bypass security filters or force HTML rendering of data that should be treated as JSON.",
+   "confidence": 1.0
+  }
+ ],
+ "c4580b9c10b": [],
+ "c4641540f79": [],
+ "c46b7dd4bc1": [
+  {
+   "title": "Symlink Path Traversal via SymlinkUtils",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The path traversal check in extractFile occurs before the creation of symbolic links, and the symlink destination is not validated against the target directory.\nATTACK VECTOR: An archive containing a symbolic link with a destination pointing outside the target directory (e.g., /etc/passwd).\nAFFECTED NODES: abstract_class_abstract_unarchiver\nAFFECTED CODE: src/main/java/org/codehaus/plexus/archiver/AbstractUnArchiver.java:371\nSEVERITY: high\nREASONING: While the target file location is validated (lines 347-353), the 'symlinkDestination' passed to SymlinkUtils.createSymbolicLink is used directly without a similar canonical path check. This allows an attacker to create a symlink pointing anywhere on the system.",
+   "reasoning": "While the target file location is validated (lines 347-353), the 'symlinkDestination' passed to SymlinkUtils.createSymbolicLink is used directly without a similar canonical path check. This allows an attacker to create a symlink pointing anywhere on the system.",
+   "confidence": 1.0
+  }
+ ],
+ "c485e645127": [
+  {
+   "title": "Path Traversal in Backup Restore Process",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: FileUtils.safeGetCanonicalFile only resolves paths without validating them against a base directory, allowing arbitrary file access.\nATTACK VECTOR: User-controlled backupFileName in BackupRequest passed to Status.read() and then to FileInputStream.\nAFFECTED NODES: module_admin_management\nAFFECTED CODE: nucleus/common/common-util/src/main/java/com/sun/enterprise/util/io/FileUtils.java:safeGetCanonicalFile, appserver/admin/backup/src/main/java/com/sun/enterprise/backup/Status.java:setPropsFromFile, appserver/admin/backup/src/main/java/com/sun/enterprise/backup/RestoreManager.java:initWithSpecifiedBackupFile\nSEVERITY: high\nREASONING: The flow from BackupRequest -> RestoreManager -> Status -> FileInputStream is direct. FileUtils.safeGetCanonicalFile does not implement any boundary checks (e.g., startsWith), meaning a user can provide a path like '/etc/passwd' which will be canonicalized and then read by the system.",
+   "reasoning": "The flow from BackupRequest -> RestoreManager -> Status -> FileInputStream is direct. FileUtils.safeGetCanonicalFile does not implement any boundary checks (e.g., startsWith), meaning a user can provide a path like '/etc/passwd' which will be canonicalized and then read by the system.",
+   "confidence": 1.0
+  }
+ ],
+ "c4d67e3f456": [
+  {
+   "title": "Path Traversal in LoggerRequestProcessor",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The LoggerRequestProcessor uses user-supplied paths from Command objects directly in file operations without validation.\nATTACK VECTOR: An attacker who can influence the 'logPath' in a TaskInstance or send crafted Netty commands to the Worker server.\nAFFECTED NODES: component_worker, module_worker_processor\nAFFECTED CODE: dolphinscheduler-server/src/main/java/org/apache/dolphinscheduler/server/log/LoggerRequestProcessor.java:79, dolphinscheduler-server/src/main/java/org/apache/dolphinscheduler/server/log/LoggerRequestProcessor.java:108, dolphinscheduler-server/src/main/java/org/apache/dolphinscheduler/server/log/LoggerRequestProcessor.java:138, dolphinscheduler-server/src/main/java/org/apache/dolphinscheduler/server/log/LoggerRequestProcessor.java:163\nSEVERITY: high\nREASONING: The code explicitly takes a path from a JSON-parsed command and passes it to 'new File()', 'FileInputStream', and 'Files.lines()' without any checks for '..' or absolute paths, allowing arbitrary file read/delete on the Worker server.",
+   "reasoning": "The code explicitly takes a path from a JSON-parsed command and passes it to 'new File()', 'FileInputStream', and 'Files.lines()' without any checks for '..' or absolute paths, allowing arbitrary file read/delete on the Worker server.",
+   "confidence": 1.0
+  }
+ ],
+ "c50b48fb945": [],
+ "c50be359e12": [
+  {
+   "title": "Path Traversal in CFDP Directory Listing",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: Lack of validation on 'directoryName' in DirectoryListingRequest used to construct a File object.\nATTACK VECTOR: A malicious CFDP packet containing a DirectoryListingRequest with a directoryName like '../../etc/'\nAFFECTED NODES: service_yamcs_core\nAFFECTED CODE: simulator/src/main/java/org/yamcs/simulator/cfdp/CfdpReceiver.java:sendDirectoryListingResponse\nSEVERITY: high\nREASONING: The method sendDirectoryListingResponse creates a File object using 'new File(dataDir, request.getDirectoryName())'. Since DirectoryListingRequest does not validate the input, an attacker can use '..' to escape the dataDir and list arbitrary directories on the host.",
+   "reasoning": "The method sendDirectoryListingResponse creates a File object using 'new File(dataDir, request.getDirectoryName())'. Since DirectoryListingRequest does not validate the input, an attacker can use '..' to escape the dataDir and list arbitrary directories on the host.",
+   "confidence": 1.0
+  },
+  {
+   "title": "Path Traversal in CFDP Proxy Put Request",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: Lack of validation on 'sourceFileName' in ProxyPutRequest used to construct a File object.\nATTACK VECTOR: A malicious CFDP packet containing a ProxyPutRequest with a sourceFileName like '../../etc/passwd'\nAFFECTED NODES: service_yamcs_core\nAFFECTED CODE: simulator/src/main/java/org/yamcs/simulator/cfdp/CfdpReceiver.java:executeProxyPutRequest\nSEVERITY: high\nREASONING: The method executeProxyPutRequest uses 'new File(dataDir, proxyPutRequest.getSourceFileName())' to read a file from the local filesystem to send via CFDP. No validation is performed on the sourceFileName, allowing arbitrary file read.",
+   "reasoning": "The method executeProxyPutRequest uses 'new File(dataDir, proxyPutRequest.getSourceFileName())' to read a file from the local filesystem to send via CFDP. No validation is performed on the sourceFileName, allowing arbitrary file read.",
+   "confidence": 1.0
+  },
+  {
+   "title": "Insufficient Path Sanitization in CFDP File Save",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The sanitize() method only replaces forward slashes, failing to block '..' sequences.\nATTACK VECTOR: A CFDP metadata object with a destination filename containing '..\\..\\' (on Windows) or '..' sequences that bypass simple slash replacement.\nAFFECTED NODES: service_yamcs_core\nAFFECTED CODE: simulator/src/main/java/org/yamcs/simulator/cfdp/CfdpReceiver.java:sanitize, simulator/src/main/java/org/yamcs/simulator/cfdp/CfdpReceiver.java:saveFile\nSEVERITY: medium\nREASONING: The sanitize method only replaces '/' with '_'. It does not handle '..' or backslashes (on Windows), which could allow a file to be saved outside the intended dataDir.",
+   "reasoning": "The sanitize method only replaces '/' with '_'. It does not handle '..' or backslashes (on Windows), which could allow a file to be saved outside the intended dataDir.",
+   "confidence": 1.0
+  }
+ ],
+ "c521228e5b9": [
+  {
+   "title": "OS Command Injection via Insufficient Escaping in Shell",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The `StringUtils.escape` method only escapes characters explicitly provided in the `escapedChars` array, failing to neutralize other shell-active metacharacters (e.g., $, `, |, &, <, >) that are not the quote delimiter.\nATTACK VECTOR: If an attacker controls an argument passed to `Shell.getCommandLine`, they can use shell metacharacters that are not included in the `escapedChars` list to execute arbitrary commands, provided the shell is configured to interpret them.\nAFFECTED NODES: class_Shell, class_Commandline\nAFFECTED CODE: src/main/java/org/codehaus/plexus/util/cli/shell/Shell.java:getRawCommandLine, src/main/java/org/codehaus/plexus/util/StringUtils.java:escape\nSEVERITY: high\nREASONING: The implementation of `quoteAndEscape` relies on `escape()`, which performs a simple binary search against a provided list of characters to escape. In `Shell.java`, the `escapedChars` are derived from `getEscapeChars()`, which only includes single and double quotes. Most shells (like bash/sh) treat characters like backticks or dollar signs as command substitutions even inside double quotes. Since these are not in the `escapedChars` list, they are passed through unescaped, allowing for command injection.",
+   "reasoning": "The implementation of `quoteAndEscape` relies on `escape()`, which performs a simple binary search against a provided list of characters to escape. In `Shell.java`, the `escapedChars` are derived from `getEscapeChars()`, which only includes single and double quotes. Most shells (like bash/sh) treat characters like backticks or dollar signs as command substitutions even inside double quotes. Since these are not in the `escapedChars` list, they are passed through unescaped, allowing for command injection.",
+   "confidence": 1.0
+  }
+ ],
+ "c5283696d22": [
+  {
+   "title": "Path Traversal in Diagnostic Dump Command",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: Lack of input validation on the 'fileName' argument in DumpCommand, which is passed directly to File constructors.\nATTACK VECTOR: An authenticated user with access to the 'dev:dump-create' command can provide a path containing '..' or absolute paths to write diagnostic files to arbitrary locations.\nAFFECTED NODES: component_shell\nAFFECTED CODE: diagnostic/core/src/main/java/org/apache/karaf/diagnostic/command/DumpCommand.java:77, diagnostic/boot/src/main/java/org/apache/karaf/diagnostic/core/common/DirectoryDumpDestination.java:34, diagnostic/boot/src/main/java/org/apache/karaf/diagnostic/core/common/ZipDumpDestination.java:56\nSEVERITY: high\nREASONING: DumpCommand takes a user-supplied 'fileName' and creates a new File object without any validation. This File object is then used by DirectoryDumpDestination (calling mkdirs() and FileOutputStream) and ZipDumpDestination (calling FileOutputStream), allowing an attacker to write files outside the intended directory.",
+   "reasoning": "DumpCommand takes a user-supplied 'fileName' and creates a new File object without any validation. This File object is then used by DirectoryDumpDestination (calling mkdirs() and FileOutputStream) and ZipDumpDestination (calling FileOutputStream), allowing an attacker to write files outside the intended directory.",
+   "confidence": 1.0
+  }
+ ],
+ "c5469778462": [
+  {
+   "title": "Remote Code Execution via ScriptRouter",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The ScriptRouter class uses javax.script.ScriptEngine to compile and evaluate scripts provided via URL parameters without validation.\nATTACK VECTOR: An attacker with access to the service registry (e.g., Zookeeper, Consul) can publish a malicious routing rule containing arbitrary code in the 'rule' parameter.\nAFFECTED NODES: class_module_rpc, class_zookeeper_registry, class_consul_registry\nAFFECTED CODE: dubbo-cluster/src/main/java/org/apache/dubbo/rpc/cluster/router/script/ScriptRouter.java:73, dubbo-cluster/src/main/java/org/apache/dubbo/rpc/cluster/router/script/ScriptRouter.java:115, dubbo-registry/dubbo-registry-api/src/main/java/org/apache/dubbo/registry/integration/RegistryDirectory.java:300\nSEVERITY: critical\nREASONING: The data flow is clear: RegistryDirectory retrieves URLs from the registry, passes them to ROUTER_FACTORY, which uses ScriptRouterFactory to create a ScriptRouter. ScriptRouter then takes the 'rule' parameter from the URL and executes it via a ScriptEngine (e.g., Nashorn or Groovy), allowing arbitrary code execution on the consumer side.",
+   "reasoning": "The data flow is clear: RegistryDirectory retrieves URLs from the registry, passes them to ROUTER_FACTORY, which uses ScriptRouterFactory to create a ScriptRouter. ScriptRouter then takes the 'rule' parameter from the URL and executes it via a ScriptEngine (e.g., Nashorn or Groovy), allowing arbitrary code execution on the consumer side.",
+   "confidence": 1.0
+  }
+ ],
+ "c550eb45a84": [
+  {
+   "title": "SpEL Injection in Notifier Configuration",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: Use of StandardEvaluationContext to evaluate SpEL expressions provided via @ConfigurationProperties without sandboxing.\nATTACK VECTOR: Attacker modifies configuration properties (e.g., via Spring Boot Actuator /env or /refresh endpoints) to inject malicious SpEL expressions.\nAFFECTED NODES: service_notifier\nAFFECTED CODE: spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/notify/SlackNotifier.java:getText, spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/notify/SlackNotifier.java:setMessage, spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/config/AdminServerNotifierAutoConfiguration.java\nSEVERITY: critical\nREASONING: Multiple notifier classes (Slack, Discord, etc.) use SpelExpressionParser to parse a 'message' string from configuration and evaluate it using StandardEvaluationContext. StandardEvaluationContext allows full access to the JVM, enabling Remote Code Execution (RCE) if the input is attacker-controlled.",
+   "reasoning": "Multiple notifier classes (Slack, Discord, etc.) use SpelExpressionParser to parse a 'message' string from configuration and evaluate it using StandardEvaluationContext. StandardEvaluationContext allows full access to the JVM, enabling Remote Code Execution (RCE) if the input is attacker-controlled.",
+   "confidence": 1.0
+  }
+ ],
+ "c578b497d2c": [],
+ "c5f64a75a36": [
+  {
+   "title": "Reflected XSS in SampleAjaxPlugin",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: Directly printing user-controlled request parameters to the HTTP response without encoding or sanitization.\nATTACK VECTOR: An attacker can provide malicious HTML/JavaScript in the URI path (actionName) or the 'params' query parameter.\nAFFECTED NODES: class_WikiAjaxServlet\nAFFECTED CODE: jspwiki-main/src/main/java/org/apache/wiki/plugin/SampleAjaxPlugin.java:59\nSEVERITY: high\nREASONING: WikiAjaxDispatcherServlet.performAction extracts 'actionName' from the URI and 'params' from the request, passing them to SampleAjaxPlugin.service, which calls response.getWriter().print() with these values concatenated.",
+   "reasoning": "WikiAjaxDispatcherServlet.performAction extracts 'actionName' from the URI and 'params' from the request, passing them to SampleAjaxPlugin.service, which calls response.getWriter().print() with these values concatenated.",
+   "confidence": 1.0
+  }
+ ],
+ "c5f854eca00": [],
+ "c605c427066": [],
+ "c609be08b8f": [
+  {
+   "title": "XSS via CSS URI Injection in LexicalUnit.SAC_URI",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The `lexicalValueToString` method for `SAC_URI` simply wraps the string value in `url()`, and `validateValue` relies on policy-defined regexes. If the policy regex for a property allowing URIs is too permissive, `javascript:` URIs can be injected.\nATTACK VECTOR: Injecting `javascript:alert(1)` into a CSS property that allows URIs (e.g., background-image) if the policy regex does not explicitly block the javascript protocol.\nAFFECTED NODES: method_isValidProperty\nAFFECTED CODE: src/main/java/org/owasp/validator/css/CssValidator.java:lexicalValueToString\nSEVERITY: high\nREASONING: The code in `lexicalValueToString` (line 363-365) does not perform any protocol validation; it delegates entirely to `validateValue` and the associated `Property` policy. The security depends entirely on the external policy file's regex.",
+   "reasoning": "The code in `lexicalValueToString` (line 363-365) does not perform any protocol validation; it delegates entirely to `validateValue` and the associated `Property` policy. The security depends entirely on the external policy file's regex.",
+   "confidence": 1.0
+  }
+ ],
+ "c65c0533ce1": [],
+ "c6e82e35004": [
+  {
+   "title": "Systemic Path Traversal in IOFunctions",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The 'convertToFile' method in IOFunctions.java directly instantiates java.io.File from user-provided VncString values without any path validation or sandboxing.\nATTACK VECTOR: An attacker providing a string containing path traversal sequences (e.g., '../../etc/passwd') to any Venice function that utilizes 'convertToFile'.\nAFFECTED NODES: comp_interpreter\nAFFECTED CODE: src/main/java/com/github/jlangch/venice/impl/functions/IOFunctions.java:convertToFile\nSEVERITY: high\nREASONING: The implementation of convertToFile (lines 3011-3024) shows that if the input is a VncString, it is passed directly to the File constructor. This is used by nearly all IO functions (io/file, io/file-size, io/slurp, etc.), allowing arbitrary file system access.",
+   "reasoning": "The implementation of convertToFile (lines 3011-3024) shows that if the input is a VncString, it is passed directly to the File constructor. This is used by nearly all IO functions (io/file, io/file-size, io/slurp, etc.), allowing arbitrary file system access.",
+   "confidence": 1.0
+  }
+ ],
+ "c73d01018b2": [],
+ "c7775da67cd": [],
+ "c789c42bcc9": [
+  {
+   "title": "ZipSlip Path Traversal in InputStreamHelper",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: Lack of validation for ZipEntry names before using them to construct a File object, allowing '..' sequences to escape the temporary directory.\nATTACK VECTOR: An attacker provides a specially crafted ZIP file via UniversalProjectReader.read(InputStream), which is then processed by InputStreamHelper.processZipStream.\nAFFECTED NODES: Utility_ProjectReaderUtility\nAFFECTED CODE: src/main/java/net/sf/mpxj/common/InputStreamHelper.java:processZipStream\nSEVERITY: high\nREASONING: The code in InputStreamHelper.java:126 directly uses entry.getName() to create a new File(dir, entry.getName()). This is a classic ZipSlip vulnerability. The path is reachable via UniversalProjectReader.readInternal(InputStream) -> handleZipFile -> writeZipStreamToTempDir -> processZipStream.",
+   "reasoning": "The code in InputStreamHelper.java:126 directly uses entry.getName() to create a new File(dir, entry.getName()). This is a classic ZipSlip vulnerability. The path is reachable via UniversalProjectReader.readInternal(InputStream) -> handleZipFile -> writeZipStreamToTempDir -> processZipStream.",
+   "confidence": 1.0
+  }
+ ],
+ "c7949f44949": [
+  {
+   "title": "Path Traversal in ColSimulator deleteRecording",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The deleteRecording method fails to call checkFile() before passing user-controlled input to LosRecorder.deleteDump().\nATTACK VECTOR: A malicious TC packet with a crafted filename containing '..' can delete arbitrary files on the simulator host.\nAFFECTED NODES: module_core_server\nAFFECTED CODE: simulator/src/main/java/org/yamcs/simulator/ColSimulator.java:deleteRecording, simulator/src/main/java/org/yamcs/simulator/LosRecorder.java:deleteDump\nSEVERITY: high\nREASONING: ColSimulator.java:441 (deleteRecording) extracts a filename from a packet and calls deleteLosDataFile (line 193), which calls LosRecorder.deleteDump (line 194). Unlike dumpRecording (line 368), deleteRecording does not invoke checkFile (line 421), allowing '..' sequences to reach File.delete().",
+   "reasoning": "ColSimulator.java:441 (deleteRecording) extracts a filename from a packet and calls deleteLosDataFile (line 193), which calls LosRecorder.deleteDump (line 194). Unlike dumpRecording (line 368), deleteRecording does not invoke checkFile (line 421), allowing '..' sequences to reach File.delete().",
+   "confidence": 1.0
+  },
+  {
+   "title": "Path Traversal in CfdpReceiver Directory Listing",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The sendDirectoryListingResponse method uses request.getDirectoryName() directly in a File constructor without validation.\nATTACK VECTOR: A crafted CFDP Metadata packet with a DirectoryListingRequest containing '..' can list files in arbitrary directories.\nAFFECTED NODES: module_core_server\nAFFECTED CODE: simulator/src/main/java/org/yamcs/simulator/cfdp/CfdpReceiver.java:sendDirectoryListingResponse\nSEVERITY: medium\nREASONING: CfdpReceiver.java:127 creates a File object using dataDir and request.getDirectoryName() without any sanitization or check for path traversal sequences.",
+   "reasoning": "CfdpReceiver.java:127 creates a File object using dataDir and request.getDirectoryName() without any sanitization or check for path traversal sequences.",
+   "confidence": 1.0
+  },
+  {
+   "title": "Path Traversal in CfdpReceiver Proxy Put Request",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The executeProxyPutRequest method uses proxyPutRequest.getSourceFileName() directly in a File constructor without validation.\nATTACK VECTOR: A crafted CFDP Metadata packet with a ProxyPutRequest containing '..' can cause the simulator to read arbitrary files from the host.\nAFFECTED NODES: module_core_server\nAFFECTED CODE: simulator/src/main/java/org/yamcs/simulator/cfdp/CfdpReceiver.java:executeProxyPutRequest\nSEVERITY: high\nREASONING: CfdpReceiver.java:172 creates a File object using dataDir and proxyPutRequest.getSourceFileName() without any validation, allowing an attacker to specify files outside the data directory.",
+   "reasoning": "CfdpReceiver.java:172 creates a File object using dataDir and proxyPutRequest.getSourceFileName() without any validation, allowing an attacker to specify files outside the data directory.",
+   "confidence": 1.0
+  },
+  {
+   "title": "Insufficient Sanitization in CfdpReceiver saveFile",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The sanitize() method only replaces forward slashes, failing to block '..' sequences.\nATTACK VECTOR: A crafted CFDP Metadata packet with a destination filename containing '..' can write files to arbitrary locations on the host.\nAFFECTED NODES: module_core_server\nAFFECTED CODE: simulator/src/main/java/org/yamcs/simulator/cfdp/CfdpReceiver.java:sanitize, simulator/src/main/java/org/yamcs/simulator/cfdp/CfdpReceiver.java:saveFile\nSEVERITY: high\nREASONING: CfdpReceiver.java:278 (sanitize) only replaces '/' with '_'. On Windows, backslashes ('\\') or simple '..' sequences (which are not replaced) can still be used to traverse directories when passed to the File constructor in saveFile (line 267).",
+   "reasoning": "CfdpReceiver.java:278 (sanitize) only replaces '/' with '_'. On Windows, backslashes ('\\') or simple '..' sequences (which are not replaced) can still be used to traverse directories when passed to the File constructor in saveFile (line 267).",
+   "confidence": 1.0
+  }
+ ],
+ "c7cc07b91f0": [],
+ "c813d4bbd51": [],
+ "c84afb2dc47": [
+  {
+   "title": "Arbitrary Code Execution via Scripting Processors",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The system uses JSR-223 ScriptEngine.eval() on user-configurable properties (SCRIPT_BODY, SCRIPT_FILE) without sandboxing or validation.\nATTACK VECTOR: An attacker with permissions to configure NiFi processors can provide malicious script content in the 'Script Body' or 'Script File' properties.\nAFFECTED NODES: extension_manager\nAFFECTED CODE: nifi-nar-bundles/nifi-scripting-bundle/nifi-scripting-processors/src/main/java/org/apache/nifi/script/impl/GenericScriptRunner.java:run, nifi-nar-bundles/nifi-scripting-bundle/nifi-scripting-processors/src/main/java/org/apache/nifi/script/ScriptingComponentHelper.java:setupVariables\nSEVERITY: critical\nREASONING: The code explicitly takes input from PropertyDescriptors (SCRIPT_BODY, SCRIPT_FILE) and passes it directly to the ScriptEngine's eval method. There is no evidence of a security manager, sandbox, or input filtering in BaseScriptRunner or GenericScriptRunner.",
+   "reasoning": "The code explicitly takes input from PropertyDescriptors (SCRIPT_BODY, SCRIPT_FILE) and passes it directly to the ScriptEngine's eval method. There is no evidence of a security manager, sandbox, or input filtering in BaseScriptRunner or GenericScriptRunner.",
+   "confidence": 1.0
+  }
+ ],
+ "c8842f465be": [],
+ "c88ae7edbb1": [
+  {
+   "title": "Path Traversal in NativeEnvironmentRepository",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: Insufficient validation of 'application', 'profile', and 'label' parameters before using them to construct file system paths via placeholder replacement.\nATTACK VECTOR: User-controlled path variables in EnvironmentController are passed to NativeEnvironmentRepository.getLocations(), where they are substituted into search paths without sanitization of '..' sequences.\nAFFECTED NODES: implementation_native_env_repo, endpoint_environment_controller\nAFFECTED CODE: spring-cloud-config-server/src/main/java/org/springframework/cloud/config/server/environment/NativeEnvironmentRepository.java:getLocations, spring-cloud-config-server/src/main/java/org/springframework/cloud/config/server/environment/EnvironmentController.java:labelled\nSEVERITY: high\nREASONING: The EnvironmentController takes path variables directly from the request. NativeEnvironmentRepository uses these to replace {application}, {profile}, and {label} in search locations. The isDirectory() check only verifies the absence of '{' and specific extensions, allowing '..' to traverse outside the intended configuration directories.",
+   "reasoning": "The EnvironmentController takes path variables directly from the request. NativeEnvironmentRepository uses these to replace {application}, {profile}, and {label} in search locations. The isDirectory() check only verifies the absence of '{' and specific extensions, allowing '..' to traverse outside the intended configuration directories.",
+   "confidence": 1.0
+  }
+ ],
+ "c8f3823dd26": [],
+ "c8f7b60e11f": [],
+ "c900bab51da": [
+  {
+   "title": "Path Traversal in ZipUtil.Unpacker",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The Unpacker class constructs the destination file path by concatenating the output directory and the ZIP entry name without validating that the resulting path remains within the output directory.\nATTACK VECTOR: A maliciously crafted ZIP file containing entries with names like '../../etc/passwd' can overwrite arbitrary files on the system.\nAFFECTED NODES: class_ZipUtil\nAFFECTED CODE: src/main/java/org/zeroturnaround/zip/ZipUtil.java:1152\nSEVERITY: critical\nREASONING: In ZipUtil.Unpacker.process, the code uses 'new File(outputDir, name)' where 'name' comes directly from the ZIP entry. This is a classic ZipSlip vulnerability.",
+   "reasoning": "In ZipUtil.Unpacker.process, the code uses 'new File(outputDir, name)' where 'name' comes directly from the ZIP entry. This is a classic ZipSlip vulnerability.",
+   "confidence": 1.0
+  },
+  {
+   "title": "Path Traversal in ZipUtil.Unwraper",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The Unwraper class constructs the destination file path using a mapped name derived from the ZIP entry without validating the final path boundaries.\nATTACK VECTOR: A ZIP file with entries containing '..' sequences can bypass the root-shaving logic to write files outside the intended output directory.\nAFFECTED NODES: class_ZipUtil\nAFFECTED CODE: src/main/java/org/zeroturnaround/zip/ZipUtil.java:1260\nSEVERITY: critical\nREASONING: Similar to Unpacker, Unwraper uses 'new File(outputDir, name)' without checking if 'name' contains path traversal sequences.",
+   "reasoning": "Similar to Unpacker, Unwraper uses 'new File(outputDir, name)' without checking if 'name' contains path traversal sequences.",
+   "confidence": 1.0
+  },
+  {
+   "title": "Path Traversal in ZipUtil.BackslashUnpacker",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The BackslashUnpacker manually splits paths by backslashes and creates directories/files without validating that the resulting paths are contained within the output directory.\nATTACK VECTOR: A ZIP file using backslashes and '..' sequences (e.g., '..\\..\\windows\\system32\\cmd.exe') can overwrite system files.\nAFFECTED NODES: class_ZipUtil\nAFFECTED CODE: src/main/java/org/zeroturnaround/zip/ZipUtil.java:1214, src/main/java/org/zeroturnaround/zip/ZipUtil.java:1220, src/main/java/org/zeroturnaround/zip/ZipUtil.java:1225\nSEVERITY: critical\nREASONING: The logic in BackslashUnpacker explicitly handles backslashes but fails to sanitize '..' components before calling 'new File(parentDirectory, dirs[i])'.",
+   "reasoning": "The logic in BackslashUnpacker explicitly handles backslashes but fails to sanitize '..' components before calling 'new File(parentDirectory, dirs[i])'.",
+   "confidence": 1.0
+  }
+ ],
+ "c91b0a34df2": [],
+ "c92daef499d": [],
+ "c972bb0614f": [],
+ "c9c07e1c835": [],
+ "c9e48576994": [],
+ "ca199c321b8": [],
+ "cace18fd588": [
+  {
+   "title": "Path Traversal in GenericFileProducer via Exchange Headers",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The application constructs file paths by concatenating a base directory with values from Exchange headers (FILE_NAME or OVERRULE_FILE_NAME) without validating that the resulting path remains within the intended directory.\nATTACK VECTOR: An attacker who can control Exchange headers (e.g., via an upstream component or API) can provide a filename containing path traversal sequences (e.g., '../../etc/passwd').\nAFFECTED NODES: Producer\nAFFECTED CODE: camel-core/src/main/java/org/apache/camel/component/file/GenericFileProducer.java:createFileName, camel-core/src/main/java/org/apache/camel/component/file/FileOperations.java:storeFile, camel-core/src/main/java/org/apache/camel/component/file/FileOperations.java:deleteFile\nSEVERITY: high\nREASONING: GenericFileProducer.createFileName (lines 312-387) takes input from Exchange headers and appends it to a base directory. This result is passed to FileOperations.storeFile (line 215), which uses 'new File(fileName)' (line 218) to perform write operations. There is no check to ensure the final path is not outside the base directory.",
+   "reasoning": "GenericFileProducer.createFileName (lines 312-387) takes input from Exchange headers and appends it to a base directory. This result is passed to FileOperations.storeFile (line 215), which uses 'new File(fileName)' (line 218) to perform write operations. There is no check to ensure the final path is not outside the base directory.",
+   "confidence": 1.0
+  }
+ ],
+ "cadf7438c5e": [],
+ "cb5d3e69c22": [],
+ "cb93f09e370": [],
+ "cbc8deb0dce": [
+  {
+   "title": "HTML Injection via Unquoted Tokens",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: isJsonSpecialChar does not include '<' or '>' as special characters, allowing them to pass through unescaped when they appear in unquoted tokens.\nATTACK VECTOR: Input containing HTML tags (e.g., <img src=x onerror=alert(1)>) outside of quoted strings, which are then embedded in a <script> tag.\nAFFECTED NODES: method_JsonSanitizer_sanitize_void\nAFFECTED CODE: src/main/java/com/google/json/JsonSanitizer.java:isJsonSpecialChar, src/main/java/com/google/json/JsonSanitizer.java:sanitize\nSEVERITY: high\nREASONING: The sanitizer's logic for unquoted tokens relies on isJsonSpecialChar to identify boundaries. Since '<' and '>' are not special, they are treated as part of a token. If that token is not a number or keyword, it is passed to sanitizeString, but sanitizeString only escapes '/' if it's part of </script>. Other tags like <img> or <svg> will pass through entirely.",
+   "reasoning": "The sanitizer's logic for unquoted tokens relies on isJsonSpecialChar to identify boundaries. Since '<' and '>' are not special, they are treated as part of a token. If that token is not a number or keyword, it is passed to sanitizeString, but sanitizeString only escapes '/' if it's part of </script>. Other tags like <img> or <svg> will pass through entirely.",
+   "confidence": 1.0
+  }
+ ],
+ "cbdf02180e2": [],
+ "cbe39df10f2": [],
+ "cc09ef2daa8": [],
+ "cc1c5f092e1": [],
+ "cc527d70f9a": [
+  {
+   "title": "Arbitrary Code Execution via ScriptedRecordProcessor",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The system executes user-provided scripts from processor properties using JSR-223 ScriptEngine without sandboxing or validation.\nATTACK VECTOR: An attacker with permissions to configure NiFi processors can provide a malicious script in the 'Script Body' or 'Script File' properties.\nAFFECTED NODES: processor_api\nAFFECTED CODE: nifi-nar-bundles/nifi-scripting-bundle/nifi-scripting-processors/src/main/java/org/apache/nifi/processors/script/InterpretedScriptEvaluator.java:47, nifi-nar-bundles/nifi-scripting-bundle/nifi-scripting-processors/src/main/java/org/apache/nifi/script/ScriptingComponentHelper.java:281\nSEVERITY: critical\nREASONING: The code explicitly retrieves a script from a user-configurable property (SCRIPT_BODY) and passes it directly to scriptEngine.eval(). Since NiFi processors typically run with the privileges of the NiFi process, this allows full system compromise.",
+   "reasoning": "The code explicitly retrieves a script from a user-configurable property (SCRIPT_BODY) and passes it directly to scriptEngine.eval(). Since NiFi processors typically run with the privileges of the NiFi process, this allows full system compromise.",
+   "confidence": 1.0
+  }
+ ],
+ "cc5f9bc5f01": [],
+ "cd17287603b": [
+  {
+   "title": "Path Traversal in FileResourceManager",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The security check in getResource() only compares the filename of the canonical file with the requested filename, failing to verify that the canonical path remains within the base directory.\nATTACK VECTOR: An attacker provides a path containing '..' sequences (e.g., /../../etc/passwd) to access files outside the intended base directory.\nAFFECTED NODES: HttpHandler\nAFFECTED CODE: core/src/main/java/io/undertow/server/handlers/resource/FileResourceManager.java:getResource\nSEVERITY: high\nREASONING: Line 94 of FileResourceManager.java performs 'file.getCanonicalFile().getName().equals(file.getName())'. This only checks if the final component of the path is the same, not if the entire path is contained within 'base'. Since 'base' is concatenated with 'path' (line 89) without prior validation of '..', the canonical path can point anywhere on the filesystem.",
+   "reasoning": "Line 94 of FileResourceManager.java performs 'file.getCanonicalFile().getName().equals(file.getName())'. This only checks if the final component of the path is the same, not if the entire path is contained within 'base'. Since 'base' is concatenated with 'path' (line 89) without prior validation of '..', the canonical path can point anywhere on the filesystem.",
+   "confidence": 1.0
+  }
+ ],
+ "cd18abace78": [
+  {
+   "title": "Path Traversal in PropertiesRealm via resourcePath",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The resourcePath property is used to instantiate a File object without validation or sanitization of path traversal sequences (e.g., '../').\nATTACK VECTOR: If an attacker can control the configuration of the PropertiesRealm (e.g., via a configuration file or management interface), they can specify a malicious resourcePath.\nAFFECTED NODES: class_properties_realm\nAFFECTED CODE: core/src/main/java/org/apache/shiro/realm/text/PropertiesRealm.java:isFileModified(), lang/src/main/java/org/apache/shiro/io/ResourceUtils.java:loadFromFile()\nSEVERITY: medium\nREASONING: PropertiesRealm.isFileModified() strips the prefix and passes the remaining string directly to 'new File()'. Similarly, ResourceUtils.getInputStreamForPath() passes the path to FileInputStream. While typically a config-time setting, if the config is externally influenceable, it allows arbitrary file access.",
+   "reasoning": "PropertiesRealm.isFileModified() strips the prefix and passes the remaining string directly to 'new File()'. Similarly, ResourceUtils.getInputStreamForPath() passes the path to FileInputStream. While typically a config-time setting, if the config is externally influenceable, it allows arbitrary file access.",
+   "confidence": 1.0
+  }
+ ],
+ "cd610bd47ad": [],
+ "cd7bd2c6950": [],
+ "cd8f37c1ab8": [],
+ "cdc1a26b026": [],
+ "ce049674bdd": [
+  {
+   "title": "XSS via Canonicalization Bypass in StringValidationRule",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The 'canonicalizeInput' flag in StringValidationRule can be disabled, allowing raw input to bypass the canonicalization process before whitelist/blacklist checks.\nATTACK VECTOR: If 'canonicalizeInput' is false, an attacker can use encoding (e.g., %3C for <) to bypass regex whitelists that only check for literal characters.\nAFFECTED NODES: validation_rule_string\nAFFECTED CODE: src/main/java/org/owasp/esapi/reference/validation/StringValidationRule.java:getValid\nSEVERITY: high\nREASONING: Lines 274-280 of StringValidationRule.java show that canonicalization is conditional. If disabled, the 'data' variable used for whitelist checks (line 283) is the raw 'input', enabling encoding-based bypasses.",
+   "reasoning": "Lines 274-280 of StringValidationRule.java show that canonicalization is conditional. If disabled, the 'data' variable used for whitelist checks (line 283) is the raw 'input', enabling encoding-based bypasses.",
+   "confidence": 1.0
+  }
+ ],
+ "ce07ae15c99": [
+  {
+   "title": "Path Traversal in SuiteHTMLReporter via Suite Name",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: Insufficient validation of the suite name attribute from XML configuration before using it in file path construction.\nATTACK VECTOR: A malicious testng.xml file with a <suite name='../../traversal'> tag can cause directories to be created outside the intended output directory.\nAFFECTED NODES: class_SuiteHTMLReporter\nAFFECTED CODE: testng-core/src/main/java/org/testng/reporters/SuiteHTMLReporter.java:getOutputDirectory, testng-core-api/src/main/java/org/testng/xml/XmlSuite.java:setName, testng-core/src/main/java/org/testng/xml/TestNGContentHandler.java:xmlSuite\nSEVERITY: medium\nREASONING: The data flow is fully traced: TestNGContentHandler reads the 'name' attribute from XML, XmlSuite.setName performs no path validation, and SuiteHTMLReporter.getOutputDirectory concatenates this name to a base directory and calls mkdirs().",
+   "reasoning": "The data flow is fully traced: TestNGContentHandler reads the 'name' attribute from XML, XmlSuite.setName performs no path validation, and SuiteHTMLReporter.getOutputDirectory concatenates this name to a base directory and calls mkdirs().",
+   "confidence": 1.0
+  }
+ ],
+ "ce144ab6545": [],
+ "ce24caeb213": [],
+ "ce7fa55e706": [],
+ "cf10ea9f18c": [],
+ "cf6916c2463": [],
+ "cfaa7686b1b": [],
+ "cfd6cd29a8e": [
+  {
+   "title": "ZipSlip Path Traversal in ZipMisc.unzip",
+   "description": "VULNERABILITY TYPE: security_issue\nROOT CAUSE: The unzip method uses ZipEntry.getName() directly to construct a destination File without validating that the resulting path remains within the destination directory.\nATTACK VECTOR: An attacker provides a malicious ZIP archive containing entries with '..' sequences in their names, which are then downloaded and extracted by P2BootstrapInstallation or PdeInstallation.\nAFFECTED NODES: P2Model_Core, EclipseApp_Base\nAFFECTED CODE: src/main/java/com/diffplug/gradle/ZipMisc.java:unzip, src/main/java/com/diffplug/gradle/p2/P2BootstrapInstallation.java:install, src/main/java/com/diffplug/gradle/pde/PdeInstallation.java:install\nSEVERITY: high\nREASONING: The code at ZipMisc.java:180 performs 'new File(destinationDir, entry.getName())'. If entry.getName() is '../foo', the file is written outside destinationDir. This is reachable via downloads in P2BootstrapInstallation and PdeInstallation.",
+   "reasoning": "The code at ZipMisc.java:180 performs 'new File(destinationDir, entry.getName())'. If entry.getName() is '../foo', the file is written outside destinationDir. This is reachable via downloads in P2BootstrapInstallation and PdeInstallation.",
+   "confidence": 1.0
+  }
+ ],
+ "cfe9f7742c2": []
+}

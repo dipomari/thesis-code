@@ -1,0 +1,1442 @@
+[
+  {
+    "model": "gpt-oss:20b",
+    "prefix": "G001",
+    "rows": [
+      {
+        "arm": "original",
+        "id": "G001-1"
+      },
+      {
+        "arm": "endpoints",
+        "id": "G001-2"
+      }
+    ],
+    "snapshot": "5cddf311f7e1094a7e76"
+  },
+  {
+    "model": "gemma4:31b",
+    "prefix": "G002",
+    "rows": [
+      {
+        "arm": "original",
+        "id": "G002-1"
+      },
+      {
+        "arm": "endpoints",
+        "id": "G002-2"
+      }
+    ],
+    "snapshot": "5cddf311f7e1094a7e76"
+  },
+  {
+    "model": "deepseek-v4.1-flash",
+    "prefix": "G003",
+    "rows": [
+      {
+        "arm": "endpoints",
+        "id": "G003-1"
+      },
+      {
+        "arm": "original",
+        "id": "G003-2"
+      }
+    ],
+    "snapshot": "5cddf311f7e1094a7e76"
+  },
+  {
+    "model": "gemma4:31b",
+    "prefix": "G004",
+    "rows": [
+      {
+        "arm": "original",
+        "id": "G004-1"
+      },
+      {
+        "arm": "endpoints",
+        "id": "G004-2"
+      }
+    ],
+    "snapshot": "d2fb06d0146bc6c93308"
+  },
+  {
+    "model": "deepseek-v4.1-flash",
+    "prefix": "G005",
+    "rows": [
+      {
+        "arm": "original",
+        "id": "G005-1"
+      },
+      {
+        "arm": "endpoints",
+        "id": "G005-2"
+      }
+    ],
+    "snapshot": "d2fb06d0146bc6c93308"
+  },
+  {
+    "model": "gpt-oss:20b",
+    "prefix": "G006",
+    "rows": [
+      {
+        "arm": "endpoints",
+        "id": "G006-1"
+      },
+      {
+        "arm": "original",
+        "id": "G006-2"
+      }
+    ],
+    "snapshot": "d2fb06d0146bc6c93308"
+  },
+  {
+    "model": "deepseek-v4.1-flash",
+    "prefix": "G007",
+    "rows": [
+      {
+        "arm": "original",
+        "id": "G007-1"
+      },
+      {
+        "arm": "endpoints",
+        "id": "G007-2"
+      }
+    ],
+    "snapshot": "716cfe6a62e93658e473"
+  },
+  {
+    "model": "gpt-oss:20b",
+    "prefix": "G008",
+    "rows": [
+      {
+        "arm": "original",
+        "id": "G008-1"
+      },
+      {
+        "arm": "endpoints",
+        "id": "G008-2"
+      }
+    ],
+    "snapshot": "716cfe6a62e93658e473"
+  },
+  {
+    "model": "gemma4:31b",
+    "prefix": "G009",
+    "rows": [
+      {
+        "arm": "original",
+        "id": "G009-1"
+      },
+      {
+        "arm": "endpoints",
+        "id": "G009-2"
+      }
+    ],
+    "snapshot": "716cfe6a62e93658e473"
+  },
+  {
+    "model": "gpt-oss:20b",
+    "prefix": "G010",
+    "rows": [
+      {
+        "arm": "endpoints",
+        "id": "G010-1"
+      },
+      {
+        "arm": "original",
+        "id": "G010-2"
+      }
+    ],
+    "snapshot": "a475bc2b8ed7f011041a"
+  },
+  {
+    "model": "gemma4:31b",
+    "prefix": "G011",
+    "rows": [
+      {
+        "arm": "endpoints",
+        "id": "G011-1"
+      },
+      {
+        "arm": "original",
+        "id": "G011-2"
+      }
+    ],
+    "snapshot": "a475bc2b8ed7f011041a"
+  },
+  {
+    "model": "deepseek-v4.1-flash",
+    "prefix": "G012",
+    "rows": [
+      {
+        "arm": "endpoints",
+        "id": "G012-1"
+      },
+      {
+        "arm": "original",
+        "id": "G012-2"
+      }
+    ],
+    "snapshot": "a475bc2b8ed7f011041a"
+  },
+  {
+    "model": "gemma4:31b",
+    "prefix": "G013",
+    "rows": [
+      {
+        "arm": "original",
+        "id": "G013-1"
+      },
+      {
+        "arm": "endpoints",
+        "id": "G013-2"
+      }
+    ],
+    "snapshot": "0c11df62cc671181758d"
+  },
+  {
+    "model": "deepseek-v4.1-flash",
+    "prefix": "G014",
+    "rows": [
+      {
+        "arm": "original",
+        "id": "G014-1"
+      },
+      {
+        "arm": "endpoints",
+        "id": "G014-2"
+      }
+    ],
+    "snapshot": "0c11df62cc671181758d"
+  },
+  {
+    "model": "gpt-oss:20b",
+    "prefix": "G015",
+    "rows": [
+      {
+        "arm": "original",
+        "id": "G015-1"
+      },
+      {
+        "arm": "endpoints",
+        "id": "G015-2"
+      }
+    ],
+    "snapshot": "0c11df62cc671181758d"
+  },
+  {
+    "model": "deepseek-v4.1-flash",
+    "prefix": "G016",
+    "rows": [
+      {
+        "arm": "endpoints",
+        "id": "G016-1"
+      },
+      {
+        "arm": "original",
+        "id": "G016-2"
+      }
+    ],
+    "snapshot": "55e8f8679d5505593cda"
+  },
+  {
+    "model": "gpt-oss:20b",
+    "prefix": "G017",
+    "rows": [
+      {
+        "arm": "endpoints",
+        "id": "G017-1"
+      },
+      {
+        "arm": "original",
+        "id": "G017-2"
+      }
+    ],
+    "snapshot": "55e8f8679d5505593cda"
+  },
+  {
+    "model": "gemma4:31b",
+    "prefix": "G018",
+    "rows": [
+      {
+        "arm": "endpoints",
+        "id": "G018-1"
+      },
+      {
+        "arm": "original",
+        "id": "G018-2"
+      }
+    ],
+    "snapshot": "55e8f8679d5505593cda"
+  },
+  {
+    "model": "gpt-oss:20b",
+    "prefix": "G019",
+    "rows": [
+      {
+        "arm": "original",
+        "id": "G019-1"
+      },
+      {
+        "arm": "endpoints",
+        "id": "G019-2"
+      }
+    ],
+    "snapshot": "e2c32de0199af85e36bc"
+  },
+  {
+    "model": "gemma4:31b",
+    "prefix": "G020",
+    "rows": [
+      {
+        "arm": "endpoints",
+        "id": "G020-1"
+      },
+      {
+        "arm": "original",
+        "id": "G020-2"
+      }
+    ],
+    "snapshot": "e2c32de0199af85e36bc"
+  },
+  {
+    "model": "deepseek-v4.1-flash",
+    "prefix": "G021",
+    "rows": [
+      {
+        "arm": "original",
+        "id": "G021-1"
+      },
+      {
+        "arm": "endpoints",
+        "id": "G021-2"
+      }
+    ],
+    "snapshot": "e2c32de0199af85e36bc"
+  },
+  {
+    "model": "gemma4:31b",
+    "prefix": "G022",
+    "rows": [
+      {
+        "arm": "original",
+        "id": "G022-1"
+      },
+      {
+        "arm": "endpoints",
+        "id": "G022-2"
+      }
+    ],
+    "snapshot": "ab3b649d0244d3beca8a"
+  },
+  {
+    "model": "deepseek-v4.1-flash",
+    "prefix": "G023",
+    "rows": [
+      {
+        "arm": "endpoints",
+        "id": "G023-1"
+      },
+      {
+        "arm": "original",
+        "id": "G023-2"
+      }
+    ],
+    "snapshot": "ab3b649d0244d3beca8a"
+  },
+  {
+    "model": "gpt-oss:20b",
+    "prefix": "G024",
+    "rows": [
+      {
+        "arm": "endpoints",
+        "id": "G024-1"
+      },
+      {
+        "arm": "original",
+        "id": "G024-2"
+      }
+    ],
+    "snapshot": "ab3b649d0244d3beca8a"
+  },
+  {
+    "model": "deepseek-v4.1-flash",
+    "prefix": "G025",
+    "rows": [
+      {
+        "arm": "original",
+        "id": "G025-1"
+      },
+      {
+        "arm": "endpoints",
+        "id": "G025-2"
+      }
+    ],
+    "snapshot": "0ab516b88ca977288d49"
+  },
+  {
+    "model": "gpt-oss:20b",
+    "prefix": "G026",
+    "rows": [
+      {
+        "arm": "endpoints",
+        "id": "G026-1"
+      },
+      {
+        "arm": "original",
+        "id": "G026-2"
+      }
+    ],
+    "snapshot": "0ab516b88ca977288d49"
+  },
+  {
+    "model": "gemma4:31b",
+    "prefix": "G027",
+    "rows": [
+      {
+        "arm": "endpoints",
+        "id": "G027-1"
+      },
+      {
+        "arm": "original",
+        "id": "G027-2"
+      }
+    ],
+    "snapshot": "0ab516b88ca977288d49"
+  },
+  {
+    "model": "gpt-oss:20b",
+    "prefix": "G028",
+    "rows": [
+      {
+        "arm": "original",
+        "id": "G028-1"
+      },
+      {
+        "arm": "endpoints",
+        "id": "G028-2"
+      }
+    ],
+    "snapshot": "f90818e588db37577a21"
+  },
+  {
+    "model": "gemma4:31b",
+    "prefix": "G029",
+    "rows": [
+      {
+        "arm": "original",
+        "id": "G029-1"
+      },
+      {
+        "arm": "endpoints",
+        "id": "G029-2"
+      }
+    ],
+    "snapshot": "f90818e588db37577a21"
+  },
+  {
+    "model": "deepseek-v4.1-flash",
+    "prefix": "G030",
+    "rows": [
+      {
+        "arm": "original",
+        "id": "G030-1"
+      },
+      {
+        "arm": "endpoints",
+        "id": "G030-2"
+      }
+    ],
+    "snapshot": "f90818e588db37577a21"
+  },
+  {
+    "model": "gemma4:31b",
+    "prefix": "G031",
+    "rows": [
+      {
+        "arm": "original",
+        "id": "G031-1"
+      },
+      {
+        "arm": "endpoints",
+        "id": "G031-2"
+      }
+    ],
+    "snapshot": "d244e5b4977d6ecd0c73"
+  },
+  {
+    "model": "deepseek-v4.1-flash",
+    "prefix": "G032",
+    "rows": [
+      {
+        "arm": "endpoints",
+        "id": "G032-1"
+      },
+      {
+        "arm": "original",
+        "id": "G032-2"
+      }
+    ],
+    "snapshot": "d244e5b4977d6ecd0c73"
+  },
+  {
+    "model": "gpt-oss:20b",
+    "prefix": "G033",
+    "rows": [
+      {
+        "arm": "original",
+        "id": "G033-1"
+      },
+      {
+        "arm": "endpoints",
+        "id": "G033-2"
+      }
+    ],
+    "snapshot": "d244e5b4977d6ecd0c73"
+  },
+  {
+    "model": "deepseek-v4.1-flash",
+    "prefix": "G034",
+    "rows": [
+      {
+        "arm": "original",
+        "id": "G034-1"
+      },
+      {
+        "arm": "endpoints",
+        "id": "G034-2"
+      }
+    ],
+    "snapshot": "2dd4fb332bb22bd2b946"
+  },
+  {
+    "model": "gpt-oss:20b",
+    "prefix": "G035",
+    "rows": [
+      {
+        "arm": "original",
+        "id": "G035-1"
+      },
+      {
+        "arm": "endpoints",
+        "id": "G035-2"
+      }
+    ],
+    "snapshot": "2dd4fb332bb22bd2b946"
+  },
+  {
+    "model": "gemma4:31b",
+    "prefix": "G036",
+    "rows": [
+      {
+        "arm": "original",
+        "id": "G036-1"
+      },
+      {
+        "arm": "endpoints",
+        "id": "G036-2"
+      }
+    ],
+    "snapshot": "2dd4fb332bb22bd2b946"
+  },
+  {
+    "model": "gpt-oss:20b",
+    "prefix": "G037",
+    "rows": [
+      {
+        "arm": "endpoints",
+        "id": "G037-1"
+      },
+      {
+        "arm": "original",
+        "id": "G037-2"
+      }
+    ],
+    "snapshot": "ba2cde8b986a0154e59a"
+  },
+  {
+    "model": "gemma4:31b",
+    "prefix": "G038",
+    "rows": [
+      {
+        "arm": "original",
+        "id": "G038-1"
+      },
+      {
+        "arm": "endpoints",
+        "id": "G038-2"
+      }
+    ],
+    "snapshot": "ba2cde8b986a0154e59a"
+  },
+  {
+    "model": "deepseek-v4.1-flash",
+    "prefix": "G039",
+    "rows": [
+      {
+        "arm": "endpoints",
+        "id": "G039-1"
+      },
+      {
+        "arm": "original",
+        "id": "G039-2"
+      }
+    ],
+    "snapshot": "ba2cde8b986a0154e59a"
+  },
+  {
+    "model": "gemma4:31b",
+    "prefix": "G040",
+    "rows": [
+      {
+        "arm": "endpoints",
+        "id": "G040-1"
+      },
+      {
+        "arm": "original",
+        "id": "G040-2"
+      }
+    ],
+    "snapshot": "206fef32da6a60d2c2f8"
+  },
+  {
+    "model": "deepseek-v4.1-flash",
+    "prefix": "G041",
+    "rows": [
+      {
+        "arm": "endpoints",
+        "id": "G041-1"
+      },
+      {
+        "arm": "original",
+        "id": "G041-2"
+      }
+    ],
+    "snapshot": "206fef32da6a60d2c2f8"
+  },
+  {
+    "model": "gpt-oss:20b",
+    "prefix": "G042",
+    "rows": [
+      {
+        "arm": "endpoints",
+        "id": "G042-1"
+      },
+      {
+        "arm": "original",
+        "id": "G042-2"
+      }
+    ],
+    "snapshot": "206fef32da6a60d2c2f8"
+  },
+  {
+    "model": "deepseek-v4.1-flash",
+    "prefix": "G043",
+    "rows": [
+      {
+        "arm": "original",
+        "id": "G043-1"
+      },
+      {
+        "arm": "endpoints",
+        "id": "G043-2"
+      }
+    ],
+    "snapshot": "3ea9530e6ec65f8eec34"
+  },
+  {
+    "model": "gpt-oss:20b",
+    "prefix": "G044",
+    "rows": [
+      {
+        "arm": "endpoints",
+        "id": "G044-1"
+      },
+      {
+        "arm": "original",
+        "id": "G044-2"
+      }
+    ],
+    "snapshot": "3ea9530e6ec65f8eec34"
+  },
+  {
+    "model": "gemma4:31b",
+    "prefix": "G045",
+    "rows": [
+      {
+        "arm": "endpoints",
+        "id": "G045-1"
+      },
+      {
+        "arm": "original",
+        "id": "G045-2"
+      }
+    ],
+    "snapshot": "3ea9530e6ec65f8eec34"
+  },
+  {
+    "model": "gpt-oss:20b",
+    "prefix": "G046",
+    "rows": [
+      {
+        "arm": "endpoints",
+        "id": "G046-1"
+      },
+      {
+        "arm": "original",
+        "id": "G046-2"
+      }
+    ],
+    "snapshot": "093e9f382e44ddb5a636"
+  },
+  {
+    "model": "gemma4:31b",
+    "prefix": "G047",
+    "rows": [
+      {
+        "arm": "original",
+        "id": "G047-1"
+      },
+      {
+        "arm": "endpoints",
+        "id": "G047-2"
+      }
+    ],
+    "snapshot": "093e9f382e44ddb5a636"
+  },
+  {
+    "model": "deepseek-v4.1-flash",
+    "prefix": "G048",
+    "rows": [
+      {
+        "arm": "original",
+        "id": "G048-1"
+      },
+      {
+        "arm": "endpoints",
+        "id": "G048-2"
+      }
+    ],
+    "snapshot": "093e9f382e44ddb5a636"
+  },
+  {
+    "model": "gemma4:31b",
+    "prefix": "G049",
+    "rows": [
+      {
+        "arm": "endpoints",
+        "id": "G049-1"
+      },
+      {
+        "arm": "original",
+        "id": "G049-2"
+      }
+    ],
+    "snapshot": "4965a58cc2ef55dda912"
+  },
+  {
+    "model": "deepseek-v4.1-flash",
+    "prefix": "G050",
+    "rows": [
+      {
+        "arm": "endpoints",
+        "id": "G050-1"
+      },
+      {
+        "arm": "original",
+        "id": "G050-2"
+      }
+    ],
+    "snapshot": "4965a58cc2ef55dda912"
+  },
+  {
+    "model": "gpt-oss:20b",
+    "prefix": "G051",
+    "rows": [
+      {
+        "arm": "endpoints",
+        "id": "G051-1"
+      },
+      {
+        "arm": "original",
+        "id": "G051-2"
+      }
+    ],
+    "snapshot": "4965a58cc2ef55dda912"
+  },
+  {
+    "model": "deepseek-v4.1-flash",
+    "prefix": "G052",
+    "rows": [
+      {
+        "arm": "original",
+        "id": "G052-1"
+      },
+      {
+        "arm": "endpoints",
+        "id": "G052-2"
+      }
+    ],
+    "snapshot": "fcbadc99b05b966e701c"
+  },
+  {
+    "model": "gpt-oss:20b",
+    "prefix": "G053",
+    "rows": [
+      {
+        "arm": "original",
+        "id": "G053-1"
+      },
+      {
+        "arm": "endpoints",
+        "id": "G053-2"
+      }
+    ],
+    "snapshot": "fcbadc99b05b966e701c"
+  },
+  {
+    "model": "gemma4:31b",
+    "prefix": "G054",
+    "rows": [
+      {
+        "arm": "endpoints",
+        "id": "G054-1"
+      },
+      {
+        "arm": "original",
+        "id": "G054-2"
+      }
+    ],
+    "snapshot": "fcbadc99b05b966e701c"
+  },
+  {
+    "model": "gpt-oss:20b",
+    "prefix": "G055",
+    "rows": [
+      {
+        "arm": "endpoints",
+        "id": "G055-1"
+      },
+      {
+        "arm": "original",
+        "id": "G055-2"
+      }
+    ],
+    "snapshot": "c1d7369122b1c2831129"
+  },
+  {
+    "model": "gemma4:31b",
+    "prefix": "G056",
+    "rows": [
+      {
+        "arm": "original",
+        "id": "G056-1"
+      },
+      {
+        "arm": "endpoints",
+        "id": "G056-2"
+      }
+    ],
+    "snapshot": "c1d7369122b1c2831129"
+  },
+  {
+    "model": "deepseek-v4.1-flash",
+    "prefix": "G057",
+    "rows": [
+      {
+        "arm": "original",
+        "id": "G057-1"
+      },
+      {
+        "arm": "endpoints",
+        "id": "G057-2"
+      }
+    ],
+    "snapshot": "c1d7369122b1c2831129"
+  },
+  {
+    "model": "gemma4:31b",
+    "prefix": "G058",
+    "rows": [
+      {
+        "arm": "endpoints",
+        "id": "G058-1"
+      },
+      {
+        "arm": "original",
+        "id": "G058-2"
+      }
+    ],
+    "snapshot": "da4f0c6f21d9d3e8dff5"
+  },
+  {
+    "model": "deepseek-v4.1-flash",
+    "prefix": "G059",
+    "rows": [
+      {
+        "arm": "endpoints",
+        "id": "G059-1"
+      },
+      {
+        "arm": "original",
+        "id": "G059-2"
+      }
+    ],
+    "snapshot": "da4f0c6f21d9d3e8dff5"
+  },
+  {
+    "model": "gpt-oss:20b",
+    "prefix": "G060",
+    "rows": [
+      {
+        "arm": "original",
+        "id": "G060-1"
+      },
+      {
+        "arm": "endpoints",
+        "id": "G060-2"
+      }
+    ],
+    "snapshot": "da4f0c6f21d9d3e8dff5"
+  },
+  {
+    "model": "deepseek-v4.1-flash",
+    "prefix": "G061",
+    "rows": [
+      {
+        "arm": "endpoints",
+        "id": "G061-1"
+      },
+      {
+        "arm": "original",
+        "id": "G061-2"
+      }
+    ],
+    "snapshot": "1f82e9a39d74f47bad2f"
+  },
+  {
+    "model": "gpt-oss:20b",
+    "prefix": "G062",
+    "rows": [
+      {
+        "arm": "endpoints",
+        "id": "G062-1"
+      },
+      {
+        "arm": "original",
+        "id": "G062-2"
+      }
+    ],
+    "snapshot": "1f82e9a39d74f47bad2f"
+  },
+  {
+    "model": "gemma4:31b",
+    "prefix": "G063",
+    "rows": [
+      {
+        "arm": "original",
+        "id": "G063-1"
+      },
+      {
+        "arm": "endpoints",
+        "id": "G063-2"
+      }
+    ],
+    "snapshot": "1f82e9a39d74f47bad2f"
+  },
+  {
+    "model": "gpt-oss:20b",
+    "prefix": "G064",
+    "rows": [
+      {
+        "arm": "original",
+        "id": "G064-1"
+      },
+      {
+        "arm": "endpoints",
+        "id": "G064-2"
+      }
+    ],
+    "snapshot": "9af8eca6292e14712be0"
+  },
+  {
+    "model": "gemma4:31b",
+    "prefix": "G065",
+    "rows": [
+      {
+        "arm": "endpoints",
+        "id": "G065-1"
+      },
+      {
+        "arm": "original",
+        "id": "G065-2"
+      }
+    ],
+    "snapshot": "9af8eca6292e14712be0"
+  },
+  {
+    "model": "deepseek-v4.1-flash",
+    "prefix": "G066",
+    "rows": [
+      {
+        "arm": "endpoints",
+        "id": "G066-1"
+      },
+      {
+        "arm": "original",
+        "id": "G066-2"
+      }
+    ],
+    "snapshot": "9af8eca6292e14712be0"
+  },
+  {
+    "model": "gemma4:31b",
+    "prefix": "G067",
+    "rows": [
+      {
+        "arm": "endpoints",
+        "id": "G067-1"
+      },
+      {
+        "arm": "original",
+        "id": "G067-2"
+      }
+    ],
+    "snapshot": "b643c37db6a2f0a30d90"
+  },
+  {
+    "model": "deepseek-v4.1-flash",
+    "prefix": "G068",
+    "rows": [
+      {
+        "arm": "endpoints",
+        "id": "G068-1"
+      },
+      {
+        "arm": "original",
+        "id": "G068-2"
+      }
+    ],
+    "snapshot": "b643c37db6a2f0a30d90"
+  },
+  {
+    "model": "gpt-oss:20b",
+    "prefix": "G069",
+    "rows": [
+      {
+        "arm": "original",
+        "id": "G069-1"
+      },
+      {
+        "arm": "endpoints",
+        "id": "G069-2"
+      }
+    ],
+    "snapshot": "b643c37db6a2f0a30d90"
+  },
+  {
+    "model": "deepseek-v4.1-flash",
+    "prefix": "G070",
+    "rows": [
+      {
+        "arm": "endpoints",
+        "id": "G070-1"
+      },
+      {
+        "arm": "original",
+        "id": "G070-2"
+      }
+    ],
+    "snapshot": "fcb80027867990b01dd2"
+  },
+  {
+    "model": "gpt-oss:20b",
+    "prefix": "G071",
+    "rows": [
+      {
+        "arm": "original",
+        "id": "G071-1"
+      },
+      {
+        "arm": "endpoints",
+        "id": "G071-2"
+      }
+    ],
+    "snapshot": "fcb80027867990b01dd2"
+  },
+  {
+    "model": "gemma4:31b",
+    "prefix": "G072",
+    "rows": [
+      {
+        "arm": "endpoints",
+        "id": "G072-1"
+      },
+      {
+        "arm": "original",
+        "id": "G072-2"
+      }
+    ],
+    "snapshot": "fcb80027867990b01dd2"
+  },
+  {
+    "model": "gpt-oss:20b",
+    "prefix": "G073",
+    "rows": [
+      {
+        "arm": "endpoints",
+        "id": "G073-1"
+      },
+      {
+        "arm": "original",
+        "id": "G073-2"
+      }
+    ],
+    "snapshot": "bf70f574b1d01663c8fa"
+  },
+  {
+    "model": "gemma4:31b",
+    "prefix": "G074",
+    "rows": [
+      {
+        "arm": "endpoints",
+        "id": "G074-1"
+      },
+      {
+        "arm": "original",
+        "id": "G074-2"
+      }
+    ],
+    "snapshot": "bf70f574b1d01663c8fa"
+  },
+  {
+    "model": "deepseek-v4.1-flash",
+    "prefix": "G075",
+    "rows": [
+      {
+        "arm": "original",
+        "id": "G075-1"
+      },
+      {
+        "arm": "endpoints",
+        "id": "G075-2"
+      }
+    ],
+    "snapshot": "bf70f574b1d01663c8fa"
+  },
+  {
+    "model": "gemma4:31b",
+    "prefix": "G076",
+    "rows": [
+      {
+        "arm": "endpoints",
+        "id": "G076-1"
+      },
+      {
+        "arm": "original",
+        "id": "G076-2"
+      }
+    ],
+    "snapshot": "050fec50d1c04f3cdde3"
+  },
+  {
+    "model": "deepseek-v4.1-flash",
+    "prefix": "G077",
+    "rows": [
+      {
+        "arm": "original",
+        "id": "G077-1"
+      },
+      {
+        "arm": "endpoints",
+        "id": "G077-2"
+      }
+    ],
+    "snapshot": "050fec50d1c04f3cdde3"
+  },
+  {
+    "model": "gpt-oss:20b",
+    "prefix": "G078",
+    "rows": [
+      {
+        "arm": "endpoints",
+        "id": "G078-1"
+      },
+      {
+        "arm": "original",
+        "id": "G078-2"
+      }
+    ],
+    "snapshot": "050fec50d1c04f3cdde3"
+  },
+  {
+    "model": "deepseek-v4.1-flash",
+    "prefix": "G079",
+    "rows": [
+      {
+        "arm": "endpoints",
+        "id": "G079-1"
+      },
+      {
+        "arm": "original",
+        "id": "G079-2"
+      }
+    ],
+    "snapshot": "ed1d652d971db16caddb"
+  },
+  {
+    "model": "gpt-oss:20b",
+    "prefix": "G080",
+    "rows": [
+      {
+        "arm": "original",
+        "id": "G080-1"
+      },
+      {
+        "arm": "endpoints",
+        "id": "G080-2"
+      }
+    ],
+    "snapshot": "ed1d652d971db16caddb"
+  },
+  {
+    "model": "gemma4:31b",
+    "prefix": "G081",
+    "rows": [
+      {
+        "arm": "original",
+        "id": "G081-1"
+      },
+      {
+        "arm": "endpoints",
+        "id": "G081-2"
+      }
+    ],
+    "snapshot": "ed1d652d971db16caddb"
+  },
+  {
+    "model": "gpt-oss:20b",
+    "prefix": "G082",
+    "rows": [
+      {
+        "arm": "original",
+        "id": "G082-1"
+      },
+      {
+        "arm": "endpoints",
+        "id": "G082-2"
+      }
+    ],
+    "snapshot": "bba29607ddb3642ea3ee"
+  },
+  {
+    "model": "gemma4:31b",
+    "prefix": "G083",
+    "rows": [
+      {
+        "arm": "original",
+        "id": "G083-1"
+      },
+      {
+        "arm": "endpoints",
+        "id": "G083-2"
+      }
+    ],
+    "snapshot": "bba29607ddb3642ea3ee"
+  },
+  {
+    "model": "deepseek-v4.1-flash",
+    "prefix": "G084",
+    "rows": [
+      {
+        "arm": "original",
+        "id": "G084-1"
+      },
+      {
+        "arm": "endpoints",
+        "id": "G084-2"
+      }
+    ],
+    "snapshot": "bba29607ddb3642ea3ee"
+  },
+  {
+    "model": "gemma4:31b",
+    "prefix": "G085",
+    "rows": [
+      {
+        "arm": "original",
+        "id": "G085-1"
+      },
+      {
+        "arm": "endpoints",
+        "id": "G085-2"
+      }
+    ],
+    "snapshot": "0c8cfb07c2aa9a0f2b65"
+  },
+  {
+    "model": "deepseek-v4.1-flash",
+    "prefix": "G086",
+    "rows": [
+      {
+        "arm": "original",
+        "id": "G086-1"
+      },
+      {
+        "arm": "endpoints",
+        "id": "G086-2"
+      }
+    ],
+    "snapshot": "0c8cfb07c2aa9a0f2b65"
+  },
+  {
+    "model": "gpt-oss:20b",
+    "prefix": "G087",
+    "rows": [
+      {
+        "arm": "original",
+        "id": "G087-1"
+      },
+      {
+        "arm": "endpoints",
+        "id": "G087-2"
+      }
+    ],
+    "snapshot": "0c8cfb07c2aa9a0f2b65"
+  },
+  {
+    "model": "deepseek-v4.1-flash",
+    "prefix": "G088",
+    "rows": [
+      {
+        "arm": "endpoints",
+        "id": "G088-1"
+      },
+      {
+        "arm": "original",
+        "id": "G088-2"
+      }
+    ],
+    "snapshot": "071271ab9ce334fbacae"
+  },
+  {
+    "model": "gpt-oss:20b",
+    "prefix": "G089",
+    "rows": [
+      {
+        "arm": "endpoints",
+        "id": "G089-1"
+      },
+      {
+        "arm": "original",
+        "id": "G089-2"
+      }
+    ],
+    "snapshot": "071271ab9ce334fbacae"
+  },
+  {
+    "model": "gemma4:31b",
+    "prefix": "G090",
+    "rows": [
+      {
+        "arm": "endpoints",
+        "id": "G090-1"
+      },
+      {
+        "arm": "original",
+        "id": "G090-2"
+      }
+    ],
+    "snapshot": "071271ab9ce334fbacae"
+  },
+  {
+    "model": "gpt-oss:20b",
+    "prefix": "G091",
+    "rows": [
+      {
+        "arm": "endpoints",
+        "id": "G091-1"
+      },
+      {
+        "arm": "original",
+        "id": "G091-2"
+      }
+    ],
+    "snapshot": "8a1683185eb61bfb6533"
+  },
+  {
+    "model": "gemma4:31b",
+    "prefix": "G092",
+    "rows": [
+      {
+        "arm": "endpoints",
+        "id": "G092-1"
+      },
+      {
+        "arm": "original",
+        "id": "G092-2"
+      }
+    ],
+    "snapshot": "8a1683185eb61bfb6533"
+  },
+  {
+    "model": "deepseek-v4.1-flash",
+    "prefix": "G093",
+    "rows": [
+      {
+        "arm": "original",
+        "id": "G093-1"
+      },
+      {
+        "arm": "endpoints",
+        "id": "G093-2"
+      }
+    ],
+    "snapshot": "8a1683185eb61bfb6533"
+  },
+  {
+    "model": "gemma4:31b",
+    "prefix": "G094",
+    "rows": [
+      {
+        "arm": "original",
+        "id": "G094-1"
+      },
+      {
+        "arm": "endpoints",
+        "id": "G094-2"
+      }
+    ],
+    "snapshot": "1c14442ce27e5cddba8f"
+  },
+  {
+    "model": "deepseek-v4.1-flash",
+    "prefix": "G095",
+    "rows": [
+      {
+        "arm": "endpoints",
+        "id": "G095-1"
+      },
+      {
+        "arm": "original",
+        "id": "G095-2"
+      }
+    ],
+    "snapshot": "1c14442ce27e5cddba8f"
+  },
+  {
+    "model": "gpt-oss:20b",
+    "prefix": "G096",
+    "rows": [
+      {
+        "arm": "original",
+        "id": "G096-1"
+      },
+      {
+        "arm": "endpoints",
+        "id": "G096-2"
+      }
+    ],
+    "snapshot": "1c14442ce27e5cddba8f"
+  }
+]

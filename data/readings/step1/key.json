@@ -1,0 +1,132 @@
+{
+ "packet-001": {
+  "case_id": "c43f0ebf880",
+  "condition": "cwebench_navigation",
+  "rank": 2
+ },
+ "packet-002": {
+  "case_id": "c46b7dd4bc1",
+  "condition": "cwebench_navigation",
+  "rank": 1
+ },
+ "packet-003": {
+  "case_id": "c900bab51da",
+  "condition": "cwebench_reference_reduced",
+  "rank": 2
+ },
+ "packet-004": {
+  "case_id": "c1bcb3157fe",
+  "condition": "cwebench_reference_reduced",
+  "rank": 1
+ },
+ "packet-005": {
+  "case_id": "c521228e5b9",
+  "condition": "cwebench_reference_reduced",
+  "rank": 1
+ },
+ "packet-006": {
+  "case_id": "c5f64a75a36",
+  "condition": "cwebench_reference_reduced",
+  "rank": 1
+ },
+ "packet-007": {
+  "case_id": "c4d67e3f456",
+  "condition": "cwebench_navigation",
+  "rank": 1
+ },
+ "packet-008": {
+  "case_id": "c521228e5b9",
+  "condition": "cwebench_navigation",
+  "rank": 1
+ },
+ "packet-009": {
+  "case_id": "cace18fd588",
+  "condition": "cwebench_navigation",
+  "rank": 1
+ },
+ "packet-010": {
+  "case_id": "cbc8deb0dce",
+  "condition": "cwebench_navigation",
+  "rank": 1
+ },
+ "packet-011": {
+  "case_id": "c1bcb3157fe",
+  "condition": "cwebench_navigation",
+  "rank": 1
+ },
+ "packet-012": {
+  "case_id": "cd610bd47ad",
+  "condition": "cwebench_reference_reduced",
+  "rank": 1
+ },
+ "packet-013": {
+  "case_id": "c578b497d2c",
+  "condition": "cwebench_reference_reduced",
+  "rank": 1
+ },
+ "packet-014": {
+  "case_id": "c43f0ebf880",
+  "condition": "cwebench_navigation",
+  "rank": 1
+ },
+ "packet-015": {
+  "case_id": "c900bab51da",
+  "condition": "cwebench_navigation",
+  "rank": 2
+ },
+ "packet-016": {
+  "case_id": "ce24caeb213",
+  "condition": "cwebench_reference_reduced",
+  "rank": 1
+ },
+ "packet-017": {
+  "case_id": "c0b9ed91efe",
+  "condition": "cwebench_navigation",
+  "rank": 1
+ },
+ "packet-018": {
+  "case_id": "c21fdf00fab",
+  "condition": "cwebench_navigation",
+  "rank": 1
+ },
+ "packet-019": {
+  "case_id": "c900bab51da",
+  "condition": "cwebench_reference_reduced",
+  "rank": 3
+ },
+ "packet-020": {
+  "case_id": "c789c42bcc9",
+  "condition": "cwebench_navigation",
+  "rank": 1
+ },
+ "packet-021": {
+  "case_id": "c900bab51da",
+  "condition": "cwebench_navigation",
+  "rank": 3
+ },
+ "packet-022": {
+  "case_id": "c88ae7edbb1",
+  "condition": "cwebench_navigation",
+  "rank": 1
+ },
+ "packet-023": {
+  "case_id": "c900bab51da",
+  "condition": "cwebench_navigation",
+  "rank": 1
+ },
+ "packet-024": {
+  "case_id": "cfd6cd29a8e",
+  "condition": "cwebench_navigation",
+  "rank": 1
+ },
+ "packet-025": {
+  "case_id": "c550eb45a84",
+  "condition": "cwebench_navigation",
+  "rank": 1
+ },
+ "packet-026": {
+  "case_id": "c521228e5b9",
+  "condition": "cwebench_reference_reduced",
+  "rank": 2
+ }
+}

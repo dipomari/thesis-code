@@ -1,0 +1,87 @@
+{
+ "projects": [
+  "S09",
+  "S11",
+  "S12",
+  "S14",
+  "S15"
+ ],
+ "by_model": {
+  "gpt-oss:20b": {
+   "original": {
+    "assigned": 10,
+    "statuses": {
+     "prefix_blocked": 1,
+     "completed": 8,
+     "failed": 1
+    },
+    "rows_with_hook_report": 9,
+    "hook_invoked_rows": 0,
+    "hook_added_rows": 0,
+    "answered_source_rows": 0,
+    "answered_source_calls": 0
+   },
+   "endpoints": {
+    "assigned": 10,
+    "statuses": {
+     "prefix_blocked": 1,
+     "completed": 9
+    },
+    "rows_with_hook_report": 9,
+    "hook_invoked_rows": 9,
+    "hook_added_rows": 4,
+    "answered_source_rows": 4,
+    "answered_source_calls": 23
+   }
+  },
+  "gemma4:31b": {
+   "original": {
+    "assigned": 10,
+    "statuses": {
+     "completed": 7,
+     "failed": 3
+    },
+    "rows_with_hook_report": 10,
+    "hook_invoked_rows": 0,
+    "hook_added_rows": 0,
+    "answered_source_rows": 0,
+    "answered_source_calls": 0
+   },
+   "endpoints": {
+    "assigned": 10,
+    "statuses": {
+     "completed": 10
+    },
+    "rows_with_hook_report": 10,
+    "hook_invoked_rows": 10,
+    "hook_added_rows": 1,
+    "answered_source_rows": 1,
+    "answered_source_calls": 4
+   }
+  },
+  "deepseek-v4.1-flash": {
+   "original": {
+    "assigned": 10,
+    "statuses": {
+     "completed": 10
+    },
+    "rows_with_hook_report": 10,
+    "hook_invoked_rows": 0,
+    "hook_added_rows": 0,
+    "answered_source_rows": 0,
+    "answered_source_calls": 0
+   },
+   "endpoints": {
+    "assigned": 10,
+    "statuses": {
+     "completed": 10
+    },
+    "rows_with_hook_report": 10,
+    "hook_invoked_rows": 10,
+    "hook_added_rows": 2,
+    "answered_source_rows": 2,
+    "answered_source_calls": 12
+   }
+  }
+ }
+}

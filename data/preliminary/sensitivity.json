@@ -1,0 +1,935 @@
+{
+ "DEV-1": {
+  "lecturas": {
+   "registrada": {
+    "confirmadas": {
+     "C": 2,
+     "H": 0,
+     "L": 1,
+     "M": 0
+    },
+    "historias": {
+     "C": [
+      "S01",
+      "S13"
+     ],
+     "H": [],
+     "L": [
+      "S01"
+     ],
+     "M": []
+    },
+    "repite_en_corregidas": {
+     "C": 0,
+     "H": 0,
+     "L": 0,
+     "M": 0
+    },
+    "H_confirmadas_puerta": 0,
+    "admite_GPT_OSS": false
+   },
+   "estricta": {
+    "confirmadas": {
+     "C": 2,
+     "H": 0,
+     "L": 1,
+     "M": 0
+    },
+    "historias": {
+     "C": [
+      "S01",
+      "S13"
+     ],
+     "H": [],
+     "L": [
+      "S01"
+     ],
+     "M": []
+    },
+    "repite_en_corregidas": {
+     "C": 0,
+     "H": 0,
+     "L": 0,
+     "M": 0
+    },
+    "H_confirmadas_puerta": 0,
+    "admite_GPT_OSS": false
+   },
+   "laxa": {
+    "confirmadas": {
+     "C": 3,
+     "H": 0,
+     "L": 1,
+     "M": 1
+    },
+    "historias": {
+     "C": [
+      "S01",
+      "S11",
+      "S13"
+     ],
+     "H": [],
+     "L": [
+      "S01"
+     ],
+     "M": [
+      "S16"
+     ]
+    },
+    "repite_en_corregidas": {
+     "C": 0,
+     "H": 0,
+     "L": 0,
+     "M": 0
+    },
+    "H_confirmadas_puerta": 0,
+    "admite_GPT_OSS": false
+   }
+  },
+  "uno_a_uno": [
+   {
+    "fila": "P04-C",
+    "candidato": "H3",
+    "registrada": false,
+    "invertida": true,
+    "resultado": {
+     "confirmadas": {
+      "C": 2,
+      "H": 0,
+      "L": 1,
+      "M": 0
+     },
+     "historias": {
+      "C": [
+       "S01",
+       "S13"
+      ],
+      "H": [],
+      "L": [
+       "S01"
+      ],
+      "M": []
+     },
+     "repite_en_corregidas": {
+      "C": 0,
+      "H": 0,
+      "L": 0,
+      "M": 0
+     },
+     "H_confirmadas_puerta": 0,
+     "admite_GPT_OSS": false
+    }
+   },
+   {
+    "fila": "P04-M",
+    "candidato": "H2",
+    "registrada": false,
+    "invertida": true,
+    "resultado": {
+     "confirmadas": {
+      "C": 2,
+      "H": 0,
+      "L": 1,
+      "M": 1
+     },
+     "historias": {
+      "C": [
+       "S01",
+       "S13"
+      ],
+      "H": [],
+      "L": [
+       "S01"
+      ],
+      "M": [
+       "S16"
+      ]
+     },
+     "repite_en_corregidas": {
+      "C": 0,
+      "H": 0,
+      "L": 0,
+      "M": 0
+     },
+     "H_confirmadas_puerta": 0,
+     "admite_GPT_OSS": false
+    }
+   },
+   {
+    "fila": "P20-C",
+    "candidato": "H1",
+    "registrada": false,
+    "invertida": true,
+    "resultado": {
+     "confirmadas": {
+      "C": 3,
+      "H": 0,
+      "L": 1,
+      "M": 0
+     },
+     "historias": {
+      "C": [
+       "S01",
+       "S11",
+       "S13"
+      ],
+      "H": [],
+      "L": [
+       "S01"
+      ],
+      "M": []
+     },
+     "repite_en_corregidas": {
+      "C": 0,
+      "H": 0,
+      "L": 0,
+      "M": 0
+     },
+     "H_confirmadas_puerta": 0,
+     "admite_GPT_OSS": false
+    }
+   }
+  ]
+ },
+ "DEV-2": {
+  "lecturas": {
+   "registrada": {
+    "confirmadas": {
+     "C": 10,
+     "H": 11,
+     "M": 10
+    },
+    "historias": {
+     "C": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S05",
+      "S07",
+      "S08",
+      "S13",
+      "S15",
+      "S16"
+     ],
+     "H": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S05",
+      "S07",
+      "S08",
+      "S12",
+      "S13",
+      "S15",
+      "S16"
+     ],
+     "M": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S05",
+      "S07",
+      "S08",
+      "S12",
+      "S13",
+      "S16"
+     ]
+    },
+    "repite_en_corregidas": {
+     "C": 0,
+     "H": 0,
+     "M": 0
+    },
+    "C_vs_M_estricta": {
+     "ambos": 9,
+     "ninguno": 3,
+     "indeterminado": 4
+    },
+    "C_vs_M_secundaria": {
+     "ambos": 9,
+     "ninguno": 5,
+     "solo_M": 1,
+     "solo_C": 1
+    },
+    "H_vs_M_estricta": {
+     "ambos": 10,
+     "ninguno": 3,
+     "indeterminado": 2,
+     "solo_H": 1
+    },
+    "avanza_C": false
+   },
+   "estricta": {
+    "confirmadas": {
+     "C": 9,
+     "H": 11,
+     "M": 10
+    },
+    "historias": {
+     "C": [
+      "S01",
+      "S02",
+      "S03",
+      "S05",
+      "S07",
+      "S08",
+      "S13",
+      "S15",
+      "S16"
+     ],
+     "H": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S05",
+      "S07",
+      "S08",
+      "S12",
+      "S13",
+      "S15",
+      "S16"
+     ],
+     "M": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S05",
+      "S07",
+      "S08",
+      "S12",
+      "S13",
+      "S16"
+     ]
+    },
+    "repite_en_corregidas": {
+     "C": 0,
+     "H": 0,
+     "M": 0
+    },
+    "C_vs_M_estricta": {
+     "ambos": 8,
+     "solo_M": 1,
+     "ninguno": 3,
+     "indeterminado": 4
+    },
+    "C_vs_M_secundaria": {
+     "ambos": 8,
+     "solo_M": 2,
+     "ninguno": 5,
+     "solo_C": 1
+    },
+    "H_vs_M_estricta": {
+     "ambos": 10,
+     "ninguno": 3,
+     "indeterminado": 2,
+     "solo_H": 1
+    },
+    "avanza_C": false
+   },
+   "laxa": {
+    "confirmadas": {
+     "C": 11,
+     "H": 12,
+     "M": 11
+    },
+    "historias": {
+     "C": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S05",
+      "S07",
+      "S08",
+      "S10",
+      "S13",
+      "S15",
+      "S16"
+     ],
+     "H": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S05",
+      "S07",
+      "S08",
+      "S10",
+      "S12",
+      "S13",
+      "S15",
+      "S16"
+     ],
+     "M": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S05",
+      "S07",
+      "S08",
+      "S12",
+      "S13",
+      "S15",
+      "S16"
+     ]
+    },
+    "repite_en_corregidas": {
+     "C": 0,
+     "H": 0,
+     "M": 1
+    },
+    "C_vs_M_estricta": {
+     "ambos": 9,
+     "ninguno": 3,
+     "indeterminado": 4
+    },
+    "C_vs_M_secundaria": {
+     "ambos": 10,
+     "ninguno": 4,
+     "solo_C": 1,
+     "solo_M": 1
+    },
+    "H_vs_M_estricta": {
+     "ambos": 11,
+     "ninguno": 3,
+     "indeterminado": 2
+    },
+    "avanza_C": false
+   }
+  },
+  "uno_a_uno": [
+   {
+    "fila": "P17-C",
+    "candidato": "H1",
+    "registrada": false,
+    "invertida": true,
+    "resultado": {
+     "confirmadas": {
+      "C": 11,
+      "H": 11,
+      "M": 10
+     },
+     "historias": {
+      "C": [
+       "S01",
+       "S02",
+       "S03",
+       "S04",
+       "S05",
+       "S07",
+       "S08",
+       "S10",
+       "S13",
+       "S15",
+       "S16"
+      ],
+      "H": [
+       "S01",
+       "S02",
+       "S03",
+       "S04",
+       "S05",
+       "S07",
+       "S08",
+       "S12",
+       "S13",
+       "S15",
+       "S16"
+      ],
+      "M": [
+       "S01",
+       "S02",
+       "S03",
+       "S04",
+       "S05",
+       "S07",
+       "S08",
+       "S12",
+       "S13",
+       "S16"
+      ]
+     },
+     "repite_en_corregidas": {
+      "C": 0,
+      "H": 0,
+      "M": 0
+     },
+     "C_vs_M_estricta": {
+      "ambos": 9,
+      "ninguno": 3,
+      "indeterminado": 4
+     },
+     "C_vs_M_secundaria": {
+      "ambos": 9,
+      "ninguno": 4,
+      "solo_C": 2,
+      "solo_M": 1
+     },
+     "H_vs_M_estricta": {
+      "ambos": 10,
+      "ninguno": 3,
+      "indeterminado": 2,
+      "solo_H": 1
+     },
+     "avanza_C": false
+    }
+   },
+   {
+    "fila": "P17-H",
+    "candidato": "H1",
+    "registrada": false,
+    "invertida": true,
+    "resultado": {
+     "confirmadas": {
+      "C": 10,
+      "H": 12,
+      "M": 10
+     },
+     "historias": {
+      "C": [
+       "S01",
+       "S02",
+       "S03",
+       "S04",
+       "S05",
+       "S07",
+       "S08",
+       "S13",
+       "S15",
+       "S16"
+      ],
+      "H": [
+       "S01",
+       "S02",
+       "S03",
+       "S04",
+       "S05",
+       "S07",
+       "S08",
+       "S10",
+       "S12",
+       "S13",
+       "S15",
+       "S16"
+      ],
+      "M": [
+       "S01",
+       "S02",
+       "S03",
+       "S04",
+       "S05",
+       "S07",
+       "S08",
+       "S12",
+       "S13",
+       "S16"
+      ]
+     },
+     "repite_en_corregidas": {
+      "C": 0,
+      "H": 0,
+      "M": 0
+     },
+     "C_vs_M_estricta": {
+      "ambos": 9,
+      "ninguno": 3,
+      "indeterminado": 4
+     },
+     "C_vs_M_secundaria": {
+      "ambos": 9,
+      "ninguno": 5,
+      "solo_M": 1,
+      "solo_C": 1
+     },
+     "H_vs_M_estricta": {
+      "ambos": 10,
+      "ninguno": 3,
+      "indeterminado": 2,
+      "solo_H": 1
+     },
+     "avanza_C": false
+    }
+   },
+   {
+    "fila": "P25-H",
+    "candidato": "H2",
+    "registrada": true,
+    "invertida": false,
+    "resultado": {
+     "confirmadas": {
+      "C": 10,
+      "H": 11,
+      "M": 10
+     },
+     "historias": {
+      "C": [
+       "S01",
+       "S02",
+       "S03",
+       "S04",
+       "S05",
+       "S07",
+       "S08",
+       "S13",
+       "S15",
+       "S16"
+      ],
+      "H": [
+       "S01",
+       "S02",
+       "S03",
+       "S04",
+       "S05",
+       "S07",
+       "S08",
+       "S12",
+       "S13",
+       "S15",
+       "S16"
+      ],
+      "M": [
+       "S01",
+       "S02",
+       "S03",
+       "S04",
+       "S05",
+       "S07",
+       "S08",
+       "S12",
+       "S13",
+       "S16"
+      ]
+     },
+     "repite_en_corregidas": {
+      "C": 0,
+      "H": 0,
+      "M": 0
+     },
+     "C_vs_M_estricta": {
+      "ambos": 9,
+      "ninguno": 3,
+      "indeterminado": 4
+     },
+     "C_vs_M_secundaria": {
+      "ambos": 9,
+      "ninguno": 5,
+      "solo_M": 1,
+      "solo_C": 1
+     },
+     "H_vs_M_estricta": {
+      "ambos": 10,
+      "ninguno": 3,
+      "indeterminado": 2,
+      "solo_H": 1
+     },
+     "avanza_C": false
+    }
+   },
+   {
+    "fila": "P25-M",
+    "candidato": "H1",
+    "registrada": false,
+    "invertida": true,
+    "resultado": {
+     "confirmadas": {
+      "C": 10,
+      "H": 11,
+      "M": 11
+     },
+     "historias": {
+      "C": [
+       "S01",
+       "S02",
+       "S03",
+       "S04",
+       "S05",
+       "S07",
+       "S08",
+       "S13",
+       "S15",
+       "S16"
+      ],
+      "H": [
+       "S01",
+       "S02",
+       "S03",
+       "S04",
+       "S05",
+       "S07",
+       "S08",
+       "S12",
+       "S13",
+       "S15",
+       "S16"
+      ],
+      "M": [
+       "S01",
+       "S02",
+       "S03",
+       "S04",
+       "S05",
+       "S07",
+       "S08",
+       "S12",
+       "S13",
+       "S15",
+       "S16"
+      ]
+     },
+     "repite_en_corregidas": {
+      "C": 0,
+      "H": 0,
+      "M": 0
+     },
+     "C_vs_M_estricta": {
+      "ambos": 9,
+      "ninguno": 3,
+      "indeterminado": 4
+     },
+     "C_vs_M_secundaria": {
+      "ambos": 10,
+      "ninguno": 5,
+      "solo_M": 1
+     },
+     "H_vs_M_estricta": {
+      "ambos": 11,
+      "ninguno": 3,
+      "indeterminado": 2
+     },
+     "avanza_C": false
+    }
+   },
+   {
+    "fila": "P29-M",
+    "candidato": "H1",
+    "registrada": false,
+    "invertida": true,
+    "resultado": {
+     "confirmadas": {
+      "C": 10,
+      "H": 11,
+      "M": 10
+     },
+     "historias": {
+      "C": [
+       "S01",
+       "S02",
+       "S03",
+       "S04",
+       "S05",
+       "S07",
+       "S08",
+       "S13",
+       "S15",
+       "S16"
+      ],
+      "H": [
+       "S01",
+       "S02",
+       "S03",
+       "S04",
+       "S05",
+       "S07",
+       "S08",
+       "S12",
+       "S13",
+       "S15",
+       "S16"
+      ],
+      "M": [
+       "S01",
+       "S02",
+       "S03",
+       "S04",
+       "S05",
+       "S07",
+       "S08",
+       "S12",
+       "S13",
+       "S16"
+      ]
+     },
+     "repite_en_corregidas": {
+      "C": 0,
+      "H": 0,
+      "M": 0
+     },
+     "C_vs_M_estricta": {
+      "ambos": 9,
+      "ninguno": 3,
+      "indeterminado": 4
+     },
+     "C_vs_M_secundaria": {
+      "ambos": 9,
+      "ninguno": 5,
+      "solo_M": 1,
+      "solo_C": 1
+     },
+     "H_vs_M_estricta": {
+      "ambos": 10,
+      "ninguno": 3,
+      "indeterminado": 2,
+      "solo_H": 1
+     },
+     "avanza_C": false
+    }
+   },
+   {
+    "fila": "P30-M",
+    "candidato": "H2",
+    "registrada": false,
+    "invertida": true,
+    "resultado": {
+     "confirmadas": {
+      "C": 10,
+      "H": 11,
+      "M": 10
+     },
+     "historias": {
+      "C": [
+       "S01",
+       "S02",
+       "S03",
+       "S04",
+       "S05",
+       "S07",
+       "S08",
+       "S13",
+       "S15",
+       "S16"
+      ],
+      "H": [
+       "S01",
+       "S02",
+       "S03",
+       "S04",
+       "S05",
+       "S07",
+       "S08",
+       "S12",
+       "S13",
+       "S15",
+       "S16"
+      ],
+      "M": [
+       "S01",
+       "S02",
+       "S03",
+       "S04",
+       "S05",
+       "S07",
+       "S08",
+       "S12",
+       "S13",
+       "S16"
+      ]
+     },
+     "repite_en_corregidas": {
+      "C": 0,
+      "H": 0,
+      "M": 1
+     },
+     "C_vs_M_estricta": {
+      "ambos": 9,
+      "ninguno": 3,
+      "indeterminado": 4
+     },
+     "C_vs_M_secundaria": {
+      "ambos": 9,
+      "ninguno": 5,
+      "solo_M": 1,
+      "solo_C": 1
+     },
+     "H_vs_M_estricta": {
+      "ambos": 10,
+      "ninguno": 3,
+      "indeterminado": 2,
+      "solo_H": 1
+     },
+     "avanza_C": false
+    }
+   },
+   {
+    "fila": "P06-C",
+    "candidato": "H1",
+    "registrada": true,
+    "invertida": false,
+    "resultado": {
+     "confirmadas": {
+      "C": 9,
+      "H": 11,
+      "M": 10
+     },
+     "historias": {
+      "C": [
+       "S01",
+       "S02",
+       "S03",
+       "S05",
+       "S07",
+       "S08",
+       "S13",
+       "S15",
+       "S16"
+      ],
+      "H": [
+       "S01",
+       "S02",
+       "S03",
+       "S04",
+       "S05",
+       "S07",
+       "S08",
+       "S12",
+       "S13",
+       "S15",
+       "S16"
+      ],
+      "M": [
+       "S01",
+       "S02",
+       "S03",
+       "S04",
+       "S05",
+       "S07",
+       "S08",
+       "S12",
+       "S13",
+       "S16"
+      ]
+     },
+     "repite_en_corregidas": {
+      "C": 0,
+      "H": 0,
+      "M": 0
+     },
+     "C_vs_M_estricta": {
+      "ambos": 8,
+      "solo_M": 1,
+      "ninguno": 3,
+      "indeterminado": 4
+     },
+     "C_vs_M_secundaria": {
+      "ambos": 8,
+      "solo_M": 2,
+      "ninguno": 5,
+      "solo_C": 1
+     },
+     "H_vs_M_estricta": {
+      "ambos": 10,
+      "ninguno": 3,
+      "indeterminado": 2,
+      "solo_H": 1
+     },
+     "avanza_C": false
+    }
+   }
+  ]
+ }
+}

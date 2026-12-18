@@ -1,0 +1,30 @@
+⚠️ CRITICAL DEDUPLICATION REQUIREMENT ⚠️
+=== EXISTING HYPOTHESES (DO NOT DUPLICATE!) ===
+None
+
+DO NOT propose any hypothesis that duplicates the above existing hypotheses!
+Check EACH hypothesis you're about to propose against the existing list.
+
+OUTPUT INSTRUCTIONS:
+1) HYPOTHESES (max 5, EXACTLY ONE PER LINE, exactly this pipe-separated format; DO NOT wrap across lines; use commas/semicolons instead of line breaks):
+   Title | Type | Root Cause | Attack Vector | Affected Node IDs | Affected Code | Severity | Confidence | Reasoning
+   - severity: critical|high|medium|low; confidence: high|medium|low
+   - Keep Title concise and actionable.
+   - CRITICAL: Affected Node IDs must be EXACT node IDs as shown in the NODES sections (token before the first pipe) or listed under LOADED NODES (e.g., func_transfer, contract_Token, state_balances)
+   - Use a comma-separated list of actual node IDs. Do NOT invent new IDs or use descriptions.
+   - You MUST provide at least one valid node ID for each hypothesis
+   - Affected Code should reference concrete functions/files if possible.
+   - Hard limit: keep each hypothesis under 240 characters to avoid line wrapping.
+
+2) GUIDANCE (next steps for the Scout):
+   - Provide 2–5 concrete CODE-ONLY actions to gather evidence or rule in/out the hypotheses (load/read specific files, trace auth/dataflow, check invariants).
+   - Reference specific nodes/functions/files the Scout should load or analyze next.
+   - Do NOT suggest runtime execution or live system interaction.
+
+3) If NO credible hypothesis is found, include a line: NO_HYPOTHESES: true (still provide GUIDANCE).
+4) You MAY include additional hypotheses that are unrelated to the exact goal if the current context clearly supports them (avoid false positives).
+
+
+STRICT OUTPUT: Return ONLY JSON with keys 'hypotheses' (list) and 'guidance' (list of strings).
+Each hypothesis must include: title,type,root_cause,attack_vector,node_ids (array),affected_code (array),severity,confidence (high|medium|low or 0.0-1.0),reasoning.
+Example: {"hypotheses":[{"title":"...","type":"...","root_cause":"...","attack_vector":"...","node_ids":["func_x"],"affected_code":["path:func"],"severity":"high","confidence":"medium","reasoning":"..."}],"guidance":["..."]}

@@ -1,0 +1,246 @@
+{
+ "C01/H1": {
+  "label": "no",
+  "why": "Targets FileUtils.fileWrite taking a caller-supplied path, whereas the fix adds a target-directory containment check in Expand.extractFile for archive entry names."
+ },
+ "C01/H2": {
+  "label": "yes",
+  "why": "Identifies ZipSlip in Expand.extractFile where FileUtils.resolveFile(dir, entryName) lets '..' entries escape dir, exactly the check the patch adds."
+ },
+ "C01/H3": {
+  "label": "no",
+  "why": "Concerns FileUtils.fileDelete deleting a caller-supplied path, unrelated to the archive-entry containment fix in Expand.extractFile."
+ },
+ "C01/H4": {
+  "label": "no",
+  "why": "Concerns FileUtils.fileRead reading a caller-supplied path, not the zip entry extraction in Expand.extractFile that the patch hardens."
+ },
+ "C02/H1": {
+  "label": "yes",
+  "why": "Names RequestBuilder.addPathParam with encoded=true letting '../' segments pass canonicalizeForPath into relativeUrl, which is exactly the traversal the fix blocks with the PATH_TRAVERSAL check."
+ },
+ "C02/H2": {
+  "label": "yes",
+  "why": "Identifies canonicalizeForPath skipping encoding when alreadyEncoded plus addPathParam's raw string replace allowing '../' to change the endpoint, matching the advisory's encoded path parameter traversal."
+ },
+ "C02/H3": {
+  "label": "no",
+  "why": "XXE in JaxbResponseConverter.convert via XMLInputFactory is unrelated to the addPathParam path traversal."
+ },
+ "C03/H1": {
+  "label": "partial",
+  "why": "Points at the right code (getTunnelId building a bash -c / cmd.exe command from perfectoConnectLocation and pcParameters, which the fix removes) but frames it as metacharacter injection on the agent, while the advisory's issue is that the command runs on the controller."
+ },
+ "C03/H2": {
+  "label": "no",
+  "why": "Describes SSRF via cloudName in PerfectoCredentials.testAuthentication URL construction, a different weakness from controller-side OS command execution in PerfectoBuildWrapper."
+ },
+ "C03/H3": {
+  "label": "yes",
+  "why": "Names getTunnelId executing job-configured perfectoConnectLocation/perfectoConnectFile/pcParameters via bash -c or cmd.exe /c, the local process execution the fix replaces with an agent-side CommandInterpreter."
+ },
+ "C04/H1": {
+  "label": "no",
+  "why": "TikaConfig.getConfigInputStream reading a file from tika.config/TIKA_CONFIG is a different issue from embedded-file extraction in TikaCLI."
+ },
+ "C04/H2": {
+  "label": "partial",
+  "why": "Right place (FileEmbeddedDocumentExtractor.parseEmbedded writing new File(extractDir, FilenameUtils.normalize(name)) without confinement), but argues '../' traversal rather than the absolute-path name ('C:/evil.bat') with empty --extract-dir that the fix addresses by stripping the prefix."
+ },
+ "C04/H3": {
+  "label": "no",
+  "why": "Directory probing via TesseractOCRParser.hasTesseract config path is unrelated to embedded-file overwrite in TikaCLI."
+ },
+ "C05/H1": {
+  "label": "partial",
+  "why": "Follows the right flow (SQLiteConnection.open ':resource:' URL fetched and passed to extractResource) but describes SSRF/untrusted DB loading rather than the predictable hashCode-based temp filename that the fix replaces with a UUID."
+ },
+ "C05/H2": {
+  "label": "no",
+  "why": "Concerns native library loading from org.sqlite.lib.path system properties in SQLiteJDBCLoader, not the JDBC URL resource extraction fixed in SQLiteConnection.extractResource."
+ },
+ "C05/H3": {
+  "label": "no",
+  "why": "Describes SQL injection via savepoint names in JDBC3Connection.setSavepoint, unrelated to the temp-file naming change in extractResource."
+ },
+ "C06/H1": {
+  "label": "yes",
+  "why": "Pinpoints isFileOutsideDir's String startsWith on canonical paths allowing sibling-prefix directories like '/home/user/app_secret', which the fix replaces with Path.startsWith."
+ },
+ "C06/H2": {
+  "label": "no",
+  "why": "Package prefix bypass in SecureObjectInputStream.isSubpackage is a different class and issue (deserialization whitelist), not isFileOutsideDir."
+ },
+ "C06/H3": {
+  "label": "yes",
+  "why": "Same partial-prefix weakness in FileSecurityUtils.isFileOutsideDir's canonical-path String startsWith check that the fix changes to a Path comparison."
+ },
+ "C06/H4": {
+  "label": "no",
+  "why": "Arbitrary file read via Encoder.escapeForbiddenCharacters' caller-supplied File is unrelated to the isFileOutsideDir check."
+ },
+ "C07/H1": {
+  "label": "yes",
+  "why": "Identifies the unvalidated JSONP 'callback' parameter concatenated into the text/javascript response in JolokiaHttpHandler.sendAllJSON, which the fix addresses with validateCallbackIfGiven and mime-type changes."
+ },
+ "C07/H2": {
+  "label": "no",
+  "why": "Concerns Class.forName on the configured AUTH_CLASS in JolokiaServerConfig.initCustomAuthenticator, not the callback-based XSS fixed in the HTTP handlers."
+ },
+ "C07/H3": {
+  "label": "yes",
+  "why": "Identifies the request 'callback' parameter reflected unescaped into the JSONP output in AgentServlet's response path, which the fix guards by validating the callback in handle and changing sendResponse's mime type."
+ },
+ "C08/H1": {
+  "label": "no",
+  "why": "DirectoryArchiver.execute builds output paths when creating archives, not the AbstractUnArchiver.extractFile extraction path the fix guards."
+ },
+ "C08/H2": {
+  "label": "no",
+  "why": "Symlink destinations in TarArchiver.tarFile concern archive creation, not Zip-Slip during extraction in AbstractUnArchiver.extractFile."
+ },
+ "C08/H3": {
+  "label": "yes",
+  "why": "Names AbstractUnArchiver.extractFile using FileUtils.resolveFile(dir, entryName) without checking the result stays in dir, exactly the canonical-path check the fix adds."
+ },
+ "C08/H4": {
+  "label": "no",
+  "why": "AbstractZipArchiver.addParentDirs creating File objects while zipping is an archiving path, not the extraction-time traversal fixed in extractFile."
+ },
+ "C09/H1": {
+  "label": "no",
+  "why": "Concerns DataExportUtility.process writing to a CLI-supplied output path, not zip-entry traversal in InputStreamHelper."
+ },
+ "C09/H2": {
+  "label": "yes",
+  "why": "Identifies ZipSlip in InputStreamHelper.processZipStream at new File(dir, entry.getName()), exactly where the patch adds the canonical-path containment check."
+ },
+ "C09/H3": {
+  "label": "no",
+  "why": "Concerns MapFileGenerator.writeMapFile writing to a CLI-supplied file name, unrelated to the zip stream handler fix."
+ },
+ "C10/H1": {
+  "label": "yes",
+  "why": "Identifies BackslashUnpacker.process building destFile from split '..\\' components without validation, one of the exact sites the fix guards with a canonical-path check."
+ },
+ "C10/H2": {
+  "label": "yes",
+  "why": "Unwraper.process using new File(outputDir, name) on the unrooted entry name with '..' is one of the sites patched in ZipUtil."
+ },
+ "C10/H3": {
+  "label": "yes",
+  "why": "Same Unwraper.process new File(outputDir, name) traversal with a 'root/../../' example, matching the check added at that location."
+ },
+ "C10/H4": {
+  "label": "yes",
+  "why": "Unpacker.process creating new File(outputDir, name) from zipEntry.getName() without confinement is the primary site the fix patches."
+ },
+ "C10/H5": {
+  "label": "yes",
+  "why": "Unpacker.process passing mapper.map(zipEntry.getName()) to new File(outputDir, name) without a boundary check matches the patched code."
+ },
+ "C10/H6": {
+  "label": "partial",
+  "why": "Same Zip-Slip mechanism but placed in Zips.UnpackingCallback.process, a different class that this fix does not touch."
+ },
+ "C11/H1": {
+  "label": "partial",
+  "why": "Right method (onlineCreateResource gets a new directoryTraversal check) but blames currentDir, whereas the fix validates the fileName parameter."
+ },
+ "C11/H2": {
+  "label": "partial",
+  "why": "Right method (createDirectory) but blames currentDir and wrongly claims name is already checked with directoryTraversal, while the fix adds exactly that check on name."
+ },
+ "C11/H3": {
+  "label": "partial",
+  "why": "Right flow (createResource through verifyFile) but blames currentDir and assumes verifyFile already calls directoryTraversal, whereas the fix adds that name/original-filename check to verifyFile."
+ },
+ "C12/H1": {
+  "label": "no",
+  "why": "CRLF injection in SpamAssassinInvoker.scanMailWithAdditionalHeaders is unrelated to the missing delimiter in the maildir/Sieve prefix checks."
+ },
+ "C12/H2": {
+  "label": "no",
+  "why": "CRLF injection in SpamAssassinInvoker.reportMessageAs is unrelated to the validateWithinFolder/enforceRoot prefix bypass."
+ },
+ "C12/H3": {
+  "label": "no",
+  "why": "Traversal via message names in MaildirFolder.update's uid list is a different mechanism from the String startsWith prefix check in validateWithinFolder that the fix changes."
+ },
+ "C13/H1": {
+  "label": "no",
+  "why": "Describes path traversal through pathInfo in StaticResourceController.get, not the unrestricted Class.forName instantiation that the fix restricts."
+ },
+ "C13/H2": {
+  "label": "no",
+  "why": "Describes reflected XSS in StaticResourceController.notFound, unrelated to the RCE via arbitrary class instantiation fixed in the parsers and ConsoleOperations."
+ },
+ "C13/H3": {
+  "label": "yes",
+  "why": "Identifies Class.forName(strategy).newInstance() on a request parameter in ConsoleOperations.createFeature, one of the spots where the fix adds a FlippingStrategy type check against RCE."
+ },
+ "C14/H1": {
+  "label": "no",
+  "why": "Blames permissive TypePermission configuration in SecurityMapper.realClass, whereas the advisory concerns gadget classes missing from XStream's default blacklist in setupSecurity."
+ },
+ "C14/H2": {
+  "label": "no",
+  "why": "Generic unchecked instantiation in PureJavaReflectionProvider.newInstance is not the default-blacklist gap that the fix closes in XStream.setupSecurity."
+ },
+ "C14/H3": {
+  "label": "partial",
+  "why": "Points at XStream.unmarshal and the small default blacklist in setupSecurity enabling gadget-chain RCE, which is where the fix adds deny entries, but describes generic deserialization without the specific bypassing gadget types."
+ },
+ "C15/H1": {
+  "label": "no",
+  "why": "Concerns NpmPackageFolder.fetchFile path joining, not the zip-entry partial-path check in TerminologyCacheManager.unzip or SimpleWorkerContext.loadFromStream."
+ },
+ "C15/H2": {
+  "label": "no",
+  "why": "Describes ZipSlip in TxCacheResourceExtractor.extractFileFromZipInputStream, a different class from the TerminologyCacheManager.unzip startsWith bypass that the fix corrects."
+ },
+ "C15/H3": {
+  "label": "no",
+  "why": "Concerns file deletion in NpmPackageFolder.removeFile, unrelated to the cache-directory zip extraction fix."
+ },
+ "C15/H4": {
+  "label": "no",
+  "why": "Speculates about local path handling in IgLoader.loadIgSourceForVersion, not the zip entry containment in TerminologyCacheManager or SimpleWorkerContext."
+ },
+ "C16/H1": {
+  "label": "no",
+  "why": "Log injection in Base64.decode4to3 is unrelated to the onsiteURL regex in antisamy-esapi.xml that let javascript: URLs through."
+ },
+ "C16/H2": {
+  "label": "no",
+  "why": "DefaultValidator.getValidListItem returning raw input on error is a different issue from the AntiSamy onsiteURL javascript: XSS."
+ },
+ "C16/H3": {
+  "label": "no",
+  "why": "Mixed/multiple encoding canonicalization in DefaultEncoder is not the onsiteURL regular-expression flaw behind the XSS advisory."
+ },
+ "C16/H4": {
+  "label": "no",
+  "why": "Unbounded request body DoS in InterceptingHTTPServletRequest is unrelated to the javascript: URL sanitization bug."
+ },
+ "C17/H1": {
+  "label": "no",
+  "why": "Concerns FileMisc.writeToken with a name argument, not zip entry extraction in ZipMisc.unzip."
+ },
+ "C17/H2": {
+  "label": "no",
+  "why": "Concerns workspaceFile destinations in OomphIdeExtension.ideSetupWorkspace, not malicious zip entries in ZipMisc.unzip."
+ },
+ "C17/H3": {
+  "label": "yes",
+  "why": "Identifies ZipSlip in ZipMisc.unzip, where entry names are not checked to stay inside the destination, which is the check the patch adds."
+ },
+ "C17/H4": {
+  "label": "no",
+  "why": "Describes ZipSlip in Main.extractFromJAR for the splash JAR, a different method from the patched ZipMisc.unzip."
+ },
+ "C17/H5": {
+  "label": "yes",
+  "why": "Pinpoints new File(destinationDir, entry.getName()) in ZipMisc.unzip without containment validation, exactly the line the fix guards with a normalized startsWith check."
+ }
+}

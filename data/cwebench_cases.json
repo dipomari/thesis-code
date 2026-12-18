@@ -1,0 +1,785 @@
+[
+ {
+  "case_id": "c578b497d2c",
+  "slug": "codehaus-plexus__plexus-archiver_CVE-2018-1002200_3.5",
+  "repository": "https://github.com/codehaus-plexus/plexus-archiver",
+  "buggy_commit": "b9f9a425865eb47fb3665b3144ee4ca11f402704",
+  "cwe_id": "CWE-022",
+  "cwe_name": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')",
+  "snapshot_sha256": "b3938c5f99b130614c549765f190123fbcea9146031fbb1e3b40889b4ebb4814"
+ },
+ {
+  "case_id": "c46b7dd4bc1",
+  "slug": "codehaus-plexus__plexus-archiver_CVE-2023-37460_4.7.1",
+  "repository": "https://github.com/codehaus-plexus/plexus-archiver",
+  "buggy_commit": "e7cbadba1b5c78192677da95b355dd790f3a4535",
+  "cwe_id": "CWE-022",
+  "cwe_name": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')",
+  "snapshot_sha256": "5534cf66e50b121ce499809d4ef52b10abee299b3549b1c83a4a4092ca628a26"
+ },
+ {
+  "case_id": "c813d4bbd51",
+  "slug": "jenkinsci__script-security-plugin_CVE-2023-24422_1228.vd93135a_2fb_25",
+  "repository": "https://github.com/jenkinsci/script-security-plugin",
+  "buggy_commit": "d93135a2fb250c04cc361b0bb1efd809bc63ad08",
+  "cwe_id": "CWE-078",
+  "cwe_name": "Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')",
+  "snapshot_sha256": "17d3e0028dd00874849e6d800dfd27625ea6cd2ecf3ae67afb05d9e0eb53f886"
+ },
+ {
+  "case_id": "c116bc90506",
+  "slug": "DSpace__DSpace_CVE-2016-10726_4.4",
+  "repository": "https://github.com/DSpace/DSpace",
+  "buggy_commit": "ca4c86b1baa4e0b07975b1da86a34a6e7170b3b7",
+  "cwe_id": "CWE-022",
+  "cwe_name": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')",
+  "snapshot_sha256": "197823943c7295ded2090c13b1443f6d7bc07a963e3edbfda3cb1e47f8a0613c"
+ },
+ {
+  "case_id": "c36d48b4cd8",
+  "slug": "DSpace__DSpace_CVE-2022-31192_5.10",
+  "repository": "https://github.com/DSpace/DSpace",
+  "buggy_commit": "eca7968be7d6b9f8f5f302c9fc09f8186ed4809e",
+  "cwe_id": "CWE-079",
+  "cwe_name": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+  "snapshot_sha256": "ba4528de2649bb7439c5dda4c209f3293c75c069763afca5dbd7965dd62162d4"
+ },
+ {
+  "case_id": "ce7fa55e706",
+  "slug": "DSpace__DSpace_CVE-2022-31194_5.10",
+  "repository": "https://github.com/DSpace/DSpace",
+  "buggy_commit": "eca7968be7d6b9f8f5f302c9fc09f8186ed4809e",
+  "cwe_id": "CWE-022",
+  "cwe_name": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')",
+  "snapshot_sha256": "ba4528de2649bb7439c5dda4c209f3293c75c069763afca5dbd7965dd62162d4"
+ },
+ {
+  "case_id": "c900bab51da",
+  "slug": "zeroturnaround__zt-zip_CVE-2018-1002201_1.12",
+  "repository": "https://github.com/zeroturnaround/zt-zip",
+  "buggy_commit": "bd3f3d77f3709f901fd5180a493ef32e4dfebfa6",
+  "cwe_id": "CWE-022",
+  "cwe_name": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')",
+  "snapshot_sha256": "9edf35079633f32bc283c835d584fa0e27d7a30b797c7c822eb9de83b222c775"
+ },
+ {
+  "case_id": "cbe39df10f2",
+  "slug": "asf__james-project_CVE-2022-22931_3.6.0",
+  "repository": "https://github.com/apache/james-project",
+  "buggy_commit": "34f9b0b52ab8c84378d3a34ac43a0fef5aa4e8fe",
+  "cwe_id": "CWE-022",
+  "cwe_name": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')",
+  "snapshot_sha256": "2ca5055f7f12a4222cb0fd27519af5058379952ee81005c2cda8c85971308206"
+ },
+ {
+  "case_id": "cc1c5f092e1",
+  "slug": "xwiki__xwiki-rendering_CVE-2023-32070_14.5",
+  "repository": "https://github.com/xwiki/xwiki-rendering",
+  "buggy_commit": "0057b2db748674446ceeacf3a540d42b7295a524",
+  "cwe_id": "CWE-079",
+  "cwe_name": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+  "snapshot_sha256": "c009f034118461829e6bb43cc0abb8ee481111f26b7e44e93386d17e3ec3265c"
+ },
+ {
+  "case_id": "c73d01018b2",
+  "slug": "xwiki__xwiki-rendering_CVE-2023-37908_14.10.3",
+  "repository": "https://github.com/xwiki/xwiki-rendering",
+  "buggy_commit": "0b0286c4caeab4cc1fdd617ec5bf0a91e6f46762",
+  "cwe_id": "CWE-079",
+  "cwe_name": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+  "snapshot_sha256": "fe73e8166f20213226b1b5e2778bfdf0be86ccfb3a74ec629d6e8d582df82895"
+ },
+ {
+  "case_id": "ca199c321b8",
+  "slug": "x-stream__xstream_CVE-2013-7285_1.4.6",
+  "repository": "https://github.com/x-stream/xstream",
+  "buggy_commit": "768c6e417a75e7732fc591bee844e5e81af56a7d",
+  "cwe_id": "CWE-078",
+  "cwe_name": "Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')",
+  "snapshot_sha256": "fe48e0492eeb8f843fef716b8b58dae2e6ab8ca6c8d4a7abbc84abdcb1a4cbca"
+ },
+ {
+  "case_id": "cd610bd47ad",
+  "slug": "x-stream__xstream_CVE-2021-21345_1.4.15",
+  "repository": "https://github.com/x-stream/xstream",
+  "buggy_commit": "f04bbec461f2c2a6f1e2cf41770f42c64aae24a4",
+  "cwe_id": "CWE-078",
+  "cwe_name": "Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')",
+  "snapshot_sha256": "86163c73e7a8580b753e1fb54bf15c6ecdeb6aadbb49fae1adf555f75a17d418"
+ },
+ {
+  "case_id": "c92daef499d",
+  "slug": "hibernate__hibernate-validator_CVE-2019-10219_6.0.17.Final",
+  "repository": "https://github.com/hibernate/hibernate-validator",
+  "buggy_commit": "7694cff9ed6325006382390c9bb2d8e4f3efedb6",
+  "cwe_id": "CWE-079",
+  "cwe_name": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+  "snapshot_sha256": "3784cdc05d9b9a35b841ed047f02aea990053bb466de6ef8b9928eebd54e809b"
+ },
+ {
+  "case_id": "c2431b158fd",
+  "slug": "apache__nifi_CVE-2022-33140_1.16.2",
+  "repository": "https://github.com/apache/nifi",
+  "buggy_commit": "06f04958272dafc30ce357c4c4edcaf470050b52",
+  "cwe_id": "CWE-078",
+  "cwe_name": "Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')",
+  "snapshot_sha256": "37247925f29ba67b82be46deb99f504e0bb16186a167a7a1f30cd68f2975618e"
+ },
+ {
+  "case_id": "c84afb2dc47",
+  "slug": "asf__nifi_CVE-2023-34468_1.21.0",
+  "repository": "https://github.com/apache/nifi",
+  "buggy_commit": "892f822107da84ca0dcfefdb5c91c5bc11dc3dc1",
+  "cwe_id": "CWE-094",
+  "cwe_name": "Improper Control of Generation of Code ('Code Injection')",
+  "snapshot_sha256": "00ebeb1db166c67ea4f6511c3e317787060f0153d34f47c8120c31a1492c8660"
+ },
+ {
+  "case_id": "cc527d70f9a",
+  "slug": "asf__nifi_CVE-2023-36542_1.22.0",
+  "repository": "https://github.com/apache/nifi",
+  "buggy_commit": "71e3ea9f2c58d0cf2ce6824c388f2bd3e917dfc8",
+  "cwe_id": "CWE-094",
+  "cwe_name": "Improper Control of Generation of Code ('Code Injection')",
+  "snapshot_sha256": "7ba14ede1ea4915134542aab60bb7fc60cf69214fec615a04115b9b30f61df9c"
+ },
+ {
+  "case_id": "c8842f465be",
+  "slug": "apache__shiro_CVE-2023-34478_1.11.0",
+  "repository": "https://github.com/apache/shiro",
+  "buggy_commit": "adb56c885210eeca710b2df17f6b3aeda85e4f35",
+  "cwe_id": "CWE-022",
+  "cwe_name": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')",
+  "snapshot_sha256": "5b225fe0527c8c764f632a10544ee8644ea696523cc8231d5b3c77cfd9d2b80e"
+ },
+ {
+  "case_id": "cd18abace78",
+  "slug": "apache__shiro_CVE-2023-46749_1.12.0",
+  "repository": "https://github.com/apache/shiro",
+  "buggy_commit": "c8a294ab32b29a6e9d4b03bbaa6bae11c42daea1",
+  "cwe_id": "CWE-022",
+  "cwe_name": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')",
+  "snapshot_sha256": "896ede98bb744e49f9750e996893e520fd95268300d87b87ab9b720176f15423"
+ },
+ {
+  "case_id": "cf6916c2463",
+  "slug": "spring-cloud__spring-cloud-gateway_CVE-2022-22947_3.0.6",
+  "repository": "https://github.com/spring-cloud/spring-cloud-gateway",
+  "buggy_commit": "da0f9014bcc9131d8f15141be74011b89a01420f",
+  "cwe_id": "CWE-094",
+  "cwe_name": "Improper Control of Generation of Code ('Code Injection')",
+  "snapshot_sha256": "9f787d334214ebcb0a52f0ac93f6116c20ef1515a35c6a39d011a543dd092cf9"
+ },
+ {
+  "case_id": "c1860ae448f",
+  "slug": "apache__struts_CVE-2020-17530_2.5.25",
+  "repository": "https://github.com/apache/struts",
+  "buggy_commit": "b3a9d82d5830ef9cd7811cfa3f86a373ae52fada",
+  "cwe_id": "CWE-094",
+  "cwe_name": "Improper Control of Generation of Code ('Code Injection')",
+  "snapshot_sha256": "840d4c158f641b5799eb4938a35cc56f681513fa77713e296917443d0e3be52e"
+ },
+ {
+  "case_id": "c0facff9d79",
+  "slug": "spring-projects__spring-framework_CVE-2022-22965_5.2.19.RELEASE",
+  "repository": "https://github.com/spring-projects/spring-framework",
+  "buggy_commit": "925b07826067d57a8a057837a1b5973cb6fad186",
+  "cwe_id": "CWE-094",
+  "cwe_name": "Improper Control of Generation of Code ('Code Injection')",
+  "snapshot_sha256": "5934744aae6f4a63075d10c6854dd12d73667c5251f670a941ac3ff1d486f321"
+ },
+ {
+  "case_id": "c485e645127",
+  "slug": "payara__Payara_CVE-2022-37422_5.2022.2",
+  "repository": "https://github.com/payara/Payara",
+  "buggy_commit": "7680990e55c04d628f16a591f950a2b3a4dcb401",
+  "cwe_id": "CWE-022",
+  "cwe_name": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')",
+  "snapshot_sha256": "d93d84888297134ca0b0a664f27c56a3b9a1427e6a0d6aea9d4f8937c7036f59"
+ },
+ {
+  "case_id": "c21fdf00fab",
+  "slug": "apache__tika_CVE-2018-11762_1.18",
+  "repository": "https://github.com/apache/tika",
+  "buggy_commit": "38ff2a986af24ee255f1f91d654ea402f4016696",
+  "cwe_id": "CWE-022",
+  "cwe_name": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')",
+  "snapshot_sha256": "caf5f20dc86e46612b604ca72a91c952d5f03fcefda49ced5a4d4561b1a96364"
+ },
+ {
+  "case_id": "c1bcb3157fe",
+  "slug": "jenkinsci__perfecto-plugin_CVE-2020-2261_1.17",
+  "repository": "https://github.com/jenkinsci/perfecto-plugin",
+  "buggy_commit": "adabcd9da98628e063bb91198e30ff39a34dc921",
+  "cwe_id": "CWE-078",
+  "cwe_name": "Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')",
+  "snapshot_sha256": "e99cad7fcc1255ec1eecb5b3f10858a03c1353e10de350e98ce1f47aea848af1"
+ },
+ {
+  "case_id": "c125565a22c",
+  "slug": "apache__camel_CVE-2018-8041_2.20.3",
+  "repository": "https://github.com/apache/camel",
+  "buggy_commit": "32bfda73ddd1ea8576bcb53dac496af9e0825f1a",
+  "cwe_id": "CWE-022",
+  "cwe_name": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')",
+  "snapshot_sha256": "fab404b6b2f1e90e95393fb3d915f610db6945ef3014c6975a96a39aba64cae4"
+ },
+ {
+  "case_id": "cace18fd588",
+  "slug": "apache__camel_CVE-2019-0194_2.21.4",
+  "repository": "https://github.com/apache/camel",
+  "buggy_commit": "757bc836d1d9ed11d11de73c5dc72fc53617d6a0",
+  "cwe_id": "CWE-022",
+  "cwe_name": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')",
+  "snapshot_sha256": "d08c1ab15cc588c39d184b23de4ea07b9ec5d60662eb86e278ac134996fb00bd"
+ },
+ {
+  "case_id": "c1987757f2f",
+  "slug": "jenkinsci__workflow-cps-global-lib-plugin_CVE-2022-25174_544.vff04fa68714d",
+  "repository": "https://github.com/jenkinsci/workflow-cps-global-lib-plugin",
+  "buggy_commit": "ff04fa68714d2cc277e8a87512461bdf3a39e186",
+  "cwe_id": "CWE-078",
+  "cwe_name": "Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')",
+  "snapshot_sha256": "674ed57cdc233948bd3b141009b7fe984af41379a030300f7ddc8a3c2a557d7e"
+ },
+ {
+  "case_id": "c0b9ed91efe",
+  "slug": "jeremylong__DependencyCheck_CVE-2018-12036_3.1.2",
+  "repository": "https://github.com/jeremylong/DependencyCheck",
+  "buggy_commit": "c3b5b3c0d7fe7283b4cd421149d6fb620476f67d",
+  "cwe_id": "CWE-022",
+  "cwe_name": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')",
+  "snapshot_sha256": "fca97db1cd083011dbf47a5b81d5db05bc80f425a7f4241fa1a514478bf69711"
+ },
+ {
+  "case_id": "c9e48576994",
+  "slug": "wildfly__wildfly_CVE-2018-1047_11.0.0.Final",
+  "repository": "https://github.com/wildfly/wildfly",
+  "buggy_commit": "4fd7bffaf2ee73201910684f2674aa1bced7fe81",
+  "cwe_id": "CWE-022",
+  "cwe_name": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')",
+  "snapshot_sha256": "11293af6885f95ec07841e181cebfc1bb082575cc543530dfba2fa7a73ec4fb8"
+ },
+ {
+  "case_id": "c550eb45a84",
+  "slug": "codecentric__spring-boot-admin_CVE-2022-46166_2.6.9",
+  "repository": "https://github.com/codecentric/spring-boot-admin",
+  "buggy_commit": "650db9e89d80f54b41ebd18f8c27389e8741516d",
+  "cwe_id": "CWE-094",
+  "cwe_name": "Improper Control of Generation of Code ('Code Injection')",
+  "snapshot_sha256": "0be94179d300f395e0c5e8d1710b29ea4af72582a0fffc2c34ae7a614b4570d2"
+ },
+ {
+  "case_id": "ce24caeb213",
+  "slug": "apache__sling-org-apache-sling-servlets-resolver_CVE-2024-23673_2.10.0",
+  "repository": "https://github.com/apache/sling-org-apache-sling-servlets-resolver",
+  "buggy_commit": "cb80c5e80144fcd9f6ac283ffb564f3b863cfbb2",
+  "cwe_id": "CWE-022",
+  "cwe_name": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')",
+  "snapshot_sha256": "3cb3b2de32a64dd5b620a418675cb71a70c6a5a103aa0360f80818cb467ec769"
+ },
+ {
+  "case_id": "cadf7438c5e",
+  "slug": "jenkinsci__workflow-cps-plugin_CVE-2022-25173_2646.v6ed3b5b01ff1",
+  "repository": "https://github.com/jenkinsci/workflow-cps-plugin",
+  "buggy_commit": "6ed3b5b01ff16dc4f6f9f4b209dbc21394b13913",
+  "cwe_id": "CWE-078",
+  "cwe_name": "Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')",
+  "snapshot_sha256": "614db0531406ebfec4d39bbfc4efd712b6efad4a28ff02bf1d2fc0170d0d50d8"
+ },
+ {
+  "case_id": "c4d67e3f456",
+  "slug": "apache__dolphinscheduler_CVE-2022-26884_2.0.5",
+  "repository": "https://github.com/apache/dolphinscheduler",
+  "buggy_commit": "f31328276c12821c21d1ce07e824bc74146c19b2",
+  "cwe_id": "CWE-022",
+  "cwe_name": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')",
+  "snapshot_sha256": "7eeedc154039630d977eb03ce715e730b173d9808760918dbd01ae70b4b23808"
+ },
+ {
+  "case_id": "cbdf02180e2",
+  "slug": "apache__dolphinscheduler_CVE-2022-34662_2.0.9",
+  "repository": "https://github.com/apache/dolphinscheduler",
+  "buggy_commit": "23302054559410093573fb169336bafeb02db97f",
+  "cwe_id": "CWE-022",
+  "cwe_name": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')",
+  "snapshot_sha256": "c9569d325c0ad556ff1cca122e075c04d0bb4e543c71dcbd1009bbaa4873b6cd"
+ },
+ {
+  "case_id": "cfe9f7742c2",
+  "slug": "apache__dolphinscheduler_CVE-2023-49109_3.2.0",
+  "repository": "https://github.com/apache/dolphinscheduler",
+  "buggy_commit": "f64b254809f21f811eaef780d489a43b490ca327",
+  "cwe_id": "CWE-094",
+  "cwe_name": "Improper Control of Generation of Code ('Code Injection')",
+  "snapshot_sha256": "112ace85a7082ff3100c40f6426f91d022e48fa119dd4d92c99eb4f360d1f68d"
+ },
+ {
+  "case_id": "cd8f37c1ab8",
+  "slug": "apache__dolphinscheduler_CVE-2023-51770_3.2.0",
+  "repository": "https://github.com/apache/dolphinscheduler",
+  "buggy_commit": "f64b254809f21f811eaef780d489a43b490ca327",
+  "cwe_id": "CWE-094",
+  "cwe_name": "Improper Control of Generation of Code ('Code Injection')",
+  "snapshot_sha256": "112ace85a7082ff3100c40f6426f91d022e48fa119dd4d92c99eb4f360d1f68d"
+ },
+ {
+  "case_id": "c7949f44949",
+  "slug": "yamcs__yamcs_CVE-2023-45277_5.8.6",
+  "repository": "https://github.com/yamcs/yamcs",
+  "buggy_commit": "9443a67d2aeda20fb73f68c5d571b515d68c05e4",
+  "cwe_id": "CWE-022",
+  "cwe_name": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')",
+  "snapshot_sha256": "85f5278b15530be15acff85b454cdda040eca90fab3ae63dc9754864ac277664"
+ },
+ {
+  "case_id": "c50be359e12",
+  "slug": "yamcs__yamcs_CVE-2023-45278_5.8.6",
+  "repository": "https://github.com/yamcs/yamcs",
+  "buggy_commit": "9443a67d2aeda20fb73f68c5d571b515d68c05e4",
+  "cwe_id": "CWE-022",
+  "cwe_name": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')",
+  "snapshot_sha256": "85f5278b15530be15acff85b454cdda040eca90fab3ae63dc9754864ac277664"
+ },
+ {
+  "case_id": "ce07ae15c99",
+  "slug": "testng-team__testng_CVE-2022-4065_7.5",
+  "repository": "https://github.com/cbeust/testng",
+  "buggy_commit": "d8adcef70a9e0b8fcef5eab92ca87a8d398cfb89",
+  "cwe_id": "CWE-022",
+  "cwe_name": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')",
+  "snapshot_sha256": "9a6c7b243f5a946fb70e16067b574545f862a76b0a55b457a18668e459dd2f9f"
+ },
+ {
+  "case_id": "c0f131cf499",
+  "slug": "square__retrofit_CVE-2018-1000850_2.4.0",
+  "repository": "https://github.com/square/retrofit",
+  "buggy_commit": "7158698314daa138e993fac6a590ed19d78a8599",
+  "cwe_id": "CWE-022",
+  "cwe_name": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')",
+  "snapshot_sha256": "a6a980302f929cbc3655fbccc1af6b324bd9d1545b817f167289f99443d59798"
+ },
+ {
+  "case_id": "c4641540f79",
+  "slug": "jenkinsci__workflow-multibranch-plugin_CVE-2022-25175_706.vd43c65dec013",
+  "repository": "https://github.com/jenkinsci/workflow-multibranch-plugin",
+  "buggy_commit": "d43c65dec013812b084fecbb4a310d856eb6b89a",
+  "cwe_id": "CWE-078",
+  "cwe_name": "Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')",
+  "snapshot_sha256": "05009da23ff49053587f2eec476585597c8e8c3f707cb414052124d5e5c9c110"
+ },
+ {
+  "case_id": "c789c42bcc9",
+  "slug": "joniles__mpxj_CVE-2020-35460_8.3.4",
+  "repository": "https://github.com/joniles/mpxj",
+  "buggy_commit": "87ea0ba33e901b87c95a18e3703ac51b59e2ee04",
+  "cwe_id": "CWE-022",
+  "cwe_name": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')",
+  "snapshot_sha256": "6cf2a3d19259ba841f0c3567f998425500a63d113cd24e6219eaf50126a9eb52"
+ },
+ {
+  "case_id": "c65c0533ce1",
+  "slug": "ESAPI__esapi-java-legacy_CVE-2022-23457_2.2.3.1",
+  "repository": "https://github.com/ESAPI/esapi-java-legacy",
+  "buggy_commit": "2e8694c6beb3bdbb2645b882eba72ce41bc63242",
+  "cwe_id": "CWE-022",
+  "cwe_name": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')",
+  "snapshot_sha256": "872d68cb731468dda8bf34a73177b0f2aa2770458528dc220113224008fea413"
+ },
+ {
+  "case_id": "ce049674bdd",
+  "slug": "ESAPI__esapi-java-legacy_CVE-2022-24891_2.2.3.1",
+  "repository": "https://github.com/ESAPI/esapi-java-legacy",
+  "buggy_commit": "2e8694c6beb3bdbb2645b882eba72ce41bc63242",
+  "cwe_id": "CWE-079",
+  "cwe_name": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+  "snapshot_sha256": "872d68cb731468dda8bf34a73177b0f2aa2770458528dc220113224008fea413"
+ },
+ {
+  "case_id": "c3ec061cd66",
+  "slug": "whitesource__curekit_CVE-2022-23082_1.1.3",
+  "repository": "https://github.com/whitesource/CureKit",
+  "buggy_commit": "7b275a67a5992165deb186b2b3f7764ddd062d26",
+  "cwe_id": "CWE-022",
+  "cwe_name": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')",
+  "snapshot_sha256": "567fd6c4e984c32753b1e1b7399906287ea497fc955e5ffe9c9f2fb7cf64fc8d"
+ },
+ {
+  "case_id": "c5f64a75a36",
+  "slug": "apache__jspwiki_CVE-2019-10076_2.11.0.M3",
+  "repository": "https://github.com/apache/jspwiki",
+  "buggy_commit": "2ea7973c1c7fdf2771a9743dbc8ecb27c9bb162d",
+  "cwe_id": "CWE-079",
+  "cwe_name": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+  "snapshot_sha256": "d2a1bcc09d743119366f48ce2c9884a0c5d40c31fc16e3831ec1cf76cf767154"
+ },
+ {
+  "case_id": "c605c427066",
+  "slug": "apache__jspwiki_CVE-2019-10077_2.11.0.M3",
+  "repository": "https://github.com/apache/jspwiki",
+  "buggy_commit": "2ea7973c1c7fdf2771a9743dbc8ecb27c9bb162d",
+  "cwe_id": "CWE-079",
+  "cwe_name": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+  "snapshot_sha256": "d2a1bcc09d743119366f48ce2c9884a0c5d40c31fc16e3831ec1cf76cf767154"
+ },
+ {
+  "case_id": "c9c07e1c835",
+  "slug": "apache__jspwiki_CVE-2019-10078_2.11.0.M3",
+  "repository": "https://github.com/apache/jspwiki",
+  "buggy_commit": "2ea7973c1c7fdf2771a9743dbc8ecb27c9bb162d",
+  "cwe_id": "CWE-079",
+  "cwe_name": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+  "snapshot_sha256": "d2a1bcc09d743119366f48ce2c9884a0c5d40c31fc16e3831ec1cf76cf767154"
+ },
+ {
+  "case_id": "c91b0a34df2",
+  "slug": "apache__jspwiki_CVE-2019-10089_2.11.0.M4",
+  "repository": "https://github.com/apache/jspwiki",
+  "buggy_commit": "6e1dc66adf3faa22e7f1f60189611a3d8ddb0726",
+  "cwe_id": "CWE-079",
+  "cwe_name": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+  "snapshot_sha256": "4e37bb55ebed413d45ce9c12e40e9f1b094aa9413e2c7148973f5739a5075dad"
+ },
+ {
+  "case_id": "c1f3165f8e2",
+  "slug": "apache__jspwiki_CVE-2022-46907_2.11.3",
+  "repository": "https://github.com/apache/jspwiki",
+  "buggy_commit": "515dff39c66c43318056fa76a20117662d2a0e8d",
+  "cwe_id": "CWE-079",
+  "cwe_name": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+  "snapshot_sha256": "513034b0a06efe916676fab36b76966b0e869fb966d4e9c213ccef0bc8e5ac2e"
+ },
+ {
+  "case_id": "c521228e5b9",
+  "slug": "codehaus-plexus__plexus-utils_CVE-2017-1000487_3.0.15",
+  "repository": "https://github.com/codehaus-plexus/plexus-utils",
+  "buggy_commit": "3b271b43f9e5021b4232fc2ffdfb4e469c7f8685",
+  "cwe_id": "CWE-078",
+  "cwe_name": "Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')",
+  "snapshot_sha256": "a46d1d516be6d90d6faec430e657c1dbf94e854be63d6ba05c6d969ce2179888"
+ },
+ {
+  "case_id": "c0e2cfd4b54",
+  "slug": "codehaus-plexus__plexus-utils_CVE-2022-4244_3.0.23",
+  "repository": "https://github.com/codehaus-plexus/plexus-utils",
+  "buggy_commit": "6176f91bb843eecddac857591ed20bda38e01470",
+  "cwe_id": "CWE-022",
+  "cwe_name": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')",
+  "snapshot_sha256": "6441484033c852132698d2e7cd2c78642a4bc572c1da292c56302977d72d011f"
+ },
+ {
+  "case_id": "cbc8deb0dce",
+  "slug": "OWASP__json-sanitizer_CVE-2020-13973_1.2.0",
+  "repository": "https://github.com/OWASP/json-sanitizer",
+  "buggy_commit": "bb41f80ad575cb90ea6535976d7c17accb4b4c87",
+  "cwe_id": "CWE-079",
+  "cwe_name": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+  "snapshot_sha256": "a032ed94a39fc39186cbbe0ab4e4f9f0be76d65dc5c2487dc75245cc52e98fb1"
+ },
+ {
+  "case_id": "cc5f9bc5f01",
+  "slug": "ff4j__ff4j_CVE-2022-44262_1.8.13",
+  "repository": "https://github.com/ff4j/ff4j",
+  "buggy_commit": "7c34409d320ed1c917c4ec4ac72a99661c4e446f",
+  "cwe_id": "CWE-094",
+  "cwe_name": "Improper Control of Generation of Code ('Code Injection')",
+  "snapshot_sha256": "fe8d3e39a0526bd464593677c87ad0336fa01b282f930742435611f8481eecbd"
+ },
+ {
+  "case_id": "c5469778462",
+  "slug": "apache__dubbo_CVE-2021-30180_2.7.9",
+  "repository": "https://github.com/apache/dubbo",
+  "buggy_commit": "f0483b80a32e813a4393879744e30d0084c3eafd",
+  "cwe_id": "CWE-094",
+  "cwe_name": "Improper Control of Generation of Code ('Code Injection')",
+  "snapshot_sha256": "339e4d5f9dac7ba98627fb10aa21f51b89faa93497d6d1a68e24ea1c6b668615"
+ },
+ {
+  "case_id": "c8f3823dd26",
+  "slug": "asf__tapestry-5_CVE-2019-0207_5.4.4",
+  "repository": "https://github.com/apache/tapestry-5",
+  "buggy_commit": "d29cc6778eb0c75e45139274005bba1c4f58907f",
+  "cwe_id": "CWE-022",
+  "cwe_name": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')",
+  "snapshot_sha256": "3c6271a4ab58de71332e15bf77531971e037125d11b5ea61774d83a61c1ca04c"
+ },
+ {
+  "case_id": "c972bb0614f",
+  "slug": "nahsra__antisamy_CVE-2016-10006_1.5.3",
+  "repository": "https://github.com/nahsra/antisamy",
+  "buggy_commit": "8bebe1eb2ec1ac23e34111e9d06024d7dab7fa25",
+  "cwe_id": "CWE-079",
+  "cwe_name": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+  "snapshot_sha256": "1106fd7ad5e8245c61ffc0c698af1955aa58796429b26ffbdc841b61b7e488d7"
+ },
+ {
+  "case_id": "c7775da67cd",
+  "slug": "nahsra__antisamy_CVE-2017-14735_1.5.6",
+  "repository": "https://github.com/nahsra/antisamy",
+  "buggy_commit": "1369d4c904e1f021d3616580daf9e1d8e43e0ddb",
+  "cwe_id": "CWE-079",
+  "cwe_name": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+  "snapshot_sha256": "59db90c2a4a668a824e28bcca630764b4d7765f97a3c9a32c625089e6631dea1"
+ },
+ {
+  "case_id": "ce144ab6545",
+  "slug": "nahsra__antisamy_CVE-2022-28367_1.6.5",
+  "repository": "https://github.com/nahsra/antisamy",
+  "buggy_commit": "b7c151112dd19928e700ee48639942fd1079d1e3",
+  "cwe_id": "CWE-079",
+  "cwe_name": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+  "snapshot_sha256": "4ddd219c968dd9944c235a48f0bac33edab0a7759801756d62da0187b0e6d60b"
+ },
+ {
+  "case_id": "c609be08b8f",
+  "slug": "nahsra__antisamy_CVE-2022-29577_1.6.6.1",
+  "repository": "https://github.com/nahsra/antisamy",
+  "buggy_commit": "b6e76de85a07549f2c97941437dd73430d7287a8",
+  "cwe_id": "CWE-079",
+  "cwe_name": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+  "snapshot_sha256": "c9a44fd2147a0789323794187da51c5a242b1bf05375f52afb234b182f2c6bfe"
+ },
+ {
+  "case_id": "c88ae7edbb1",
+  "slug": "spring-cloud__spring-cloud-config_CVE-2020-5405_2.1.6.RELEASE",
+  "repository": "https://github.com/spring-cloud/spring-cloud-config",
+  "buggy_commit": "24e7292e5930367396461354d3f9d8ba8b94771c",
+  "cwe_id": "CWE-022",
+  "cwe_name": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')",
+  "snapshot_sha256": "1dafa59d5b5ddb0ed92c0dab87e370742b5cb618945d30606cfca41fcc498493"
+ },
+ {
+  "case_id": "cd7bd2c6950",
+  "slug": "spring-cloud__spring-cloud-config_CVE-2020-5410_2.1.8.RELEASE",
+  "repository": "https://github.com/spring-cloud/spring-cloud-config",
+  "buggy_commit": "91843a9ddc7489275b679568bfce1e4c37af71e1",
+  "cwe_id": "CWE-022",
+  "cwe_name": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')",
+  "snapshot_sha256": "770939c2f748fd525a863f5d294dc29a9044ae00be72a3a008a5bd1be4ee6189"
+ },
+ {
+  "case_id": "cb93f09e370",
+  "slug": "jmrozanec__cron-utils_CVE-2021-41269_9.1.5",
+  "repository": "https://github.com/jmrozanec/cron-utils",
+  "buggy_commit": "34493c66edb490396202edad66c5f8cc5717d494",
+  "cwe_id": "CWE-094",
+  "cwe_name": "Improper Control of Generation of Code ('Code Injection')",
+  "snapshot_sha256": "9d18df3339671c599449b9203b8b0473761260e492b437e08fa0cebd19ceb834"
+ },
+ {
+  "case_id": "c0a615f2dcc",
+  "slug": "apache__uima-uimaj_CVE-2022-32287_3.3.0",
+  "repository": "https://github.com/apache/uima-uimaj",
+  "buggy_commit": "f1f557a415ae38e383bf050587a510211515c21d",
+  "cwe_id": "CWE-022",
+  "cwe_name": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')",
+  "snapshot_sha256": "4f91b28d46f5115fe4eeebdbe5e7063ffb20ffdfc0acdf632115f9a61a6105e0"
+ },
+ {
+  "case_id": "c50b48fb945",
+  "slug": "hapifhir__org.hl7.fhir.core_CVE-2023-24057_5.6.91",
+  "repository": "https://github.com/hapifhir/org.hl7.fhir.core",
+  "buggy_commit": "7b22d0355b1b12448e50b9cbfe2a8ae63f2ee828",
+  "cwe_id": "CWE-022",
+  "cwe_name": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')",
+  "snapshot_sha256": "9489f86fdb03c983803ebc7f39f2b57683fd056062c51853594d6865b1f79add"
+ },
+ {
+  "case_id": "cdc1a26b026",
+  "slug": "hapifhir__org.hl7.fhir.core_CVE-2023-28465_5.6.105",
+  "repository": "https://github.com/hapifhir/org.hl7.fhir.core",
+  "buggy_commit": "0b8e2c39841b51def04e29d3b745602517602d5b",
+  "cwe_id": "CWE-022",
+  "cwe_name": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')",
+  "snapshot_sha256": "437a1bf42634307d97729b79a7d85f40be9318571e89086a3069b4a5f098a309"
+ },
+ {
+  "case_id": "c6e82e35004",
+  "slug": "jlangch__venice_CVE-2022-36007_1.10.16",
+  "repository": "https://github.com/jlangch/venice",
+  "buggy_commit": "9306c93686100a6bc52ad0c8cb617ed199b5f75c",
+  "cwe_id": "CWE-022",
+  "cwe_name": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')",
+  "snapshot_sha256": "b72e3a2c20127c8a4458107d0d08776fcfaff29df303f521b9aefa6cda872181"
+ },
+ {
+  "case_id": "cd17287603b",
+  "slug": "undertow-io__undertow_CVE-2014-7816_1.0.16.Final",
+  "repository": "https://github.com/undertow-io/undertow",
+  "buggy_commit": "4aa98c80fa9962235c94f8666c30793d0018f95d",
+  "cwe_id": "CWE-022",
+  "cwe_name": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')",
+  "snapshot_sha256": "757c343623621b7a0e3b38ae9cd97d48f6f586180727b8b550051e8a344ae391"
+ },
+ {
+  "case_id": "c2d75645f89",
+  "slug": "xerial__sqlite-jdbc_CVE-2023-32697_3.41.2.1",
+  "repository": "https://github.com/xerial/sqlite-jdbc",
+  "buggy_commit": "a3322b2ae802b28624bcd4e2e20c55558e46cf99",
+  "cwe_id": "CWE-094",
+  "cwe_name": "Improper Control of Generation of Code ('Code Injection')",
+  "snapshot_sha256": "5e114b85464398789888af9877a4ee655e27df2615a173196b6a12c4ff552dea"
+ },
+ {
+  "case_id": "c43f0ebf880",
+  "slug": "rhuss__jolokia_CVE-2018-1000129_1.4.0",
+  "repository": "https://github.com/rhuss/jolokia",
+  "buggy_commit": "10727cab59a8fc2ae053bec6b2f26f48f1c4245c",
+  "cwe_id": "CWE-079",
+  "cwe_name": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+  "snapshot_sha256": "c8a9cf85ba15a0b7fa19465cc019e05c058c9ffadb6e5c68831510c62a6f703e"
+ },
+ {
+  "case_id": "c076eea31b3",
+  "slug": "perwendel__spark_CVE-2016-9177_2.5.1",
+  "repository": "https://github.com/perwendel/spark",
+  "buggy_commit": "ce57dfb949ed183405f75dee8cf3262b45c9b3b5",
+  "cwe_id": "CWE-022",
+  "cwe_name": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')",
+  "snapshot_sha256": "70bef0236e989d83f08cbccbe4036008b06111557c1d9dc594aa0395e48779e8"
+ },
+ {
+  "case_id": "c2116d9c691",
+  "slug": "perwendel__spark_CVE-2018-9159_2.7.1",
+  "repository": "https://github.com/perwendel/spark",
+  "buggy_commit": "5316c0d0f057daaf556c3907c20df975f7bf8a8a",
+  "cwe_id": "CWE-022",
+  "cwe_name": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')",
+  "snapshot_sha256": "e698b00df2c062694a72bd97c9c8767e5c79adc05d8c1daeaa66c6c774b2ff29"
+ },
+ {
+  "case_id": "cfd6cd29a8e",
+  "slug": "diffplug__goomph_CVE-2022-26049_3.37.1",
+  "repository": "https://github.com/diffplug/goomph",
+  "buggy_commit": "fe2083196f0d0a75885aea402baaa972254173d5",
+  "cwe_id": "CWE-022",
+  "cwe_name": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')",
+  "snapshot_sha256": "c780feed693dcb5e9893c2bea9f495cd74ac3e102c2fd74d0adefd7109e864a4"
+ },
+ {
+  "case_id": "c0b771ff35a",
+  "slug": "xwiki__xwiki-commons_CVE-2022-24897_12.6.6",
+  "repository": "https://github.com/xwiki/xwiki-commons",
+  "buggy_commit": "4f33e1efd74016fa9eb31b3c2fcd01bc6becd551",
+  "cwe_id": "CWE-022",
+  "cwe_name": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')",
+  "snapshot_sha256": "885236eed8781ecd7515cfd3852461052c09f9a08545203fca97fa3146858887"
+ },
+ {
+  "case_id": "c0107e45b10",
+  "slug": "xwiki__xwiki-commons_CVE-2023-29201_14.5",
+  "repository": "https://github.com/xwiki/xwiki-commons",
+  "buggy_commit": "3780c8f6836c7d380f649562e9718a0868112945",
+  "cwe_id": "CWE-079",
+  "cwe_name": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+  "snapshot_sha256": "8b0d4a955f95203f6da485fd2fd432d6185fdb6374a2ac3a5a661dd41624d728"
+ },
+ {
+  "case_id": "cfaa7686b1b",
+  "slug": "xwiki__xwiki-commons_CVE-2023-29528_14.9-rc-1",
+  "repository": "https://github.com/xwiki/xwiki-commons",
+  "buggy_commit": "7796f76096a3e94b7a0a96bf12b3b026922e3573",
+  "cwe_id": "CWE-079",
+  "cwe_name": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+  "snapshot_sha256": "e53edb7ea390c7988dd5d4876a1067e8a69e61c4357da4321ea4d0a00c512f38"
+ },
+ {
+  "case_id": "c8f7b60e11f",
+  "slug": "xwiki__xwiki-commons_CVE-2023-31126_14.10.3",
+  "repository": "https://github.com/xwiki/xwiki-commons",
+  "buggy_commit": "011dee864805aec0b24151f69f230a42e40087da",
+  "cwe_id": "CWE-079",
+  "cwe_name": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+  "snapshot_sha256": "479891c5bfbc958db39ca7a0a225192f359d9e9f0111907fe0740690e0a4ed88"
+ },
+ {
+  "case_id": "c4580b9c10b",
+  "slug": "xwiki__xwiki-commons_CVE-2023-36471_14.10.5",
+  "repository": "https://github.com/xwiki/xwiki-commons",
+  "buggy_commit": "8dfb9fcb4f456c70f82ea670ca0e2f3dee373ee4",
+  "cwe_id": "CWE-079",
+  "cwe_name": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+  "snapshot_sha256": "344a1d8f8070a8893d71eb10952b65efb91835601bfb0a2ac0eb938017e2f816"
+ },
+ {
+  "case_id": "c93f561bd46",
+  "slug": "xuxueli__xxl-job_CVE-2020-29204_2.2.0",
+  "repository": "https://github.com/xuxueli/xxl-job",
+  "buggy_commit": "1874c4854f81d6af4a9471d3fe111cdbf713f336",
+  "cwe_id": "CWE-079",
+  "cwe_name": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+  "snapshot_sha256": "5cfac90e7d9a73bcee4c2fa1dafaf72a56fdce95f1800964ef3ed907d630047f"
+ },
+ {
+  "case_id": "c5283696d22",
+  "slug": "asf__karaf_CVE-2022-22932_4.3.5",
+  "repository": "https://github.com/apache/karaf",
+  "buggy_commit": "d0439e5b0dde1c7e3ff0207c557aa701093acd25",
+  "cwe_id": "CWE-022",
+  "cwe_name": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')",
+  "snapshot_sha256": "5071e9185c37d34150b52b4670aba993eb7322f48fa90610738f6152c2471050"
+ },
+ {
+  "case_id": "c5f854eca00",
+  "slug": "Graylog2__graylog2-server_CVE-2023-41044_5.1.2",
+  "repository": "https://github.com/Graylog2/graylog2-server",
+  "buggy_commit": "d970230b6f3ecb83e07dd43df56428d1421c40e9",
+  "cwe_id": "CWE-022",
+  "cwe_name": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')",
+  "snapshot_sha256": "4dca3497c77220e7133a4f04b3679514403e394f93b9dc1285c8b54386f3b338"
+ },
+ {
+  "case_id": "c7cc07b91f0",
+  "slug": "keycloak__keycloak_CVE-2022-1274_20.0.3",
+  "repository": "https://github.com/keycloak/keycloak",
+  "buggy_commit": "02d113ab71de67817890b655ae792580a4fb8ee2",
+  "cwe_id": "CWE-079",
+  "cwe_name": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+  "snapshot_sha256": "091bbfb264491f514b24653a84edee32a7aff13480338d02c3393f2fc22573d2"
+ },
+ {
+  "case_id": "cf10ea9f18c",
+  "slug": "keycloak__keycloak_CVE-2022-3782_20.0.1",
+  "repository": "https://github.com/keycloak/keycloak",
+  "buggy_commit": "cce8ee2b1ab7c925bfbb62d8f12a33e93d943040",
+  "cwe_id": "CWE-022",
+  "cwe_name": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')",
+  "snapshot_sha256": "b35c72e360dcc337fc39cca533f4dd86c4e51a9b56cca152254b395df7ad9bf7"
+ },
+ {
+  "case_id": "c271afcab2a",
+  "slug": "keycloak__keycloak_CVE-2022-4137_20.0.3",
+  "repository": "https://github.com/keycloak/keycloak",
+  "buggy_commit": "02d113ab71de67817890b655ae792580a4fb8ee2",
+  "cwe_id": "CWE-079",
+  "cwe_name": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+  "snapshot_sha256": "091bbfb264491f514b24653a84edee32a7aff13480338d02c3393f2fc22573d2"
+ },
+ {
+  "case_id": "c3554c2f8e5",
+  "slug": "keycloak__keycloak_CVE-2022-4361_21.1.1",
+  "repository": "https://github.com/keycloak/keycloak",
+  "buggy_commit": "0ca0a5fa4459d97c4d769fec15b4ba99c3824314",
+  "cwe_id": "CWE-079",
+  "cwe_name": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+  "snapshot_sha256": "b7cff4decfeb55986f58ea5f21d0fd264faf59cc6d2bc792de39ca15c7a44447"
+ },
+ {
+  "case_id": "cc09ef2daa8",
+  "slug": "apache__activemq_CVE-2014-3576_5.10.1",
+  "repository": "https://github.com/apache/activemq",
+  "buggy_commit": "8938d14d434447193b02ba635606aa0fb7a80353",
+  "cwe_id": "CWE-078",
+  "cwe_name": "Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')",
+  "snapshot_sha256": "21adab69efde7172089bd1f9d47e00e20282e25e4358987a00b55c7e57707187"
+ },
+ {
+  "case_id": "cb5d3e69c22",
+  "slug": "apache__activemq_CVE-2020-11998_5.15.12",
+  "repository": "https://github.com/apache/activemq",
+  "buggy_commit": "cebbd7fdea0633e6a0cbbef427f9b753949fa531",
+  "cwe_id": "CWE-094",
+  "cwe_name": "Improper Control of Generation of Code ('Code Injection')",
+  "snapshot_sha256": "f7aac7c4034c6e61f5bf06f3463e732dbd6d386d9bbbce63a5f19b9ab2840793"
+ }
+]

@@ -1,0 +1,6 @@
+{
+ "packet-006": {
+  "verdict": "relacionada",
+  "reason": "La hipótesis señala LinkToTag.java y una XSS por falta de codificación (misma debilidad CWE-79), pero la vía de entrada son los atributos accesskey y title de la etiqueta JSP, no el adjunto malicioso del aviso, y no nombra el método corregido (`doWikiStartTag`, `initTag` o `setAccesskey`)."
+ }
+}

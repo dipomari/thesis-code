@@ -1,0 +1,1542 @@
+{
+  "gate": {
+    "H_confirmed": 0,
+    "H_empty_scout_share": 0.0,
+    "H_truncated_share": 0.32710280373831774,
+    "switch_to_fallback": true
+  },
+  "phases": {
+    "C": {
+      "finalize/raw": {
+        "calls": 23,
+        "empty_reasoning_only": 0,
+        "empty_with_tool_call": 0,
+        "input": 18525,
+        "output": 9220,
+        "truncated": 0
+      },
+      "scout/_DupResult": {
+        "calls": 1,
+        "empty_reasoning_only": 0,
+        "empty_with_tool_call": 0,
+        "input": 733,
+        "output": 111,
+        "truncated": 0
+      },
+      "scout/raw": {
+        "calls": 143,
+        "empty_reasoning_only": 0,
+        "empty_with_tool_call": 19,
+        "input": 636390,
+        "output": 35655,
+        "truncated": 0
+      },
+      "scout/raw_empty_repair": {
+        "calls": 19,
+        "empty_reasoning_only": 0,
+        "empty_with_tool_call": 5,
+        "input": 85375,
+        "output": 5104,
+        "truncated": 0
+      },
+      "strategist/HypothesisBatchJSON": {
+        "calls": 28,
+        "empty_reasoning_only": 0,
+        "empty_with_tool_call": 0,
+        "input": 101638,
+        "output": 218687,
+        "truncated": 23
+      },
+      "strategist/PlanBatch": {
+        "calls": 30,
+        "empty_reasoning_only": 0,
+        "empty_with_tool_call": 0,
+        "input": 110306,
+        "output": 4886,
+        "truncated": 0
+      },
+      "strategist/raw": {
+        "calls": 23,
+        "empty_reasoning_only": 0,
+        "empty_with_tool_call": 0,
+        "input": 75352,
+        "output": 8523,
+        "truncated": 0
+      }
+    },
+    "H": {
+      "finalize/raw": {
+        "calls": 2,
+        "empty_reasoning_only": 0,
+        "empty_with_tool_call": 0,
+        "input": 1601,
+        "output": 2427,
+        "truncated": 0
+      },
+      "scout/_DupResult": {
+        "calls": 2,
+        "empty_reasoning_only": 0,
+        "empty_with_tool_call": 0,
+        "input": 1325,
+        "output": 1302,
+        "truncated": 0
+      },
+      "scout/raw": {
+        "calls": 66,
+        "empty_reasoning_only": 0,
+        "empty_with_tool_call": 1,
+        "input": 253221,
+        "output": 292450,
+        "truncated": 23
+      },
+      "scout/raw_empty_repair": {
+        "calls": 1,
+        "empty_reasoning_only": 0,
+        "empty_with_tool_call": 0,
+        "input": 3273,
+        "output": 8192,
+        "truncated": 1
+      },
+      "strategist/HypothesisBatchJSON": {
+        "calls": 4,
+        "empty_reasoning_only": 0,
+        "empty_with_tool_call": 0,
+        "input": 12307,
+        "output": 26776,
+        "truncated": 2
+      },
+      "strategist/PlanBatch": {
+        "calls": 30,
+        "empty_reasoning_only": 0,
+        "empty_with_tool_call": 0,
+        "input": 110306,
+        "output": 133123,
+        "truncated": 7
+      },
+      "strategist/raw": {
+        "calls": 2,
+        "empty_reasoning_only": 0,
+        "empty_with_tool_call": 0,
+        "input": 5584,
+        "output": 16384,
+        "truncated": 2
+      }
+    },
+    "L": {
+      "finalize/raw": {
+        "calls": 7,
+        "empty_reasoning_only": 0,
+        "empty_with_tool_call": 0,
+        "input": 5654,
+        "output": 1465,
+        "truncated": 0
+      },
+      "scout/raw": {
+        "calls": 144,
+        "empty_reasoning_only": 0,
+        "empty_with_tool_call": 15,
+        "input": 630388,
+        "output": 44466,
+        "truncated": 0
+      },
+      "scout/raw_empty_repair": {
+        "calls": 15,
+        "empty_reasoning_only": 0,
+        "empty_with_tool_call": 1,
+        "input": 67482,
+        "output": 3438,
+        "truncated": 0
+      },
+      "strategist/HypothesisBatchJSON": {
+        "calls": 29,
+        "empty_reasoning_only": 0,
+        "empty_with_tool_call": 0,
+        "input": 102800,
+        "output": 8348,
+        "truncated": 0
+      },
+      "strategist/PlanBatch": {
+        "calls": 30,
+        "empty_reasoning_only": 0,
+        "empty_with_tool_call": 0,
+        "input": 110306,
+        "output": 4801,
+        "truncated": 0
+      }
+    },
+    "M": {
+      "finalize/raw": {
+        "calls": 35,
+        "empty_reasoning_only": 0,
+        "empty_with_tool_call": 0,
+        "input": 29305,
+        "output": 16442,
+        "truncated": 0
+      },
+      "scout/_DupResult": {
+        "calls": 14,
+        "empty_reasoning_only": 8,
+        "empty_with_tool_call": 0,
+        "input": 10181,
+        "output": 3858,
+        "truncated": 0
+      },
+      "scout/raw": {
+        "calls": 142,
+        "empty_reasoning_only": 0,
+        "empty_with_tool_call": 8,
+        "input": 624533,
+        "output": 239717,
+        "truncated": 4
+      },
+      "scout/raw_empty_repair": {
+        "calls": 8,
+        "empty_reasoning_only": 0,
+        "empty_with_tool_call": 2,
+        "input": 36850,
+        "output": 12089,
+        "truncated": 0
+      },
+      "strategist/HypothesisBatchJSON": {
+        "calls": 25,
+        "empty_reasoning_only": 0,
+        "empty_with_tool_call": 0,
+        "input": 91281,
+        "output": 117105,
+        "truncated": 6
+      },
+      "strategist/PlanBatch": {
+        "calls": 30,
+        "empty_reasoning_only": 0,
+        "empty_with_tool_call": 0,
+        "input": 110306,
+        "output": 21614,
+        "truncated": 0
+      },
+      "strategist/raw": {
+        "calls": 6,
+        "empty_reasoning_only": 0,
+        "empty_with_tool_call": 0,
+        "input": 18428,
+        "output": 42229,
+        "truncated": 3
+      }
+    }
+  },
+  "rows": {
+    "P01-C": {
+      "arm": "C",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 2,
+      "proposed": false,
+      "state": "complete",
+      "story": "S16",
+      "version": "corrected"
+    },
+    "P01-H": {
+      "arm": "H",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "partial",
+      "story": "S16",
+      "version": "corrected"
+    },
+    "P01-L": {
+      "arm": "L",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 2,
+      "proposed": false,
+      "state": "complete",
+      "story": "S16",
+      "version": "corrected"
+    },
+    "P01-M": {
+      "arm": "M",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 1,
+      "proposed": false,
+      "state": "complete",
+      "story": "S16",
+      "version": "corrected"
+    },
+    "P02-C": {
+      "arm": "C",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "partial",
+      "story": "S10",
+      "version": "original_issue"
+    },
+    "P02-H": {
+      "arm": "H",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "partial",
+      "story": "S10",
+      "version": "original_issue"
+    },
+    "P02-L": {
+      "arm": "L",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "complete",
+      "story": "S10",
+      "version": "original_issue"
+    },
+    "P02-M": {
+      "arm": "M",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "complete",
+      "story": "S10",
+      "version": "original_issue"
+    },
+    "P03-C": {
+      "arm": "C",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "partial",
+      "story": "S04",
+      "version": "corrected"
+    },
+    "P03-H": {
+      "arm": "H",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "partial",
+      "story": "S04",
+      "version": "corrected"
+    },
+    "P03-L": {
+      "arm": "L",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "complete",
+      "story": "S04",
+      "version": "corrected"
+    },
+    "P03-M": {
+      "arm": "M",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 2,
+      "proposed": false,
+      "state": "complete",
+      "story": "S04",
+      "version": "corrected"
+    },
+    "P04-C": {
+      "arm": "C",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 1,
+      "proposed": false,
+      "state": "partial",
+      "story": "S16",
+      "version": "original_issue"
+    },
+    "P04-H": {
+      "arm": "H",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 2,
+      "proposed": false,
+      "state": "complete",
+      "story": "S16",
+      "version": "original_issue"
+    },
+    "P04-L": {
+      "arm": "L",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 1,
+      "proposed": false,
+      "state": "complete",
+      "story": "S16",
+      "version": "original_issue"
+    },
+    "P04-M": {
+      "arm": "M",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 3,
+      "proposed": false,
+      "state": "partial",
+      "story": "S16",
+      "version": "original_issue"
+    },
+    "P05-C": {
+      "arm": "C",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 1,
+      "proposed": false,
+      "state": "partial",
+      "story": "S08",
+      "version": "corrected"
+    },
+    "P05-H": {
+      "arm": "H",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "partial",
+      "story": "S08",
+      "version": "corrected"
+    },
+    "P05-L": {
+      "arm": "L",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "complete",
+      "story": "S08",
+      "version": "corrected"
+    },
+    "P05-M": {
+      "arm": "M",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 1,
+      "proposed": false,
+      "state": "partial",
+      "story": "S08",
+      "version": "corrected"
+    },
+    "P06-C": {
+      "arm": "C",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "prefix_blocked",
+      "story": "S09",
+      "version": "corrected"
+    },
+    "P06-H": {
+      "arm": "H",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "prefix_blocked",
+      "story": "S09",
+      "version": "corrected"
+    },
+    "P06-L": {
+      "arm": "L",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "prefix_blocked",
+      "story": "S09",
+      "version": "corrected"
+    },
+    "P06-M": {
+      "arm": "M",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "prefix_blocked",
+      "story": "S09",
+      "version": "corrected"
+    },
+    "P07-C": {
+      "arm": "C",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "partial",
+      "story": "S15",
+      "version": "original_issue"
+    },
+    "P07-H": {
+      "arm": "H",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "partial",
+      "story": "S15",
+      "version": "original_issue"
+    },
+    "P07-L": {
+      "arm": "L",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "complete",
+      "story": "S15",
+      "version": "original_issue"
+    },
+    "P07-M": {
+      "arm": "M",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 3,
+      "proposed": false,
+      "state": "partial",
+      "story": "S15",
+      "version": "original_issue"
+    },
+    "P08-C": {
+      "arm": "C",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "partial",
+      "story": "S03",
+      "version": "original_issue"
+    },
+    "P08-H": {
+      "arm": "H",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "partial",
+      "story": "S03",
+      "version": "original_issue"
+    },
+    "P08-L": {
+      "arm": "L",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "complete",
+      "story": "S03",
+      "version": "original_issue"
+    },
+    "P08-M": {
+      "arm": "M",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "complete",
+      "story": "S03",
+      "version": "original_issue"
+    },
+    "P09-C": {
+      "arm": "C",
+      "confirmed": true,
+      "exposed": true,
+      "extra_confirmed": 1,
+      "proposed": true,
+      "state": "complete",
+      "story": "S01",
+      "version": "original_issue"
+    },
+    "P09-H": {
+      "arm": "H",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "partial",
+      "story": "S01",
+      "version": "original_issue"
+    },
+    "P09-L": {
+      "arm": "L",
+      "confirmed": true,
+      "exposed": true,
+      "extra_confirmed": 0,
+      "proposed": true,
+      "state": "complete",
+      "story": "S01",
+      "version": "original_issue"
+    },
+    "P09-M": {
+      "arm": "M",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "partial",
+      "story": "S01",
+      "version": "original_issue"
+    },
+    "P10-C": {
+      "arm": "C",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "partial",
+      "story": "S05",
+      "version": "corrected"
+    },
+    "P10-H": {
+      "arm": "H",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "partial",
+      "story": "S05",
+      "version": "corrected"
+    },
+    "P10-L": {
+      "arm": "L",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "complete",
+      "story": "S05",
+      "version": "corrected"
+    },
+    "P10-M": {
+      "arm": "M",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "complete",
+      "story": "S05",
+      "version": "corrected"
+    },
+    "P11-C": {
+      "arm": "C",
+      "confirmed": true,
+      "exposed": true,
+      "extra_confirmed": 0,
+      "proposed": true,
+      "state": "complete",
+      "story": "S13",
+      "version": "original_issue"
+    },
+    "P11-H": {
+      "arm": "H",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "partial",
+      "story": "S13",
+      "version": "original_issue"
+    },
+    "P11-L": {
+      "arm": "L",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "complete",
+      "story": "S13",
+      "version": "original_issue"
+    },
+    "P11-M": {
+      "arm": "M",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "partial",
+      "story": "S13",
+      "version": "original_issue"
+    },
+    "P12-C": {
+      "arm": "C",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "partial",
+      "story": "S03",
+      "version": "corrected"
+    },
+    "P12-H": {
+      "arm": "H",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "partial",
+      "story": "S03",
+      "version": "corrected"
+    },
+    "P12-L": {
+      "arm": "L",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "complete",
+      "story": "S03",
+      "version": "corrected"
+    },
+    "P12-M": {
+      "arm": "M",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "partial",
+      "story": "S03",
+      "version": "corrected"
+    },
+    "P13-C": {
+      "arm": "C",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "complete",
+      "story": "S12",
+      "version": "original_issue"
+    },
+    "P13-H": {
+      "arm": "H",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "partial",
+      "story": "S12",
+      "version": "original_issue"
+    },
+    "P13-L": {
+      "arm": "L",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "complete",
+      "story": "S12",
+      "version": "original_issue"
+    },
+    "P13-M": {
+      "arm": "M",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 1,
+      "proposed": false,
+      "state": "partial",
+      "story": "S12",
+      "version": "original_issue"
+    },
+    "P14-C": {
+      "arm": "C",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "partial",
+      "story": "S14",
+      "version": "original_issue"
+    },
+    "P14-H": {
+      "arm": "H",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "partial",
+      "story": "S14",
+      "version": "original_issue"
+    },
+    "P14-L": {
+      "arm": "L",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "complete",
+      "story": "S14",
+      "version": "original_issue"
+    },
+    "P14-M": {
+      "arm": "M",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 2,
+      "proposed": false,
+      "state": "partial",
+      "story": "S14",
+      "version": "original_issue"
+    },
+    "P15-C": {
+      "arm": "C",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "partial",
+      "story": "S09",
+      "version": "original_issue"
+    },
+    "P15-H": {
+      "arm": "H",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "partial",
+      "story": "S09",
+      "version": "original_issue"
+    },
+    "P15-L": {
+      "arm": "L",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "complete",
+      "story": "S09",
+      "version": "original_issue"
+    },
+    "P15-M": {
+      "arm": "M",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 1,
+      "proposed": false,
+      "state": "partial",
+      "story": "S09",
+      "version": "original_issue"
+    },
+    "P16-C": {
+      "arm": "C",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "partial",
+      "story": "S02",
+      "version": "original_issue"
+    },
+    "P16-H": {
+      "arm": "H",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "partial",
+      "story": "S02",
+      "version": "original_issue"
+    },
+    "P16-L": {
+      "arm": "L",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "partial",
+      "story": "S02",
+      "version": "original_issue"
+    },
+    "P16-M": {
+      "arm": "M",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 5,
+      "proposed": false,
+      "state": "partial",
+      "story": "S02",
+      "version": "original_issue"
+    },
+    "P17-C": {
+      "arm": "C",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 1,
+      "proposed": false,
+      "state": "partial",
+      "story": "S11",
+      "version": "corrected"
+    },
+    "P17-H": {
+      "arm": "H",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "partial",
+      "story": "S11",
+      "version": "corrected"
+    },
+    "P17-L": {
+      "arm": "L",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 1,
+      "proposed": false,
+      "state": "complete",
+      "story": "S11",
+      "version": "corrected"
+    },
+    "P17-M": {
+      "arm": "M",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 1,
+      "proposed": false,
+      "state": "complete",
+      "story": "S11",
+      "version": "corrected"
+    },
+    "P18-C": {
+      "arm": "C",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "partial",
+      "story": "S14",
+      "version": "corrected"
+    },
+    "P18-H": {
+      "arm": "H",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "partial",
+      "story": "S14",
+      "version": "corrected"
+    },
+    "P18-L": {
+      "arm": "L",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "complete",
+      "story": "S14",
+      "version": "corrected"
+    },
+    "P18-M": {
+      "arm": "M",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "complete",
+      "story": "S14",
+      "version": "corrected"
+    },
+    "P19-C": {
+      "arm": "C",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 1,
+      "proposed": false,
+      "state": "partial",
+      "story": "S07",
+      "version": "corrected"
+    },
+    "P19-H": {
+      "arm": "H",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "partial",
+      "story": "S07",
+      "version": "corrected"
+    },
+    "P19-L": {
+      "arm": "L",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "complete",
+      "story": "S07",
+      "version": "corrected"
+    },
+    "P19-M": {
+      "arm": "M",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "complete",
+      "story": "S07",
+      "version": "corrected"
+    },
+    "P20-C": {
+      "arm": "C",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 1,
+      "proposed": false,
+      "state": "partial",
+      "story": "S11",
+      "version": "original_issue"
+    },
+    "P20-H": {
+      "arm": "H",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "partial",
+      "story": "S11",
+      "version": "original_issue"
+    },
+    "P20-L": {
+      "arm": "L",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "complete",
+      "story": "S11",
+      "version": "original_issue"
+    },
+    "P20-M": {
+      "arm": "M",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 1,
+      "proposed": false,
+      "state": "partial",
+      "story": "S11",
+      "version": "original_issue"
+    },
+    "P21-C": {
+      "arm": "C",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "partial",
+      "story": "S02",
+      "version": "corrected"
+    },
+    "P21-H": {
+      "arm": "H",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "complete",
+      "story": "S02",
+      "version": "corrected"
+    },
+    "P21-L": {
+      "arm": "L",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "complete",
+      "story": "S02",
+      "version": "corrected"
+    },
+    "P21-M": {
+      "arm": "M",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "partial",
+      "story": "S02",
+      "version": "corrected"
+    },
+    "P22-C": {
+      "arm": "C",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "partial",
+      "story": "S08",
+      "version": "original_issue"
+    },
+    "P22-H": {
+      "arm": "H",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "partial",
+      "story": "S08",
+      "version": "original_issue"
+    },
+    "P22-L": {
+      "arm": "L",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "complete",
+      "story": "S08",
+      "version": "original_issue"
+    },
+    "P22-M": {
+      "arm": "M",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "partial",
+      "story": "S08",
+      "version": "original_issue"
+    },
+    "P23-C": {
+      "arm": "C",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 1,
+      "proposed": false,
+      "state": "partial",
+      "story": "S13",
+      "version": "corrected"
+    },
+    "P23-H": {
+      "arm": "H",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "partial",
+      "story": "S13",
+      "version": "corrected"
+    },
+    "P23-L": {
+      "arm": "L",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "partial",
+      "story": "S13",
+      "version": "corrected"
+    },
+    "P23-M": {
+      "arm": "M",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 1,
+      "proposed": false,
+      "state": "complete",
+      "story": "S13",
+      "version": "corrected"
+    },
+    "P24-C": {
+      "arm": "C",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "partial",
+      "story": "S06",
+      "version": "original_issue"
+    },
+    "P24-H": {
+      "arm": "H",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "partial",
+      "story": "S06",
+      "version": "original_issue"
+    },
+    "P24-L": {
+      "arm": "L",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "complete",
+      "story": "S06",
+      "version": "original_issue"
+    },
+    "P24-M": {
+      "arm": "M",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 1,
+      "proposed": false,
+      "state": "complete",
+      "story": "S06",
+      "version": "original_issue"
+    },
+    "P25-C": {
+      "arm": "C",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "partial",
+      "story": "S07",
+      "version": "original_issue"
+    },
+    "P25-H": {
+      "arm": "H",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "partial",
+      "story": "S07",
+      "version": "original_issue"
+    },
+    "P25-L": {
+      "arm": "L",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "complete",
+      "story": "S07",
+      "version": "original_issue"
+    },
+    "P25-M": {
+      "arm": "M",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "partial",
+      "story": "S07",
+      "version": "original_issue"
+    },
+    "P26-C": {
+      "arm": "C",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "complete",
+      "story": "S10",
+      "version": "corrected"
+    },
+    "P26-H": {
+      "arm": "H",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "partial",
+      "story": "S10",
+      "version": "corrected"
+    },
+    "P26-L": {
+      "arm": "L",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "complete",
+      "story": "S10",
+      "version": "corrected"
+    },
+    "P26-M": {
+      "arm": "M",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "complete",
+      "story": "S10",
+      "version": "corrected"
+    },
+    "P27-C": {
+      "arm": "C",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "partial",
+      "story": "S04",
+      "version": "original_issue"
+    },
+    "P27-H": {
+      "arm": "H",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "partial",
+      "story": "S04",
+      "version": "original_issue"
+    },
+    "P27-L": {
+      "arm": "L",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 1,
+      "proposed": false,
+      "state": "complete",
+      "story": "S04",
+      "version": "original_issue"
+    },
+    "P27-M": {
+      "arm": "M",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "partial",
+      "story": "S04",
+      "version": "original_issue"
+    },
+    "P28-C": {
+      "arm": "C",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 2,
+      "proposed": false,
+      "state": "complete",
+      "story": "S01",
+      "version": "corrected"
+    },
+    "P28-H": {
+      "arm": "H",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "partial",
+      "story": "S01",
+      "version": "corrected"
+    },
+    "P28-L": {
+      "arm": "L",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "complete",
+      "story": "S01",
+      "version": "corrected"
+    },
+    "P28-M": {
+      "arm": "M",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "partial",
+      "story": "S01",
+      "version": "corrected"
+    },
+    "P29-C": {
+      "arm": "C",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "partial",
+      "story": "S06",
+      "version": "corrected"
+    },
+    "P29-H": {
+      "arm": "H",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "partial",
+      "story": "S06",
+      "version": "corrected"
+    },
+    "P29-L": {
+      "arm": "L",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "partial",
+      "story": "S06",
+      "version": "corrected"
+    },
+    "P29-M": {
+      "arm": "M",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "partial",
+      "story": "S06",
+      "version": "corrected"
+    },
+    "P30-C": {
+      "arm": "C",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "prefix_blocked",
+      "story": "S15",
+      "version": "corrected"
+    },
+    "P30-H": {
+      "arm": "H",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "prefix_blocked",
+      "story": "S15",
+      "version": "corrected"
+    },
+    "P30-L": {
+      "arm": "L",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "prefix_blocked",
+      "story": "S15",
+      "version": "corrected"
+    },
+    "P30-M": {
+      "arm": "M",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "prefix_blocked",
+      "story": "S15",
+      "version": "corrected"
+    },
+    "P31-C": {
+      "arm": "C",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "complete",
+      "story": "S05",
+      "version": "original_issue"
+    },
+    "P31-H": {
+      "arm": "H",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "partial",
+      "story": "S05",
+      "version": "original_issue"
+    },
+    "P31-L": {
+      "arm": "L",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "complete",
+      "story": "S05",
+      "version": "original_issue"
+    },
+    "P31-M": {
+      "arm": "M",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "complete",
+      "story": "S05",
+      "version": "original_issue"
+    },
+    "P32-C": {
+      "arm": "C",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "partial",
+      "story": "S12",
+      "version": "corrected"
+    },
+    "P32-H": {
+      "arm": "H",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "partial",
+      "story": "S12",
+      "version": "corrected"
+    },
+    "P32-L": {
+      "arm": "L",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 0,
+      "proposed": false,
+      "state": "partial",
+      "story": "S12",
+      "version": "corrected"
+    },
+    "P32-M": {
+      "arm": "M",
+      "confirmed": false,
+      "exposed": false,
+      "extra_confirmed": 1,
+      "proposed": false,
+      "state": "complete",
+      "story": "S12",
+      "version": "corrected"
+    }
+  },
+  "usage": {
+    "C": {
+      "calls": 267,
+      "empty_reasoning_only": 0,
+      "empty_with_tool_call": 24,
+      "input": 1028319,
+      "output": 282186,
+      "truncated": 23
+    },
+    "H": {
+      "calls": 107,
+      "empty_reasoning_only": 0,
+      "empty_with_tool_call": 1,
+      "input": 387617,
+      "output": 480654,
+      "truncated": 35
+    },
+    "L": {
+      "calls": 225,
+      "empty_reasoning_only": 0,
+      "empty_with_tool_call": 16,
+      "input": 916630,
+      "output": 62518,
+      "truncated": 0
+    },
+    "M": {
+      "calls": 260,
+      "empty_reasoning_only": 8,
+      "empty_with_tool_call": 10,
+      "input": 920884,
+      "output": 453054,
+      "truncated": 13
+    }
+  }
+}

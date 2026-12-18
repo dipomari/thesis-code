@@ -1,0 +1,261 @@
+[
+  {
+    "story": "S06",
+    "row": "G004-1",
+    "model": "gemma4:31b",
+    "arm": "original",
+    "anchors": 3,
+    "responded_proposal_requests": 1,
+    "requests_with_all_anchors": [
+      {
+        "request": "G004-1/7",
+        "full_contract": false
+      }
+    ]
+  },
+  {
+    "story": "S06",
+    "row": "G004-2",
+    "model": "gemma4:31b",
+    "arm": "endpoints",
+    "anchors": 3,
+    "responded_proposal_requests": 1,
+    "requests_with_all_anchors": [
+      {
+        "request": "G004-2/7",
+        "full_contract": false
+      }
+    ]
+  },
+  {
+    "story": "S10",
+    "row": "G008-1",
+    "model": "gpt-oss:20b",
+    "arm": "original",
+    "anchors": 3,
+    "responded_proposal_requests": 1,
+    "requests_with_all_anchors": [
+      {
+        "request": "G008-1/5",
+        "full_contract": false
+      }
+    ]
+  },
+  {
+    "story": "S10",
+    "row": "G008-2",
+    "model": "gpt-oss:20b",
+    "arm": "endpoints",
+    "anchors": 3,
+    "responded_proposal_requests": 1,
+    "requests_with_all_anchors": [
+      {
+        "request": "G008-2/7",
+        "full_contract": false
+      }
+    ]
+  },
+  {
+    "story": "S09",
+    "row": "G011-1",
+    "model": "gemma4:31b",
+    "arm": "endpoints",
+    "anchors": 3,
+    "responded_proposal_requests": 1,
+    "requests_with_all_anchors": [
+      {
+        "request": "G011-1/7",
+        "full_contract": false
+      }
+    ]
+  },
+  {
+    "story": "S09",
+    "row": "G011-2",
+    "model": "gemma4:31b",
+    "arm": "original",
+    "anchors": 3,
+    "responded_proposal_requests": 1,
+    "requests_with_all_anchors": [
+      {
+        "request": "G011-2/7",
+        "full_contract": false
+      }
+    ]
+  },
+  {
+    "story": "S14",
+    "row": "G051-1",
+    "model": "gpt-oss:20b",
+    "arm": "endpoints",
+    "anchors": 3,
+    "responded_proposal_requests": 1,
+    "requests_with_all_anchors": [
+      {
+        "request": "G051-1/6",
+        "full_contract": false
+      }
+    ]
+  },
+  {
+    "story": "S14",
+    "row": "G051-2",
+    "model": "gpt-oss:20b",
+    "arm": "original",
+    "anchors": 3,
+    "responded_proposal_requests": 2,
+    "requests_with_all_anchors": [
+      {
+        "request": "G051-2/5",
+        "full_contract": false
+      },
+      {
+        "request": "G051-2/8",
+        "full_contract": false
+      }
+    ]
+  },
+  {
+    "story": "S11",
+    "row": "G064-1",
+    "model": "gpt-oss:20b",
+    "arm": "original",
+    "anchors": 2,
+    "responded_proposal_requests": 2,
+    "requests_with_all_anchors": [
+      {
+        "request": "G064-1/6",
+        "full_contract": false
+      },
+      {
+        "request": "G064-1/8",
+        "full_contract": false
+      }
+    ]
+  },
+  {
+    "story": "S11",
+    "row": "G064-2",
+    "model": "gpt-oss:20b",
+    "arm": "endpoints",
+    "anchors": 2,
+    "responded_proposal_requests": 1,
+    "requests_with_all_anchors": [
+      {
+        "request": "G064-2/6",
+        "full_contract": false
+      }
+    ]
+  },
+  {
+    "story": "S12",
+    "row": "G072-1",
+    "model": "gemma4:31b",
+    "arm": "endpoints",
+    "anchors": 3,
+    "responded_proposal_requests": 1,
+    "requests_with_all_anchors": [
+      {
+        "request": "G072-1/8",
+        "full_contract": false
+      }
+    ]
+  },
+  {
+    "story": "S12",
+    "row": "G072-2",
+    "model": "gemma4:31b",
+    "arm": "original",
+    "anchors": 3,
+    "responded_proposal_requests": 0,
+    "requests_with_all_anchors": []
+  },
+  {
+    "story": "S16",
+    "row": "G080-1",
+    "model": "gpt-oss:20b",
+    "arm": "original",
+    "anchors": 3,
+    "responded_proposal_requests": 1,
+    "requests_with_all_anchors": [
+      {
+        "request": "G080-1/7",
+        "full_contract": false
+      }
+    ]
+  },
+  {
+    "story": "S16",
+    "row": "G080-2",
+    "model": "gpt-oss:20b",
+    "arm": "endpoints",
+    "anchors": 3,
+    "responded_proposal_requests": 1,
+    "requests_with_all_anchors": [
+      {
+        "request": "G080-2/4",
+        "full_contract": false
+      }
+    ]
+  },
+  {
+    "story": "S03",
+    "row": "G082-1",
+    "model": "gpt-oss:20b",
+    "arm": "original",
+    "anchors": 2,
+    "responded_proposal_requests": 1,
+    "requests_with_all_anchors": [
+      {
+        "request": "G082-1/9",
+        "full_contract": false
+      }
+    ]
+  },
+  {
+    "story": "S03",
+    "row": "G082-2",
+    "model": "gpt-oss:20b",
+    "arm": "endpoints",
+    "anchors": 2,
+    "responded_proposal_requests": 1,
+    "requests_with_all_anchors": [
+      {
+        "request": "G082-2/5",
+        "full_contract": false
+      }
+    ]
+  },
+  {
+    "story": "S15",
+    "row": "G091-1",
+    "model": "gpt-oss:20b",
+    "arm": "endpoints",
+    "anchors": 3,
+    "responded_proposal_requests": 1,
+    "requests_with_all_anchors": [
+      {
+        "request": "G091-1/6",
+        "full_contract": false
+      }
+    ]
+  },
+  {
+    "story": "S15",
+    "row": "G091-2",
+    "model": "gpt-oss:20b",
+    "arm": "original",
+    "anchors": 3,
+    "responded_proposal_requests": 2,
+    "requests_with_all_anchors": [
+      {
+        "request": "G091-2/6",
+        "full_contract": false
+      },
+      {
+        "request": "G091-2/9",
+        "full_contract": false
+      }
+    ]
+  }
+]

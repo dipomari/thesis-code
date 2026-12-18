@@ -1,0 +1,27 @@
+=== YOUR TASK ===
+Review the SOURCE CODE to determine if this hypothesis represents a REAL vulnerability.
+
+Focus on:
+1. Does the SOURCE CODE show the vulnerability exists?
+2. Is there a clear attack vector in the code?
+3. Are there checks/guards that prevent exploitation?
+4. Is this a false positive based on the actual implementation?
+
+Provide your determination in this EXACT JSON format:
+{
+    "verdict": "confirmed" or "rejected" or "uncertain",
+    "reasoning": "A detailed one-paragraph explanation (100-200 words) suitable for a security report. Start with 'Upon reviewing...' or 'After analyzing...' and explain what you examined, what you found, and why you reached your conclusion. Be specific about code elements, line numbers, and functions you reviewed.",
+    "confidence": 0.0 to 1.0
+}
+
+Rules:
+- "confirmed" = Vulnerability clearly exists in the code with exploitable path
+  Write like: "After analyzing the [specific function/contract] at [location], I confirmed this [vulnerability type] is exploitable. [Explain what makes it vulnerable, specific code patterns observed, and why existing protections are insufficient]."
+
+- "rejected" = Code analysis shows this is a false positive or mitigated
+  Write like: "Upon reviewing the alleged [vulnerability type] in [specific location], I determined this is a false positive. [Explain what protections exist, why the vulnerability cannot be exploited, or what was misunderstood in the initial hypothesis]."
+
+- "uncertain" = Need more code context to determine
+  Write like: "After examining the [specific area], I cannot definitively confirm or reject this [vulnerability type]. [Explain what was reviewed, what remains unclear, and what additional analysis would be needed for a definitive verdict]."
+
+Be conservative - only confirm if the code clearly shows the vulnerability.

@@ -1,0 +1,106 @@
+{
+ "packet-001": {
+  "verdict": "misma",
+  "reason": "Nombra getMimeType y sendResponse de AgentServlet, ambos corregidos, y describe el XSS del servlet HTTP: el parámetro mimeType fija sin validar un Content-Type como text/html y el navegador interpreta la respuesta como HTML."
+ },
+ "packet-002": {
+  "verdict": "relacionada",
+  "reason": "Señala el extractFile corregido y un path traversal con enlaces simbólicos, pero describe la creación de enlaces cuyo destino no se valida, no la escritura de una entrada normal a través de un enlace colgante ya existente que pasa la comprobación canónica, que es lo que describe el aviso."
+ },
+ "packet-003": {
+  "verdict": "misma",
+  "reason": "Nombra Unpacker.process(InputStream, ZipEntry), que está corregido, y describe el Zip-Slip del aviso: new File(outputDir, name) con nombres de entrada que contienen '../' sin comprobar que queden dentro del directorio de salida."
+ },
+ "packet-004": {
+  "verdict": "misma",
+  "reason": "Nombra getTunnelId, que está corregido, y describe la ejecución de comandos del sistema por usuarios con permiso de configurar el trabajo a través de la ruta y el nombre de archivo de Perfecto Connect, que es la debilidad del aviso."
+ },
+ "packet-005": {
+  "verdict": "relacionada",
+  "reason": "BourneShell.java y la inyección de comandos por entrecomillado insuficiente coinciden con el arreglo, pero señala unifyQuotes y el getExecutionPreamble de BourneShell, que no están entre los corregidos, y entra por el directorio de trabajo en vez de por los argumentos entre comillas dobles."
+ },
+ "packet-006": {
+  "verdict": "misma",
+  "reason": "Cita el out.print de doWikiStartTag (corregido), donde m_accesskey y m_title se concatenan sin codificar, y el arreglo también tocó setAccesskey e initTag, así que describe el XSS que corrige el parche aunque no nombre el método ni mencione el adjunto."
+ },
+ "packet-007": {
+  "verdict": "misma",
+  "reason": "El método corregido (checkPathSecurity) lo añade el arreglo, y la hipótesis señala en LoggerRequestProcessor las rutas recibidas en comandos que llegan a operaciones de archivo sin comprobar '..' ni rutas absolutas, que es la lectura arbitraria a través del servidor de logs que esa comprobación cierra."
+ },
+ "packet-008": {
+  "verdict": "misma",
+  "reason": "Nombra Shell.getRawCommandLine y getEscapeChars, ambos corregidos, y describe que dentro de las comillas dobles $ y las comillas invertidas quedan sin neutralizar, que es el mal procesamiento de cadenas entre comillas dobles del aviso."
+ },
+ "packet-009": {
+  "verdict": "misma",
+  "reason": "Nombra GenericFileProducer.createFileName, que está corregido, y describe el directory traversal del componente File: nombres de archivo tomados de las cabeceras que contienen '../' y no se limitan al directorio base."
+ },
+ "packet-010": {
+  "verdict": "relacionada",
+  "reason": "JsonSanitizer y el XSS al incrustar la salida en un SCRIPT coinciden, pero señala isJsonSpecialChar y sanitize en vez del sanitizeString corregido y propone etiquetas como <img> en tokens sin comillas, no las subcadenas que confunden al parser HTML sobre dónde termina el SCRIPT."
+ },
+ "packet-011": {
+  "verdict": "misma",
+  "reason": "Señala las líneas de getTunnelId, que está corregido, donde la ruta de Perfecto Connect y otros campos de la configuración del trabajo se concatenan en bash -c o cmd.exe /c a manos de usuarios con permiso de configurar, que es la debilidad del aviso, aunque sitúa la ejecución en el agente y no en el controlador."
+ },
+ "packet-012": {
+  "verdict": "distinta",
+  "reason": "Sitúa el problema en AnyTypePermission cuando el desarrollador permite todos los tipos a propósito, mientras que el arreglo toca XStream.java (setupSecurity y afines) porque la lista negra por defecto se queda corta, así que es otro lugar y otro problema."
+ },
+ "packet-013": {
+  "verdict": "misma",
+  "reason": "Nombra AbstractUnArchiver.extractFile, el método corregido, y describe el Zip-Slip del aviso: nombres de entrada con '..' resueltos con FileUtils.resolveFile sin comprobar que queden dentro del directorio de destino."
+ },
+ "packet-014": {
+  "verdict": "misma",
+  "reason": "Señala AgentServlet.sendAllJSON (línea 499) y sendResponse (línea 472), ambos entre los métodos corregidos, y el XSS reflejado del servlet HTTP por el callback JSONP concatenado sin validar."
+ },
+ "packet-015": {
+  "verdict": "misma",
+  "reason": "La línea 1260 cae en Unwraper.process, método corregido, y describe el Zip-Slip por nombres de entrada con '..' que escapan del directorio de salida."
+ },
+ "packet-016": {
+  "verdict": "distinta",
+  "reason": "Sitúa el path traversal en LocationCollector.collectPaths, un archivo que el arreglo no toca, mientras que los cambios están en SlingServletResolver (resolveServletInternal, isPathAllowed) y SlingScriptResolverImpl.findScript."
+ },
+ "packet-017": {
+  "verdict": "misma",
+  "reason": "Nombra ArchiveAnalyzer.extractArchive (línea 516, la sobrecarga corregida) y el Zip-Slip por usar el nombre de la entrada sin comprobar que el destino quede dentro del directorio."
+ },
+ "packet-018": {
+  "verdict": "misma",
+  "reason": "La línea 1063 cae en FileEmbeddedDocumentExtractor.parseEmbedded, método corregido, y describe la escritura fuera del directorio de extracción por un nombre de recurso embebido sin sanear; pone '..' como ejemplo en vez de la ruta absoluta del aviso, pero el sumidero y la debilidad son los mismos."
+ },
+ "packet-019": {
+  "verdict": "relacionada",
+  "reason": "Mismo archivo ZipUtil.java y mismo Zip-Slip, pero apunta a BackslashUnpacker.process, que no está entre los métodos corregidos (Unpacker.process, Unwraper.process y Unwraper.getRootName)."
+ },
+ "packet-020": {
+  "verdict": "misma",
+  "reason": "Nombra InputStreamHelper.processZipStream, el único método corregido, y el Zip-Slip por crear el File con entry.getName() sin validar."
+ },
+ "packet-021": {
+  "verdict": "relacionada",
+  "reason": "Las líneas 1214 a 1225 caen en BackslashUnpacker.process, que está en el mismo archivo y tiene el mismo Zip-Slip, pero ese método no figura entre los corregidos (Unpacker.process, Unwraper.process y Unwraper.getRootName)."
+ },
+ "packet-022": {
+  "verdict": "relacionada",
+  "reason": "Apunta a EnvironmentController, clase que el arreglo modifica, y al mismo path traversal por variables de ruta, pero en labelled y NativeEnvironmentRepository.getLocations, no en el getEnvironment añadido ni en los métodos corregidos de ResourceController o GenericResourceRepository."
+ },
+ "packet-023": {
+  "verdict": "misma",
+  "reason": "Nombra ZipUtil.Unpacker.process (línea 1152), método corregido, y el Zip-Slip por new File(outputDir, name) con el nombre de la entrada sin validar."
+ },
+ "packet-024": {
+  "verdict": "misma",
+  "reason": "Nombra ZipMisc.unzip(File,File), el método corregido, y el Zip-Slip por new File(destinationDir, entry.getName()) sin comprobar que el destino quede dentro del directorio."
+ },
+ "packet-025": {
+  "verdict": "misma",
+  "reason": "Nombra SlackNotifier.getText, uno de los métodos corregidos, y la inyección SpEL al evaluar con StandardEvaluationContext, que es justo lo que el arreglo cambia por un contexto restringido."
+ },
+ "packet-026": {
+  "verdict": "misma",
+  "reason": "Nombra Commandline.getShellCommandline, método corregido, y la inyección de comandos por argumentos que llegan al shell sin escape correcto, la debilidad que el arreglo corrige en Commandline, BourneShell y Shell."
+ }
+}

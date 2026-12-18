@@ -1,0 +1,3708 @@
+{
+ "c578b497d2c": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/org/codehaus/plexus/archiver/AbstractUnArchiver.java",
+    "class": "AbstractUnArchiver",
+    "method": "extractFile"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/org/codehaus/plexus/archiver/AbstractUnArchiver.java": [
+    "protected void extractFile( final File srcF, final File dir, final InputStream compressedInputStream,"
+   ]
+  }
+ },
+ "c46b7dd4bc1": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/org/codehaus/plexus/archiver/AbstractUnArchiver.java",
+    "class": "AbstractUnArchiver",
+    "method": "extractFile"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/org/codehaus/plexus/archiver/AbstractUnArchiver.java": [
+    "protected void extractFile( final File srcF, final File dir, final InputStream compressedInputStream,"
+   ]
+  }
+ },
+ "c813d4bbd51": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/org/jenkinsci/plugins/scriptsecurity/sandbox/groovy/SandboxInterceptor.java",
+    "class": "SandboxInterceptor",
+    "method": "onNewInstance"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/org/jenkinsci/plugins/scriptsecurity/sandbox/groovy/SandboxInterceptor.java": [
+    "@Override public Object onNewInstance(GroovyInterceptor.Invoker invoker, Class receiver, Object... args) throws Throwable {"
+   ]
+  }
+ },
+ "c116bc90506": {
+  "fix_locations": [
+   {
+    "file": "dspace-xmlui/src/main/java/org/dspace/app/xmlui/cocoon/SafeResourceReader.java",
+    "class": "SafeResourceReader",
+    "method": "setup"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "dspace-xmlui/src/main/java/org/dspace/app/xmlui/cocoon/SafeResourceReader.java": [
+    "public void setup(SourceResolver resolver, Map objectModel, String src, Parameters par)"
+   ]
+  }
+ },
+ "c36d48b4cd8": {
+  "fix_locations": [
+   {
+    "file": "dspace-jspui/src/main/java/org/dspace/app/webui/servlet/RequestItemServlet.java",
+    "class": "RequestItemServlet",
+    "method": "processForm"
+   },
+   {
+    "file": "dspace-jspui/src/main/java/org/dspace/app/webui/util/RequestItemManager.java",
+    "class": "RequestItemManager",
+    "method": "getLinkTokenEmail"
+   },
+   {
+    "file": "dspace-jspui/src/main/java/org/dspace/app/webui/servlet/ControlledVocabularyServlet.java",
+    "class": "ControlledVocabularyServlet",
+    "method": "doDSGet"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "dspace-jspui/src/main/java/org/dspace/app/webui/servlet/ControlledVocabularyServlet.java": [
+    "protected void doDSGet(Context context, HttpServletRequest request,"
+   ],
+   "dspace-jspui/src/main/java/org/dspace/app/webui/servlet/RequestItemServlet.java": [
+    "private void processForm (Context context,"
+   ],
+   "dspace-jspui/src/main/java/org/dspace/app/webui/util/RequestItemManager.java": [
+    "public static String getLinkTokenEmail(Context context, String bitstreamId"
+   ]
+  }
+ },
+ "ce7fa55e706": {
+  "fix_locations": [
+   {
+    "file": "dspace-jspui/src/main/java/org/dspace/app/webui/servlet/SubmissionController.java",
+    "class": "SubmissionController",
+    "method": "doPostResumable"
+   },
+   {
+    "file": "dspace-jspui/src/main/java/org/dspace/app/webui/servlet/SubmissionController.java",
+    "class": "SubmissionController",
+    "method": "doDSGet"
+   },
+   {
+    "file": "dspace-jspui/src/main/java/org/dspace/app/webui/servlet/SubmissionController.java",
+    "class": "SubmissionController",
+    "method": "DoGetResumable"
+   },
+   {
+    "file": "dspace-jspui/src/main/java/org/dspace/app/webui/util/FileUploadRequest.java",
+    "class": "FileUploadRequest",
+    "method": "FileUploadRequest"
+   },
+   {
+    "file": "dspace-jspui/src/main/java/org/dspace/app/webui/servlet/SubmissionController.java",
+    "class": "SubmissionController",
+    "method": "DoGetResumable"
+   },
+   {
+    "file": "dspace-jspui/src/main/java/org/dspace/app/webui/servlet/SubmissionController.java",
+    "class": "SubmissionController",
+    "method": "doDSGet"
+   },
+   {
+    "file": "dspace-jspui/src/main/java/org/dspace/app/webui/servlet/SubmissionController.java",
+    "class": "SubmissionController",
+    "method": "doPostResumable"
+   },
+   {
+    "file": "dspace-jspui/src/main/java/org/dspace/app/webui/util/FileUploadRequest.java",
+    "class": "FileUploadRequest",
+    "method": "FileUploadRequest"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "dspace-jspui/src/main/java/org/dspace/app/webui/servlet/SubmissionController.java": [
+    "protected void doDSGet(Context context, HttpServletRequest request,",
+    "protected void DoGetResumable(HttpServletRequest request, HttpServletResponse response)",
+    "protected File doPostResumable(HttpServletRequest request)"
+   ],
+   "dspace-jspui/src/main/java/org/dspace/app/webui/util/FileUploadRequest.java": [
+    "public FileUploadRequest(HttpServletRequest req) throws IOException, FileSizeLimitExceededException"
+   ]
+  }
+ },
+ "c900bab51da": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/org/zeroturnaround/zip/ZipUtil.java",
+    "class": "Unpacker",
+    "method": "process"
+   },
+   {
+    "file": "src/main/java/org/zeroturnaround/zip/ZipUtil.java",
+    "class": "Unwraper",
+    "method": "getRootName"
+   },
+   {
+    "file": "src/main/java/org/zeroturnaround/zip/ZipUtil.java",
+    "class": "Unwraper",
+    "method": "process"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/org/zeroturnaround/zip/ZipUtil.java": [
+    "public void process(InputStream in, ZipEntry zipEntry) throws IOException {",
+    "public void process(InputStream in, ZipEntry zipEntry) throws IOException {",
+    "public void process(InputStream in, ZipEntry zipEntry) throws IOException {",
+    "public void process(InputStream in, ZipEntry zipEntry) throws IOException {",
+    "public void process(InputStream in, ZipEntry zipEntry) throws IOException {",
+    "public void process(InputStream in, ZipEntry zipEntry) throws IOException {",
+    "private String getRootName(final String name) {",
+    "public void process(InputStream in, ZipEntry zipEntry) throws IOException {",
+    "public void process(InputStream in, ZipEntry zipEntry) throws IOException {",
+    "public void process(InputStream in, ZipEntry zipEntry) throws IOException {",
+    "public void process(InputStream in, ZipEntry zipEntry) throws IOException {",
+    "public void process(InputStream in, ZipEntry zipEntry) throws IOException {",
+    "public void process(InputStream in, ZipEntry zipEntry) throws IOException {",
+    "public void process(InputStream in, ZipEntry zipEntry) throws IOException {"
+   ]
+  }
+ },
+ "cbe39df10f2": {
+  "fix_locations": [
+   {
+    "file": "mailbox/maildir/src/main/java/org/apache/james/mailbox/maildir/MaildirFolder.java",
+    "class": "MaildirFolder",
+    "method": "validateWithinFolder"
+   },
+   {
+    "file": "server/data/data-file/src/main/java/org/apache/james/sieverepository/file/SieveFileRepository.java",
+    "class": "SieveFileRepository",
+    "method": "enforceRoot"
+   }
+  ],
+  "added_methods": [
+   {
+    "file": "mailbox/maildir/src/main/java/org/apache/james/mailbox/maildir/MaildirFolder.java",
+    "method": "validateWithinFolder"
+   },
+   {
+    "file": "server/data/data-file/src/main/java/org/apache/james/sieverepository/file/SieveFileRepository.java",
+    "method": "enforceRoot"
+   }
+  ],
+  "declaration_first_lines": {
+   "mailbox/maildir/src/main/java/org/apache/james/mailbox/maildir/MaildirFolder.java": [],
+   "server/data/data-file/src/main/java/org/apache/james/sieverepository/file/SieveFileRepository.java": []
+  }
+ },
+ "cc1c5f092e1": {
+  "fix_locations": [
+   {
+    "file": "xwiki-rendering-macros/xwiki-rendering-macro-html/src/main/java/org/xwiki/rendering/internal/macro/html/HTMLMacroXHTMLRenderer.java",
+    "class": "HTMLMacroXHTMLRenderer",
+    "method": "getSyntaxRenderer"
+   },
+   {
+    "file": "xwiki-rendering-macros/xwiki-rendering-macro-html/src/main/java/org/xwiki/rendering/internal/macro/html/renderers/annotatedhtml5/HTMLMacroAnnotatedHTML5Renderer.java",
+    "class": "HTMLMacroAnnotatedHTML5Renderer",
+    "method": "getSyntaxRenderer"
+   },
+   {
+    "file": "xwiki-rendering-macros/xwiki-rendering-macro-html/src/main/java/org/xwiki/rendering/internal/macro/html/renderers/annotatedxhtml/HTMLMacroAnnotatedXHTMLRenderer.java",
+    "class": "HTMLMacroAnnotatedXHTMLRenderer",
+    "method": "getSyntaxRenderer"
+   },
+   {
+    "file": "xwiki-rendering-macros/xwiki-rendering-macro-html/src/main/java/org/xwiki/rendering/internal/macro/html/renderers/html5/HTMLMacroHTML5Renderer.java",
+    "class": "HTMLMacroHTML5Renderer",
+    "method": "getSyntaxRenderer"
+   },
+   {
+    "file": "xwiki-rendering-syntaxes/xwiki-rendering-syntax-annotatedhtml5/src/main/java/org/xwiki/rendering/internal/renderer/html5/AnnotatedHTML5ChainingRenderer.java",
+    "class": "AnnotatedHTML5ChainingRenderer",
+    "method": "AnnotatedHTML5ChainingRenderer"
+   },
+   {
+    "file": "xwiki-rendering-syntaxes/xwiki-rendering-syntax-annotatedhtml5/src/main/java/org/xwiki/rendering/internal/renderer/html5/AnnotatedHTML5Renderer.java",
+    "class": "AnnotatedHTML5Renderer",
+    "method": "initialize"
+   },
+   {
+    "file": "xwiki-rendering-syntaxes/xwiki-rendering-syntax-annotatedxhtml/src/main/java/org/xwiki/rendering/internal/renderer/xhtml/AnnotatedXHTMLChainingRenderer.java",
+    "class": "AnnotatedXHTMLChainingRenderer",
+    "method": "AnnotatedXHTMLChainingRenderer"
+   },
+   {
+    "file": "xwiki-rendering-syntaxes/xwiki-rendering-syntax-annotatedxhtml/src/main/java/org/xwiki/rendering/internal/renderer/xhtml/AnnotatedXHTMLRenderer.java",
+    "class": "AnnotatedXHTMLRenderer",
+    "method": "initialize"
+   },
+   {
+    "file": "xwiki-rendering-syntaxes/xwiki-rendering-syntax-html5/src/main/java/org/xwiki/rendering/internal/renderer/html5/HTML5ChainingRenderer.java",
+    "class": "HTML5ChainingRenderer",
+    "method": "HTML5ChainingRenderer"
+   },
+   {
+    "file": "xwiki-rendering-syntaxes/xwiki-rendering-syntax-html5/src/main/java/org/xwiki/rendering/internal/renderer/html5/HTML5ChainingRenderer.java",
+    "class": "HTML5ChainingRenderer",
+    "method": "beginFormat"
+   },
+   {
+    "file": "xwiki-rendering-syntaxes/xwiki-rendering-syntax-html5/src/main/java/org/xwiki/rendering/internal/renderer/html5/HTML5Renderer.java",
+    "class": "HTML5Renderer",
+    "method": "initialize"
+   },
+   {
+    "file": "xwiki-rendering-syntaxes/xwiki-rendering-syntax-xhtml/src/main/java/org/xwiki/rendering/internal/parser/xhtml/wikimodel/XHTMLXWikiGeneratorListener.java",
+    "class": "XHTMLXWikiGeneratorListener",
+    "method": "cleanParametersFromMetadata"
+   },
+   {
+    "file": "xwiki-rendering-syntaxes/xwiki-rendering-syntax-xhtml/src/main/java/org/xwiki/rendering/internal/renderer/xhtml/XHTMLChainingRenderer.java",
+    "class": "XHTMLChainingRenderer",
+    "method": "XHTMLChainingRenderer"
+   },
+   {
+    "file": "xwiki-rendering-syntaxes/xwiki-rendering-syntax-xhtml/src/main/java/org/xwiki/rendering/internal/renderer/xhtml/XHTMLChainingRenderer.java",
+    "class": "XHTMLChainingRenderer",
+    "method": "getXHTMLWikiPrinter"
+   },
+   {
+    "file": "xwiki-rendering-syntaxes/xwiki-rendering-syntax-xhtml/src/main/java/org/xwiki/rendering/internal/renderer/xhtml/XHTMLRenderer.java",
+    "class": "XHTMLRenderer",
+    "method": "initialize"
+   },
+   {
+    "file": "xwiki-rendering-xml/src/main/java/org/xwiki/rendering/renderer/printer/XHTMLWikiPrinter.java",
+    "class": "XHTMLWikiPrinter",
+    "method": "XHTMLWikiPrinter"
+   },
+   {
+    "file": "xwiki-rendering-xml/src/main/java/org/xwiki/rendering/renderer/printer/XHTMLWikiPrinter.java",
+    "class": "XHTMLWikiPrinter",
+    "method": "printXMLElement"
+   },
+   {
+    "file": "xwiki-rendering-xml/src/main/java/org/xwiki/rendering/renderer/printer/XHTMLWikiPrinter.java",
+    "class": "XHTMLWikiPrinter",
+    "method": "printXMLElement"
+   },
+   {
+    "file": "xwiki-rendering-xml/src/main/java/org/xwiki/rendering/renderer/printer/XHTMLWikiPrinter.java",
+    "class": "XHTMLWikiPrinter",
+    "method": "printXMLElement"
+   },
+   {
+    "file": "xwiki-rendering-xml/src/main/java/org/xwiki/rendering/renderer/printer/XHTMLWikiPrinter.java",
+    "class": "XHTMLWikiPrinter",
+    "method": "printXMLStartElement"
+   },
+   {
+    "file": "xwiki-rendering-xml/src/main/java/org/xwiki/rendering/renderer/printer/XHTMLWikiPrinter.java",
+    "class": "XHTMLWikiPrinter",
+    "method": "printXMLStartElement"
+   },
+   {
+    "file": "xwiki-rendering-xml/src/main/java/org/xwiki/rendering/renderer/printer/XHTMLWikiPrinter.java",
+    "class": "XHTMLWikiPrinter",
+    "method": "printXMLStartElement"
+   },
+   {
+    "file": "xwiki-rendering-xml/src/main/java/org/xwiki/rendering/renderer/printer/XHTMLWikiPrinter.java",
+    "class": "XHTMLWikiPrinter",
+    "method": "printXMLStartElement"
+   },
+   {
+    "file": "xwiki-rendering-xml/src/main/java/org/xwiki/rendering/renderer/printer/XHTMLWikiPrinter.java",
+    "class": "XHTMLWikiPrinter",
+    "method": "printXMLEndElement"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "xwiki-rendering-macros/xwiki-rendering-macro-html/src/main/java/org/xwiki/rendering/internal/macro/html/HTMLMacroXHTMLRenderer.java": [
+    "protected AbstractChainingPrintRenderer getSyntaxRenderer()"
+   ],
+   "xwiki-rendering-macros/xwiki-rendering-macro-html/src/main/java/org/xwiki/rendering/internal/macro/html/renderers/annotatedhtml5/HTMLMacroAnnotatedHTML5Renderer.java": [
+    "protected AbstractChainingPrintRenderer getSyntaxRenderer()"
+   ],
+   "xwiki-rendering-macros/xwiki-rendering-macro-html/src/main/java/org/xwiki/rendering/internal/macro/html/renderers/annotatedxhtml/HTMLMacroAnnotatedXHTMLRenderer.java": [
+    "protected AbstractChainingPrintRenderer getSyntaxRenderer()"
+   ],
+   "xwiki-rendering-macros/xwiki-rendering-macro-html/src/main/java/org/xwiki/rendering/internal/macro/html/renderers/html5/HTMLMacroHTML5Renderer.java": [
+    "protected AbstractChainingPrintRenderer getSyntaxRenderer()"
+   ],
+   "xwiki-rendering-syntaxes/xwiki-rendering-syntax-annotatedhtml5/src/main/java/org/xwiki/rendering/internal/renderer/html5/AnnotatedHTML5ChainingRenderer.java": [
+    "public AnnotatedHTML5ChainingRenderer(XHTMLLinkRenderer linkRenderer,"
+   ],
+   "xwiki-rendering-syntaxes/xwiki-rendering-syntax-annotatedhtml5/src/main/java/org/xwiki/rendering/internal/renderer/html5/AnnotatedHTML5Renderer.java": [
+    "public void initialize() throws InitializationException"
+   ],
+   "xwiki-rendering-syntaxes/xwiki-rendering-syntax-annotatedxhtml/src/main/java/org/xwiki/rendering/internal/renderer/xhtml/AnnotatedXHTMLChainingRenderer.java": [
+    "public AnnotatedXHTMLChainingRenderer(XHTMLLinkRenderer linkRenderer,"
+   ],
+   "xwiki-rendering-syntaxes/xwiki-rendering-syntax-annotatedxhtml/src/main/java/org/xwiki/rendering/internal/renderer/xhtml/AnnotatedXHTMLRenderer.java": [
+    "public void initialize() throws InitializationException"
+   ],
+   "xwiki-rendering-syntaxes/xwiki-rendering-syntax-html5/src/main/java/org/xwiki/rendering/internal/renderer/html5/HTML5ChainingRenderer.java": [
+    "public HTML5ChainingRenderer(XHTMLLinkRenderer linkRenderer,",
+    "public void beginFormat(Format format, Map<String, String> parameters)"
+   ],
+   "xwiki-rendering-syntaxes/xwiki-rendering-syntax-html5/src/main/java/org/xwiki/rendering/internal/renderer/html5/HTML5Renderer.java": [
+    "public void initialize() throws InitializationException"
+   ],
+   "xwiki-rendering-syntaxes/xwiki-rendering-syntax-xhtml/src/main/java/org/xwiki/rendering/internal/parser/xhtml/wikimodel/XHTMLXWikiGeneratorListener.java": [
+    "private static WikiParameters cleanParametersFromMetadata(WikiParameters parameters)"
+   ],
+   "xwiki-rendering-syntaxes/xwiki-rendering-syntax-xhtml/src/main/java/org/xwiki/rendering/internal/renderer/xhtml/XHTMLChainingRenderer.java": [
+    "public XHTMLChainingRenderer(XHTMLLinkRenderer linkRenderer, XHTMLImageRenderer imageRenderer,",
+    "protected XHTMLWikiPrinter getXHTMLWikiPrinter()"
+   ],
+   "xwiki-rendering-syntaxes/xwiki-rendering-syntax-xhtml/src/main/java/org/xwiki/rendering/internal/renderer/xhtml/XHTMLRenderer.java": [
+    "public void initialize() throws InitializationException"
+   ],
+   "xwiki-rendering-xml/src/main/java/org/xwiki/rendering/renderer/printer/XHTMLWikiPrinter.java": [
+    "public XHTMLWikiPrinter(WikiPrinter printer)",
+    "public void printXMLElement(String name)",
+    "public void printXMLElement(String name, String[][] attributes)",
+    "public void printXMLElement(String name, Map<String, String> attributes)",
+    "public void printXMLStartElement(String name)",
+    "public void printXMLStartElement(String name, String[][] attributes)",
+    "public void printXMLStartElement(String name, Map<String, String> attributes)",
+    "public void printXMLStartElement(String name, Attributes attributes)",
+    "public void printXMLEndElement(String name)"
+   ]
+  }
+ },
+ "c73d01018b2": {
+  "fix_locations": [
+   {
+    "file": "xwiki-rendering-xml/src/main/java/org/xwiki/rendering/renderer/printer/XHTMLWikiPrinter.java",
+    "class": "XHTMLWikiPrinter",
+    "method": "cleanAttributes"
+   },
+   {
+    "file": "xwiki-rendering-xml/src/main/java/org/xwiki/rendering/renderer/printer/XHTMLWikiPrinter.java",
+    "class": "XHTMLWikiPrinter",
+    "method": "cleanAttributes"
+   },
+   {
+    "file": "xwiki-rendering-xml/src/main/java/org/xwiki/rendering/renderer/printer/XHTMLWikiPrinter.java",
+    "class": "XHTMLWikiPrinter",
+    "method": "cleanAttributes"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "xwiki-rendering-xml/src/main/java/org/xwiki/rendering/renderer/printer/XHTMLWikiPrinter.java": [
+    "private Map<String, String> cleanAttributes(String elementName, Map<String, String> attributes)",
+    "private String[][] cleanAttributes(String elementName, String[][] attributes)",
+    "private Attributes cleanAttributes(String elementName, Attributes attributes)"
+   ]
+  }
+ },
+ "ca199c321b8": {
+  "fix_locations": [
+   {
+    "file": "xstream/src/java/com/thoughtworks/xstream/XStream.java",
+    "class": "XStream",
+    "method": "setupAliases"
+   },
+   {
+    "file": "xstream/src/java/com/thoughtworks/xstream/XStream.java",
+    "class": "XStream",
+    "method": "buildMapper"
+   },
+   {
+    "file": "xstream/src/java/com/thoughtworks/xstream/XStream.java",
+    "class": "XStream",
+    "method": "buildMapperDynamically"
+   },
+   {
+    "file": "xstream/src/java/com/thoughtworks/xstream/mapper/CachingMapper.java",
+    "class": "CachingMapper",
+    "method": "realClass"
+   },
+   {
+    "file": "xstream/src/java/com/thoughtworks/xstream/mapper/CachingMapper.java",
+    "class": "CachingMapper",
+    "method": "flushCache"
+   },
+   {
+    "file": "xstream/src/java/com/thoughtworks/xstream/converters/extended/FileConverter.java",
+    "class": "FileConverter",
+    "method": "fromString"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "xstream/src/java/com/thoughtworks/xstream/XStream.java": [
+    "private Mapper buildMapper() {",
+    "private Mapper buildMapperDynamically(String className, Class[] constructorParamTypes,",
+    "protected void setupAliases() {"
+   ],
+   "xstream/src/java/com/thoughtworks/xstream/converters/extended/FileConverter.java": [
+    "public Object fromString(String str) {"
+   ],
+   "xstream/src/java/com/thoughtworks/xstream/mapper/CachingMapper.java": [
+    "public Class realClass(String elementName) {",
+    "public void flushCache() {"
+   ]
+  }
+ },
+ "cd610bd47ad": {
+  "fix_locations": [
+   {
+    "file": "xstream/src/java/com/thoughtworks/xstream/XStream.java",
+    "class": "XStream",
+    "method": "setupSecurity"
+   },
+   {
+    "file": "xstream/src/java/com/thoughtworks/xstream/XStream.java",
+    "class": "XStream",
+    "method": "alias"
+   },
+   {
+    "file": "xstream/src/java/com/thoughtworks/xstream/XStream.java",
+    "class": "XStream",
+    "method": "setupMappers"
+   },
+   {
+    "file": "xstream/src/java/com/thoughtworks/xstream/XStream.java",
+    "class": "XStream",
+    "method": "setupDefaultSecurity"
+   },
+   {
+    "file": "xstream/src/java/com/thoughtworks/xstream/XStream.java",
+    "class": "XStream",
+    "method": "unmarshal"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "xstream/src/java/com/thoughtworks/xstream/XStream.java": [
+    "private void setupMappers() {",
+    "protected void setupSecurity() {",
+    "public static void setupDefaultSecurity(final XStream xstream) {",
+    "public Object unmarshal(HierarchicalStreamReader reader, Object root, DataHolder dataHolder) {",
+    "public void alias(String name, Class type) {"
+   ]
+  }
+ },
+ "c92daef499d": {
+  "fix_locations": [
+   {
+    "file": "engine/src/main/java/org/hibernate/validator/internal/constraintvalidators/hv/SafeHtmlValidator.java",
+    "class": "SafeHtmlValidator",
+    "method": "getFragmentAsDocument"
+   },
+   {
+    "file": "engine/src/main/java/org/hibernate/validator/internal/constraintvalidators/hv/SafeHtmlValidator.java",
+    "class": "SafeHtmlValidator",
+    "method": "getFragmentAsDocument"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "engine/src/main/java/org/hibernate/validator/internal/constraintvalidators/hv/SafeHtmlValidator.java": [
+    "private Document getFragmentAsDocument(CharSequence value) {"
+   ]
+  }
+ },
+ "c2431b158fd": {
+  "fix_locations": [
+   {
+    "file": "nifi-nar-bundles/nifi-framework-bundle/nifi-framework/nifi-shell-authorizer/src/main/java/org/apache/nifi/authorization/NssShellCommands.java",
+    "class": "NssShellCommands",
+    "method": "getGroupMembers"
+   },
+   {
+    "file": "nifi-nar-bundles/nifi-framework-bundle/nifi-framework/nifi-shell-authorizer/src/main/java/org/apache/nifi/authorization/OsxShellCommands.java",
+    "class": "OsxShellCommands",
+    "method": "getGroupMembers"
+   },
+   {
+    "file": "nifi-nar-bundles/nifi-framework-bundle/nifi-framework/nifi-shell-authorizer/src/main/java/org/apache/nifi/authorization/RemoteShellCommands.java",
+    "class": "RemoteShellCommands",
+    "method": "getGroupMembers"
+   },
+   {
+    "file": "nifi-nar-bundles/nifi-framework-bundle/nifi-framework/nifi-shell-authorizer/src/main/java/org/apache/nifi/authorization/ShellUserGroupProvider.java",
+    "class": "ShellUserGroupProvider",
+    "method": "onConfigured"
+   },
+   {
+    "file": "nifi-nar-bundles/nifi-framework-bundle/nifi-framework/nifi-shell-authorizer/src/main/java/org/apache/nifi/authorization/ShellUserGroupProvider.java",
+    "class": "ShellUserGroupProvider",
+    "method": "getGroup"
+   },
+   {
+    "file": "nifi-nar-bundles/nifi-framework-bundle/nifi-framework/nifi-shell-authorizer/src/main/java/org/apache/nifi/authorization/ShellUserGroupProvider.java",
+    "class": "ShellUserGroupProvider",
+    "method": "preDestruction"
+   },
+   {
+    "file": "nifi-nar-bundles/nifi-framework-bundle/nifi-framework/nifi-shell-authorizer/src/main/java/org/apache/nifi/authorization/ShellUserGroupProvider.java",
+    "class": "ShellUserGroupProvider",
+    "method": "refreshUsersAndGroups"
+   },
+   {
+    "file": "nifi-nar-bundles/nifi-framework-bundle/nifi-framework/nifi-shell-authorizer/src/main/java/org/apache/nifi/authorization/ShellUserGroupProvider.java",
+    "class": "ShellUserGroupProvider",
+    "method": "getCommandsProvider"
+   },
+   {
+    "file": "nifi-nar-bundles/nifi-framework-bundle/nifi-framework/nifi-shell-authorizer/src/main/java/org/apache/nifi/authorization/ShellUserGroupProvider.java",
+    "class": "ShellUserGroupProvider",
+    "method": "getUserByIdentity"
+   },
+   {
+    "file": "nifi-registry/nifi-registry-core/nifi-registry-framework/src/main/java/org/apache/nifi/registry/security/authorization/shell/NssShellCommands.java",
+    "class": "NssShellCommands",
+    "method": "getGroupMembers"
+   },
+   {
+    "file": "nifi-registry/nifi-registry-core/nifi-registry-framework/src/main/java/org/apache/nifi/registry/security/authorization/shell/OsxShellCommands.java",
+    "class": "OsxShellCommands",
+    "method": "getGroupMembers"
+   },
+   {
+    "file": "nifi-registry/nifi-registry-core/nifi-registry-framework/src/main/java/org/apache/nifi/registry/security/authorization/shell/ShellUserGroupProvider.java",
+    "class": "ShellUserGroupProvider",
+    "method": "getCommandsProvider"
+   },
+   {
+    "file": "nifi-registry/nifi-registry-core/nifi-registry-framework/src/main/java/org/apache/nifi/registry/security/authorization/shell/ShellUserGroupProvider.java",
+    "class": "ShellUserGroupProvider",
+    "method": "getUserByIdentity"
+   },
+   {
+    "file": "nifi-registry/nifi-registry-core/nifi-registry-framework/src/main/java/org/apache/nifi/registry/security/authorization/shell/ShellUserGroupProvider.java",
+    "class": "ShellUserGroupProvider",
+    "method": "getGroup"
+   },
+   {
+    "file": "nifi-registry/nifi-registry-core/nifi-registry-framework/src/main/java/org/apache/nifi/registry/security/authorization/shell/ShellUserGroupProvider.java",
+    "class": "ShellUserGroupProvider",
+    "method": "onConfigured"
+   },
+   {
+    "file": "nifi-registry/nifi-registry-core/nifi-registry-framework/src/main/java/org/apache/nifi/registry/security/authorization/shell/ShellUserGroupProvider.java",
+    "class": "ShellUserGroupProvider",
+    "method": "refreshUsersAndGroups"
+   },
+   {
+    "file": "nifi-registry/nifi-registry-core/nifi-registry-framework/src/main/java/org/apache/nifi/registry/security/authorization/shell/ShellUserGroupProvider.java",
+    "class": "ShellUserGroupProvider",
+    "method": "preDestruction"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "nifi-nar-bundles/nifi-framework-bundle/nifi-framework/nifi-shell-authorizer/src/main/java/org/apache/nifi/authorization/NssShellCommands.java": [
+    "public String getGroupMembers(String groupName) {"
+   ],
+   "nifi-nar-bundles/nifi-framework-bundle/nifi-framework/nifi-shell-authorizer/src/main/java/org/apache/nifi/authorization/OsxShellCommands.java": [
+    "public String getGroupMembers(String groupName) {"
+   ],
+   "nifi-nar-bundles/nifi-framework-bundle/nifi-framework/nifi-shell-authorizer/src/main/java/org/apache/nifi/authorization/RemoteShellCommands.java": [
+    "public String getGroupMembers(String groupName) {"
+   ],
+   "nifi-nar-bundles/nifi-framework-bundle/nifi-framework/nifi-shell-authorizer/src/main/java/org/apache/nifi/authorization/ShellUserGroupProvider.java": [
+    "public User getUserByIdentity(String identity) throws AuthorizationAccessException {",
+    "public Group getGroup(String identifier) throws AuthorizationAccessException {",
+    "public void onConfigured(AuthorizerConfigurationContext configurationContext) throws AuthorizerCreationException {",
+    "public void preDestruction() throws AuthorizerDestructionException {",
+    "public ShellCommandsProvider getCommandsProvider() {",
+    "private void refreshUsersAndGroups() {"
+   ],
+   "nifi-registry/nifi-registry-core/nifi-registry-framework/src/main/java/org/apache/nifi/registry/security/authorization/shell/NssShellCommands.java": [
+    "public String getGroupMembers(String groupName) {"
+   ],
+   "nifi-registry/nifi-registry-core/nifi-registry-framework/src/main/java/org/apache/nifi/registry/security/authorization/shell/OsxShellCommands.java": [
+    "public String getGroupMembers(String groupName) {"
+   ],
+   "nifi-registry/nifi-registry-core/nifi-registry-framework/src/main/java/org/apache/nifi/registry/security/authorization/shell/ShellUserGroupProvider.java": [
+    "public User getUserByIdentity(String identity) throws AuthorizationAccessException {",
+    "public Group getGroup(String identifier) throws AuthorizationAccessException {",
+    "public void onConfigured(AuthorizerConfigurationContext configurationContext) throws SecurityProviderCreationException {",
+    "public void preDestruction() throws SecurityProviderDestructionException {",
+    "public ShellCommandsProvider getCommandsProvider() {",
+    "private void refreshUsersAndGroups() {"
+   ]
+  }
+ },
+ "c84afb2dc47": {
+  "fix_locations": [
+   {
+    "file": "nifi-nar-bundles/nifi-extension-utils/nifi-dbcp-base/src/main/java/org/apache/nifi/dbcp/utils/DBCPProperties.java",
+    "class": "DBCPProperties",
+    "method": ""
+   },
+   {
+    "file": "nifi-nar-bundles/nifi-standard-services/nifi-dbcp-service-bundle/nifi-hikari-dbcp-service/src/main/java/org/apache/nifi/dbcp/HikariCPConnectionPool.java",
+    "class": "HikariCPConnectionPool",
+    "method": ""
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "nifi-nar-bundles/nifi-extension-utils/nifi-dbcp-base/src/main/java/org/apache/nifi/dbcp/utils/DBCPProperties.java": [
+    "public final class DBCPProperties {"
+   ],
+   "nifi-nar-bundles/nifi-standard-services/nifi-dbcp-service-bundle/nifi-hikari-dbcp-service/src/main/java/org/apache/nifi/dbcp/HikariCPConnectionPool.java": [
+    "public class HikariCPConnectionPool extends AbstractControllerService implements DBCPService {"
+   ]
+  }
+ },
+ "cc527d70f9a": {
+  "fix_locations": [
+   {
+    "file": "nifi-nar-bundles/nifi-jms-bundle/nifi-jms-processors/src/main/java/org/apache/nifi/jms/cf/JMSConnectionFactoryProvider.java",
+    "class": "JMSConnectionFactoryProvider",
+    "method": "getSupportedDynamicPropertyDescriptor"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "nifi-nar-bundles/nifi-jms-bundle/nifi-jms-processors/src/main/java/org/apache/nifi/jms/cf/JMSConnectionFactoryProvider.java": [
+    "protected PropertyDescriptor getSupportedDynamicPropertyDescriptor(final String propertyDescriptorName) {"
+   ]
+  }
+ },
+ "c8842f465be": {
+  "fix_locations": [
+   {
+    "file": "web/src/main/java/org/apache/shiro/web/filter/InvalidRequestFilter.java",
+    "class": "InvalidRequestFilter",
+    "method": "setBlockSemicolon"
+   },
+   {
+    "file": "web/src/main/java/org/apache/shiro/web/filter/InvalidRequestFilter.java",
+    "class": "InvalidRequestFilter",
+    "method": "containsSemicolon"
+   },
+   {
+    "file": "web/src/main/java/org/apache/shiro/web/filter/InvalidRequestFilter.java",
+    "class": "InvalidRequestFilter",
+    "method": "onAccessDenied"
+   },
+   {
+    "file": "web/src/main/java/org/apache/shiro/web/filter/InvalidRequestFilter.java",
+    "class": "InvalidRequestFilter",
+    "method": "isValid"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "web/src/main/java/org/apache/shiro/web/filter/InvalidRequestFilter.java": [
+    "private boolean isValid(String uri) {",
+    "protected boolean onAccessDenied(ServletRequest request, ServletResponse response) throws Exception {",
+    "private boolean containsSemicolon(String uri) {",
+    "public void setBlockSemicolon(boolean blockSemicolon) {"
+   ]
+  }
+ },
+ "cd18abace78": {
+  "fix_locations": [
+   {
+    "file": "web/src/main/java/org/apache/shiro/web/filter/InvalidRequestFilter.java",
+    "class": "InvalidRequestFilter",
+    "method": "isNormalized"
+   },
+   {
+    "file": "web/src/main/java/org/apache/shiro/web/filter/InvalidRequestFilter.java",
+    "class": "InvalidRequestFilter",
+    "method": "isAccessAllowed"
+   },
+   {
+    "file": "web/src/main/java/org/apache/shiro/web/filter/InvalidRequestFilter.java",
+    "class": "InvalidRequestFilter",
+    "method": "isValid"
+   },
+   {
+    "file": "web/src/main/java/org/apache/shiro/web/filter/InvalidRequestFilter.java",
+    "class": "InvalidRequestFilter",
+    "method": "containsSemicolon"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "web/src/main/java/org/apache/shiro/web/filter/InvalidRequestFilter.java": [
+    "protected boolean isAccessAllowed(ServletRequest req, ServletResponse response, Object mappedValue) throws Exception {",
+    "private boolean isValid(String uri) {",
+    "private boolean containsSemicolon(String uri) {",
+    "private boolean isNormalized(String path) {"
+   ]
+  }
+ },
+ "cf6916c2463": {
+  "fix_locations": [
+   {
+    "file": "spring-cloud-gateway-server/src/main/java/org/springframework/cloud/gateway/support/ShortcutConfigurable.java",
+    "class": "GatewayEvaluationContext",
+    "method": "getConstructorResolvers"
+   },
+   {
+    "file": "spring-cloud-gateway-server/src/main/java/org/springframework/cloud/gateway/support/ShortcutConfigurable.java",
+    "class": "ShortcutConfigurable",
+    "method": "getValue"
+   }
+  ],
+  "added_methods": [
+   {
+    "file": "spring-cloud-gateway-server/src/main/java/org/springframework/cloud/gateway/support/ShortcutConfigurable.java",
+    "method": "getConstructorResolvers"
+   }
+  ],
+  "declaration_first_lines": {
+   "spring-cloud-gateway-server/src/main/java/org/springframework/cloud/gateway/support/ShortcutConfigurable.java": [
+    "static Object getValue(SpelExpressionParser parser, BeanFactory beanFactory, String entryValue) {"
+   ]
+  }
+ },
+ "c1860ae448f": {
+  "fix_locations": [
+   {
+    "file": "core/src/main/java/com/opensymphony/xwork2/interceptor/StaticParametersInterceptor.java",
+    "class": "StaticParametersInterceptor",
+    "method": "addParametersToContext"
+   },
+   {
+    "file": "core/src/main/java/org/apache/struts2/dispatcher/HttpParameters.java",
+    "class": "Builder",
+    "method": "build"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "core/src/main/java/com/opensymphony/xwork2/interceptor/StaticParametersInterceptor.java": [
+    "protected void addParametersToContext(ActionContext ac, Map<String, ?> newParams) {"
+   ],
+   "core/src/main/java/org/apache/struts2/dispatcher/HttpParameters.java": [
+    "public HttpParameters build() {"
+   ]
+  }
+ },
+ "c0facff9d79": {
+  "fix_locations": [
+   {
+    "file": "spring-beans/src/main/java/org/springframework/beans/CachedIntrospectionResults.java",
+    "class": "CachedIntrospectionResults",
+    "method": "CachedIntrospectionResults"
+   },
+   {
+    "file": "spring-beans/src/main/java/org/springframework/beans/CachedIntrospectionResults.java",
+    "class": "CachedIntrospectionResults",
+    "method": "introspectInterfaces"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "spring-beans/src/main/java/org/springframework/beans/CachedIntrospectionResults.java": [
+    "private CachedIntrospectionResults(Class<?> beanClass) throws BeansException {",
+    "private void introspectInterfaces(Class<?> beanClass, Class<?> currClass) throws IntrospectionException {"
+   ]
+  }
+ },
+ "c485e645127": {
+  "fix_locations": [
+   {
+    "file": "appserver/web/web-core/src/main/java/org/apache/catalina/connector/CoyoteAdapter.java",
+    "class": "CoyoteAdapter",
+    "method": "normalize"
+   },
+   {
+    "file": "appserver/web/web-core/src/main/java/org/apache/catalina/connector/CoyoteAdapter.java",
+    "class": "CoyoteAdapter",
+    "method": "postParseRequest"
+   },
+   {
+    "file": "appserver/web/web-core/src/main/java/org/apache/catalina/connector/CoyoteAdapter.java",
+    "class": "CoyoteAdapter",
+    "method": "normalizeBytes"
+   },
+   {
+    "file": "appserver/web/web-core/src/main/java/org/apache/catalina/connector/CoyoteAdapter.java",
+    "class": "CoyoteAdapter",
+    "method": "copyBytes"
+   },
+   {
+    "file": "appserver/web/web-core/src/main/java/org/apache/catalina/connector/CoyoteAdapter.java",
+    "class": "CoyoteAdapter",
+    "method": "normalizeChars"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "appserver/web/web-core/src/main/java/org/apache/catalina/connector/CoyoteAdapter.java": [
+    "protected boolean postParseRequest(final org.glassfish.grizzly.http.server.Request req,",
+    "public static boolean normalize(MessageBytes uriMB) {",
+    "private static boolean normalizeBytes(MessageBytes uriMB) {",
+    "private static boolean normalizeChars(MessageBytes uriMB) {",
+    "protected static void copyBytes(byte[] b, int dest, int src, int len) {"
+   ]
+  }
+ },
+ "c21fdf00fab": {
+  "fix_locations": [
+   {
+    "file": "tika-app/src/main/java/org/apache/tika/cli/TikaCLI.java",
+    "class": "FileEmbeddedDocumentExtractor",
+    "method": "getOutputFile"
+   },
+   {
+    "file": "tika-app/src/main/java/org/apache/tika/cli/TikaCLI.java",
+    "class": "TikaCLI",
+    "method": "process"
+   },
+   {
+    "file": "tika-app/src/main/java/org/apache/tika/cli/TikaCLI.java",
+    "class": "FileEmbeddedDocumentExtractor",
+    "method": "parseEmbedded"
+   },
+   {
+    "file": "tika-app/src/main/java/org/apache/tika/cli/TikaCLI.java",
+    "class": "NoDocumentXMPMetaHandler",
+    "method": "endDocument"
+   },
+   {
+    "file": "tika-app/src/main/java/org/apache/tika/cli/TikaCLI.java",
+    "class": "NoDocumentMetHandler",
+    "method": "endDocument"
+   },
+   {
+    "file": "tika-app/src/main/java/org/apache/tika/cli/TikaCLI.java",
+    "class": "TikaServer",
+    "method": "processSocketInBackground"
+   },
+   {
+    "file": "tika-app/src/main/java/org/apache/tika/cli/TikaCLI.java",
+    "class": "NoDocumentXMPMetaHandler",
+    "method": "NoDocumentXMPMetaHandler"
+   },
+   {
+    "file": "tika-example/src/main/java/org/apache/tika/example/ExtractEmbeddedFiles.java",
+    "class": "MyEmbeddedDocumentExtractor",
+    "method": "parseEmbedded"
+   },
+   {
+    "file": "tika-server/src/main/java/org/apache/tika/server/resource/UnpackerResource.java",
+    "class": "MyEmbeddedDocumentExtractor",
+    "method": "parseEmbedded"
+   }
+  ],
+  "added_methods": [
+   {
+    "file": "tika-app/src/main/java/org/apache/tika/cli/TikaCLI.java",
+    "method": "getOutputFile"
+   }
+  ],
+  "declaration_first_lines": {
+   "tika-app/src/main/java/org/apache/tika/cli/TikaCLI.java": [
+    "public void endDocument() {",
+    "public void process(String arg) throws Exception {",
+    "public void parseEmbedded(InputStream inputStream, ContentHandler contentHandler, Metadata metadata, boolean outputHtml) throws SAXException, IOException {",
+    "private void processSocketInBackground(final Socket socket) {",
+    "public void endDocument() {",
+    "public NoDocumentXMPMetaHandler(Metadata metadata, PrintWriter writer){",
+    "public void endDocument() throws SAXException",
+    "public void endDocument() throws SAXException {"
+   ],
+   "tika-example/src/main/java/org/apache/tika/example/ExtractEmbeddedFiles.java": [
+    "public void parseEmbedded(InputStream stream, ContentHandler handler, Metadata metadata, boolean outputHtml)"
+   ],
+   "tika-server/src/main/java/org/apache/tika/server/resource/UnpackerResource.java": [
+    "public void parseEmbedded(InputStream inputStream, ContentHandler contentHandler, Metadata metadata, boolean b) throws SAXException, IOException {"
+   ]
+  }
+ },
+ "c1bcb3157fe": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/io/plugins/perfecto/PerfectoBuildWrapper.java",
+    "class": "PerfectoBuildWrapper",
+    "method": "getTunnelId"
+   },
+   {
+    "file": "src/main/java/io/plugins/perfecto/PerfectoBuildWrapper.java",
+    "class": "PerfectoBuildWrapper",
+    "method": "setUp"
+   },
+   {
+    "file": "src/main/java/io/plugins/perfecto/PerfectoBuildWrapper.java",
+    "class": "PerfectoBuildWrapper",
+    "method": "PerfectoBuildWrapper"
+   },
+   {
+    "file": "src/main/java/io/plugins/perfecto/credentials/PerfectoCredentials.java",
+    "class": "DescriptorImpl",
+    "method": "doCheckUserName"
+   },
+   {
+    "file": "src/main/java/io/plugins/perfecto/credentials/PerfectoCredentials.java",
+    "class": "DescriptorImpl",
+    "method": "doAuthenticate"
+   },
+   {
+    "file": "src/main/java/io/plugins/perfecto/credentials/PerfectoCredentials.java",
+    "class": "PerfectoCredentials",
+    "method": "migrateToCredentials"
+   },
+   {
+    "file": "src/main/java/io/plugins/perfecto/credentials/PerfectoCredentials.java",
+    "class": "PerfectoCredentials",
+    "method": "getPassword"
+   },
+   {
+    "file": "src/main/java/io/plugins/perfecto/credentials/PerfectoCredentials.java",
+    "class": "DescriptorImpl",
+    "method": "doCheckApiKey"
+   },
+   {
+    "file": "src/main/java/io/plugins/perfecto/credentials/PerfectoCredentials.java",
+    "class": "PerfectoCredentials",
+    "method": "PerfectoCredentials"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/io/plugins/perfecto/PerfectoBuildWrapper.java": [
+    "public PerfectoBuildWrapper(",
+    "private String getTunnelId(String perfectoConnectLocation, String cloudName, String apiKey, BuildListener listener) throws IOException {",
+    "public Environment setUp(final AbstractBuild build, Launcher launcher, final BuildListener listener) throws IOException, InterruptedException {"
+   ],
+   "src/main/java/io/plugins/perfecto/credentials/PerfectoCredentials.java": [
+    "public PerfectoCredentials(@CheckForNull CredentialsScope scope, @CheckForNull String id, @CheckForNull String userName, @CheckForNull String cloudName,",
+    "public Secret getPassword() {",
+    "public final FormValidation doAuthenticate(@QueryParameter(\"userName\") String userName, @QueryParameter(\"cloudName\") String cloudName,",
+    "public FormValidation doCheckApiKey(@QueryParameter String value) {",
+    "public FormValidation doCheckUserName(@QueryParameter String value) {",
+    "public static String migrateToCredentials(String username, String cloudName, String accessKey, String migratedFrom) throws InterruptedException, IOException {"
+   ]
+  }
+ },
+ "c125565a22c": {
+  "fix_locations": [
+   {
+    "file": "components/camel-mail/src/main/java/org/apache/camel/component/mail/MailBinding.java",
+    "class": "MailBinding",
+    "method": "extractAttachmentsFromMultipart"
+   },
+   {
+    "file": "components/camel-mail/src/main/java/org/apache/camel/component/mail/MailBinding.java",
+    "class": "MailBinding",
+    "method": "extractAttachmentsFromMultipart"
+   },
+   {
+    "file": "components/camel-mail/src/main/java/org/apache/camel/component/mail/MailBinding.java",
+    "class": "MailBinding",
+    "method": "extractAttachmentsFromMultipart"
+   },
+   {
+    "file": "components/camel-mail/src/main/java/org/apache/camel/component/mail/MailBinding.java",
+    "class": "MailBinding",
+    "method": "extractAttachmentsFromMultipart"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "components/camel-mail/src/main/java/org/apache/camel/component/mail/MailBinding.java": [
+    "protected void extractAttachmentsFromMultipart(Multipart mp, Map<String, Attachment> map)"
+   ]
+  }
+ },
+ "cace18fd588": {
+  "fix_locations": [
+   {
+    "file": "camel-core/src/main/java/org/apache/camel/component/file/GenericFileEndpoint.java",
+    "class": "GenericFileEndpoint",
+    "method": "configureMessage"
+   },
+   {
+    "file": "camel-core/src/main/java/org/apache/camel/component/file/GenericFileProducer.java",
+    "class": "GenericFileProducer",
+    "method": "createTempFileName"
+   },
+   {
+    "file": "camel-core/src/main/java/org/apache/camel/component/file/GenericFileProducer.java",
+    "class": "GenericFileProducer",
+    "method": "createFileName"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "camel-core/src/main/java/org/apache/camel/component/file/GenericFileEndpoint.java": [
+    "public void configureMessage(GenericFile<T> file, Message message) {"
+   ],
+   "camel-core/src/main/java/org/apache/camel/component/file/GenericFileProducer.java": [
+    "public String createFileName(Exchange exchange) {",
+    "public String createTempFileName(Exchange exchange, String fileName) {"
+   ]
+  }
+ },
+ "c1987757f2f": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/org/jenkinsci/plugins/workflow/libs/FolderLibraries.java",
+    "class": "ForJob",
+    "method": "forGroup"
+   },
+   {
+    "file": "src/main/java/org/jenkinsci/plugins/workflow/libs/LibraryAdder.java",
+    "class": "LibraryAdder",
+    "method": "retrieve"
+   },
+   {
+    "file": "src/main/java/org/jenkinsci/plugins/workflow/libs/LibraryAdder.java",
+    "class": "LibraryAdder",
+    "method": "findResources"
+   },
+   {
+    "file": "src/main/java/org/jenkinsci/plugins/workflow/libs/LibraryAdder.java",
+    "class": "LibraryAdder",
+    "method": "parse"
+   },
+   {
+    "file": "src/main/java/org/jenkinsci/plugins/workflow/libs/LibraryAdder.java",
+    "class": "LibraryAdder",
+    "method": "add"
+   },
+   {
+    "file": "src/main/java/org/jenkinsci/plugins/workflow/libs/LibraryAdder.java",
+    "class": "LoadedLibraries",
+    "method": "loadScripts"
+   },
+   {
+    "file": "src/main/java/org/jenkinsci/plugins/workflow/libs/LibraryResolver.java",
+    "class": "LibraryResolver",
+    "method": "suggestedConfigurations"
+   },
+   {
+    "file": "src/main/java/org/jenkinsci/plugins/workflow/libs/LibraryStep.java",
+    "class": "Execution",
+    "method": "run"
+   },
+   {
+    "file": "src/main/java/org/jenkinsci/plugins/workflow/libs/LibraryStep.java",
+    "class": "LoadedClasses",
+    "method": "LoadedClasses"
+   },
+   {
+    "file": "src/main/java/org/jenkinsci/plugins/workflow/libs/SCMSourceRetriever.java",
+    "class": "SCMSourceRetriever",
+    "method": "doRetrieve"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/org/jenkinsci/plugins/workflow/libs/FolderLibraries.java": [
+    "private Collection<LibraryConfiguration> forGroup(@CheckForNull ItemGroup<?> group, boolean checkPermission) {"
+   ],
+   "src/main/java/org/jenkinsci/plugins/workflow/libs/LibraryAdder.java": [
+    "@Override public List<Addition> add(CpsFlowExecution execution, List<String> libraries, HashMap<String, Boolean> changelogs) throws Exception {",
+    "static @Nonnull String[] parse(@Nonnull String identifier) {",
+    "static List<URL> retrieve(@Nonnull String name, @Nonnull String version, @Nonnull LibraryRetriever retriever, boolean trusted, Boolean changelog, LibraryCachingConfiguration cachingConfiguration, @Nonnull TaskListener listener, @Nonnull Run<?,?> run, @Nonnull CpsFlowExecution execution, @Nonnull Set<String> variables) throws Exception {",
+    "static @Nonnull Map<String,String> findResources(@Nonnull CpsFlowExecution execution, @Nonnull String name, @CheckForNull String encoding) throws IOException, InterruptedException {",
+    "@Override public Map<String,String> loadScripts(CpsFlowExecution execution) {"
+   ],
+   "src/main/java/org/jenkinsci/plugins/workflow/libs/LibraryResolver.java": [
+    "public @Nonnull Collection<LibraryConfiguration> suggestedConfigurations(@Nonnull ItemGroup<?> group) {"
+   ],
+   "src/main/java/org/jenkinsci/plugins/workflow/libs/LibraryStep.java": [
+    "@Override protected LoadedClasses run() throws Exception {",
+    "LoadedClasses(String library, boolean trusted, Boolean changelog, String prefix, String clazz, String srcUrl) {"
+   ],
+   "src/main/java/org/jenkinsci/plugins/workflow/libs/SCMSourceRetriever.java": [
+    "static void doRetrieve(String name, boolean changelog, @Nonnull SCM scm, String libraryPath, FilePath target, Run<?, ?> run, TaskListener listener) throws Exception {"
+   ]
+  }
+ },
+ "c0b9ed91efe": {
+  "fix_locations": [
+   {
+    "file": "core/src/main/java/org/owasp/dependencycheck/analyzer/ArchiveAnalyzer.java",
+    "class": "ArchiveAnalyzer",
+    "method": "extractFiles"
+   },
+   {
+    "file": "core/src/main/java/org/owasp/dependencycheck/analyzer/ArchiveAnalyzer.java",
+    "class": "ArchiveAnalyzer",
+    "method": "extractArchive"
+   },
+   {
+    "file": "core/src/main/java/org/owasp/dependencycheck/utils/ExtractionUtil.java",
+    "class": "ExtractionUtil",
+    "method": "extractFiles"
+   },
+   {
+    "file": "core/src/main/java/org/owasp/dependencycheck/utils/ExtractionUtil.java",
+    "class": "ExtractionUtil",
+    "method": "extractGzip"
+   },
+   {
+    "file": "core/src/main/java/org/owasp/dependencycheck/utils/ExtractionUtil.java",
+    "class": "ExtractionUtil",
+    "method": "extractArchive"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "core/src/main/java/org/owasp/dependencycheck/analyzer/ArchiveAnalyzer.java": [
+    "private void extractFiles(File archive, File destination, Engine engine) throws AnalysisException {",
+    "private void extractArchive(ArchiveInputStream input, File destination, Engine engine) throws ArchiveExtractionException {"
+   ],
+   "core/src/main/java/org/owasp/dependencycheck/utils/ExtractionUtil.java": [
+    "public static void extractFiles(File archive, File extractTo, Engine engine) throws ExtractionException {",
+    "private static void extractArchive(ArchiveInputStream input,",
+    "public static void extractGzip(File file) throws FileNotFoundException, IOException {"
+   ]
+  }
+ },
+ "c9e48576994": {
+  "fix_locations": [
+   {
+    "file": "undertow/src/main/java/org/wildfly/extension/undertow/deployment/ServletResourceManager.java",
+    "class": "ServletResourceManager",
+    "method": "getResource"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "undertow/src/main/java/org/wildfly/extension/undertow/deployment/ServletResourceManager.java": [
+    "public Resource getResource(final String path) throws IOException {"
+   ]
+  }
+ },
+ "c550eb45a84": {
+  "fix_locations": [
+   {
+    "file": "spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/notify/DingTalkNotifier.java",
+    "class": "DingTalkNotifier",
+    "method": "getText"
+   },
+   {
+    "file": "spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/notify/DingTalkNotifier.java",
+    "class": "DingTalkNotifier",
+    "method": "getSign"
+   },
+   {
+    "file": "spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/notify/DiscordNotifier.java",
+    "class": "DiscordNotifier",
+    "method": "createContent"
+   },
+   {
+    "file": "spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/notify/HipchatNotifier.java",
+    "class": "HipchatNotifier",
+    "method": "buildUrl"
+   },
+   {
+    "file": "spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/notify/HipchatNotifier.java",
+    "class": "HipchatNotifier",
+    "method": "createHipChatNotification"
+   },
+   {
+    "file": "spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/notify/HipchatNotifier.java",
+    "class": "HipchatNotifier",
+    "method": "getMessage"
+   },
+   {
+    "file": "spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/notify/HipchatNotifier.java",
+    "class": "HipchatNotifier",
+    "method": "getColor"
+   },
+   {
+    "file": "spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/notify/HipchatNotifier.java",
+    "class": "HipchatNotifier",
+    "method": "setUrl"
+   },
+   {
+    "file": "spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/notify/HipchatNotifier.java",
+    "class": "HipchatNotifier",
+    "method": "setAuthToken"
+   },
+   {
+    "file": "spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/notify/HipchatNotifier.java",
+    "class": "HipchatNotifier",
+    "method": "setRoomId"
+   },
+   {
+    "file": "spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/notify/HipchatNotifier.java",
+    "class": "HipchatNotifier",
+    "method": "setNotify"
+   },
+   {
+    "file": "spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/notify/HipchatNotifier.java",
+    "class": "HipchatNotifier",
+    "method": "setDescription"
+   },
+   {
+    "file": "spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/notify/LetsChatNotifier.java",
+    "class": "LetsChatNotifier",
+    "method": "getText"
+   },
+   {
+    "file": "spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/notify/MicrosoftTeamsNotifier.java",
+    "class": "MicrosoftTeamsNotifier",
+    "method": "doNotify"
+   },
+   {
+    "file": "spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/notify/MicrosoftTeamsNotifier.java",
+    "class": "MicrosoftTeamsNotifier",
+    "method": "createMessage"
+   },
+   {
+    "file": "spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/notify/MicrosoftTeamsNotifier.java",
+    "class": "MicrosoftTeamsNotifier",
+    "method": "getWebhookUrl"
+   },
+   {
+    "file": "spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/notify/OpsGenieNotifier.java",
+    "class": "OpsGenieNotifier",
+    "method": "getDescription"
+   },
+   {
+    "file": "spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/notify/OpsGenieNotifier.java",
+    "class": "OpsGenieNotifier",
+    "method": "buildUrl"
+   },
+   {
+    "file": "spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/notify/OpsGenieNotifier.java",
+    "class": "OpsGenieNotifier",
+    "method": "getMessage"
+   },
+   {
+    "file": "spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/notify/OpsGenieNotifier.java",
+    "class": "OpsGenieNotifier",
+    "method": "getMessage"
+   },
+   {
+    "file": "spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/notify/OpsGenieNotifier.java",
+    "class": "OpsGenieNotifier",
+    "method": "setApiKey"
+   },
+   {
+    "file": "spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/notify/PagerdutyNotifier.java",
+    "class": "PagerdutyNotifier",
+    "method": "getDescription"
+   },
+   {
+    "file": "spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/notify/PagerdutyNotifier.java",
+    "class": "PagerdutyNotifier",
+    "method": "setUrl"
+   },
+   {
+    "file": "spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/notify/PagerdutyNotifier.java",
+    "class": "PagerdutyNotifier",
+    "method": "setClient"
+   },
+   {
+    "file": "spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/notify/PagerdutyNotifier.java",
+    "class": "PagerdutyNotifier",
+    "method": "setClientUrl"
+   },
+   {
+    "file": "spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/notify/PagerdutyNotifier.java",
+    "class": "PagerdutyNotifier",
+    "method": "setServiceKey"
+   },
+   {
+    "file": "spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/notify/PagerdutyNotifier.java",
+    "class": "PagerdutyNotifier",
+    "method": "setDescription"
+   },
+   {
+    "file": "spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/notify/SlackNotifier.java",
+    "class": "SlackNotifier",
+    "method": "getText"
+   },
+   {
+    "file": "spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/notify/TelegramNotifier.java",
+    "class": "TelegramNotifier",
+    "method": "getText"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/notify/DingTalkNotifier.java": [
+    "private Object getText(InstanceEvent event, Instance instance) {",
+    "private String getSign(Long timestamp) {"
+   ],
+   "spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/notify/DiscordNotifier.java": [
+    "protected String createContent(InstanceEvent event, Instance instance) {"
+   ],
+   "spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/notify/HipchatNotifier.java": [
+    "protected String buildUrl() {",
+    "protected HttpEntity<Map<String, Object>> createHipChatNotification(InstanceEvent event, Instance instance) {",
+    "protected String getMessage(InstanceEvent event, Instance instance) {",
+    "protected String getColor(InstanceEvent event) {",
+    "public void setUrl(@Nullable URI url) {",
+    "public void setAuthToken(@Nullable String authToken) {",
+    "public void setRoomId(@Nullable String roomId) {",
+    "public void setNotify(boolean notify) {",
+    "public void setDescription(String description) {"
+   ],
+   "spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/notify/LetsChatNotifier.java": [
+    "protected String getText(InstanceEvent event, Instance instance) {"
+   ],
+   "spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/notify/MicrosoftTeamsNotifier.java": [
+    "protected Mono<Void> doNotify(InstanceEvent event, Instance instance) {",
+    "protected Message createMessage(Instance instance, String registeredTitle, String activitySubtitle,",
+    "public URI getWebhookUrl() {"
+   ],
+   "spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/notify/OpsGenieNotifier.java": [
+    "protected String buildUrl(InstanceEvent event, Instance instance) {",
+    "protected String getMessage(InstanceEvent event, Instance instance) {",
+    "protected String getDescription(InstanceEvent event, Instance instance) {",
+    "public void setApiKey(@Nullable String apiKey) {",
+    "public String getMessage() {"
+   ],
+   "spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/notify/PagerdutyNotifier.java": [
+    "protected String getDescription(InstanceEvent event, Instance instance) {",
+    "public void setUrl(URI url) {",
+    "public void setClient(@Nullable String client) {",
+    "public void setClientUrl(@Nullable URI clientUrl) {",
+    "public void setServiceKey(@Nullable String serviceKey) {",
+    "public void setDescription(String description) {"
+   ],
+   "spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/notify/SlackNotifier.java": [
+    "protected String getText(InstanceEvent event, Instance instance) {"
+   ],
+   "spring-boot-admin-server/src/main/java/de/codecentric/boot/admin/server/notify/TelegramNotifier.java": [
+    "protected String getText(InstanceEvent event, Instance instance) {"
+   ]
+  }
+ },
+ "ce24caeb213": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/org/apache/sling/servlets/resolver/internal/SlingScriptResolverImpl.java",
+    "class": "SlingScriptResolverImpl",
+    "method": "findScript"
+   },
+   {
+    "file": "src/main/java/org/apache/sling/servlets/resolver/internal/SlingServletResolver.java",
+    "class": "SlingServletResolver",
+    "method": "isPathAllowed"
+   },
+   {
+    "file": "src/main/java/org/apache/sling/servlets/resolver/internal/SlingServletResolver.java",
+    "class": "SlingServletResolver",
+    "method": "resolveServletInternal"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/org/apache/sling/servlets/resolver/internal/SlingScriptResolverImpl.java": [
+    "public SlingScript findScript(final ResourceResolver resourceResolver, final String name)"
+   ],
+   "src/main/java/org/apache/sling/servlets/resolver/internal/SlingServletResolver.java": [
+    "private Servlet resolveServletInternal(final SlingHttpServletRequest request,",
+    "public static boolean isPathAllowed(final String path, final String[] executionPaths) {"
+   ]
+  }
+ },
+ "cadf7438c5e": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/org/jenkinsci/plugins/workflow/cps/CpsScmFlowDefinition.java",
+    "class": "CpsScmFlowDefinition",
+    "method": "CpsScmFlowDefinition"
+   },
+   {
+    "file": "src/main/java/org/jenkinsci/plugins/workflow/cps/CpsScmFlowDefinition.java",
+    "class": "CpsScmFlowDefinition",
+    "method": "create"
+   },
+   {
+    "file": "src/main/java/org/jenkinsci/plugins/workflow/cps/DSL.java",
+    "class": "DSL",
+    "method": "logInterpolationWarnings"
+   },
+   {
+    "file": "src/main/java/org/jenkinsci/plugins/workflow/cps/CpsScmFlowDefinition.java",
+    "class": "CpsScmFlowDefinition",
+    "method": "getFilePathWithSuffix"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/org/jenkinsci/plugins/workflow/cps/CpsScmFlowDefinition.java": [
+    "@DataBoundConstructor public CpsScmFlowDefinition(SCM scm, String scriptPath) {",
+    "@Override public CpsFlowExecution create(FlowExecutionOwner owner, TaskListener listener, List<? extends Action> actions) throws Exception {",
+    "private FilePath getFilePathWithSuffix(FilePath baseWorkspace) {"
+   ],
+   "src/main/java/org/jenkinsci/plugins/workflow/cps/DSL.java": [
+    "private void logInterpolationWarnings(String stepName, @CheckForNull ArgumentsActionImpl argumentsAction, Set<String> interpolatedStrings, @CheckForNull EnvVars envVars, @Nonnull Set<String> sensitiveVariables, TaskListener listener) throws IOException {"
+   ]
+  }
+ },
+ "c4d67e3f456": {
+  "fix_locations": [
+   {
+    "file": "dolphinscheduler-server/src/main/java/org/apache/dolphinscheduler/server/log/LoggerRequestProcessor.java",
+    "class": "LoggerRequestProcessor",
+    "method": "checkPathSecurity"
+   }
+  ],
+  "added_methods": [
+   {
+    "file": "dolphinscheduler-server/src/main/java/org/apache/dolphinscheduler/server/log/LoggerRequestProcessor.java",
+    "method": "checkPathSecurity"
+   }
+  ],
+  "declaration_first_lines": {
+   "dolphinscheduler-server/src/main/java/org/apache/dolphinscheduler/server/log/LoggerRequestProcessor.java": []
+  }
+ },
+ "cbdf02180e2": {
+  "fix_locations": [
+   {
+    "file": "dolphinscheduler-api/src/main/java/org/apache/dolphinscheduler/api/service/impl/ResourcesServiceImpl.java",
+    "class": "ResourcesServiceImpl",
+    "method": "createDirectory"
+   },
+   {
+    "file": "dolphinscheduler-api/src/main/java/org/apache/dolphinscheduler/api/service/impl/ResourcesServiceImpl.java",
+    "class": "ResourcesServiceImpl",
+    "method": "verifyFile"
+   },
+   {
+    "file": "dolphinscheduler-api/src/main/java/org/apache/dolphinscheduler/api/service/impl/ResourcesServiceImpl.java",
+    "class": "ResourcesServiceImpl",
+    "method": "onlineCreateResource"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "dolphinscheduler-api/src/main/java/org/apache/dolphinscheduler/api/service/impl/ResourcesServiceImpl.java": [
+    "public Result<Object> createDirectory(User loginUser,",
+    "private Result<Object> verifyFile(String name, ResourceType type, MultipartFile file) {",
+    "public Result<Object> onlineCreateResource(User loginUser, ResourceType type, String fileName, String fileSuffix, String desc, String content,int pid,String currentDir) {"
+   ]
+  }
+ },
+ "cfe9f7742c2": {
+  "fix_locations": [
+   {
+    "file": "dolphinscheduler-api/src/main/java/org/apache/dolphinscheduler/api/controller/K8sNamespaceController.java",
+    "class": "K8sNamespaceController",
+    "method": "createNamespace"
+   },
+   {
+    "file": "dolphinscheduler-api/src/main/java/org/apache/dolphinscheduler/api/k8s/K8sClientService.java",
+    "class": "K8sClientService",
+    "method": "upsertNamespaceAndResourceToK8s"
+   },
+   {
+    "file": "dolphinscheduler-api/src/main/java/org/apache/dolphinscheduler/api/k8s/K8sClientService.java",
+    "class": "K8sClientService",
+    "method": "deleteNamespaceToK8s"
+   },
+   {
+    "file": "dolphinscheduler-api/src/main/java/org/apache/dolphinscheduler/api/service/impl/K8SNamespaceServiceImpl.java",
+    "class": "K8SNamespaceServiceImpl",
+    "method": "updateK8sNamespace"
+   },
+   {
+    "file": "dolphinscheduler-api/src/main/java/org/apache/dolphinscheduler/api/service/impl/K8SNamespaceServiceImpl.java",
+    "class": "K8SNamespaceServiceImpl",
+    "method": "queryListPaging"
+   },
+   {
+    "file": "dolphinscheduler-api/src/main/java/org/apache/dolphinscheduler/api/service/impl/K8SNamespaceServiceImpl.java",
+    "class": "K8SNamespaceServiceImpl",
+    "method": "createK8sNamespace"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "dolphinscheduler-api/src/main/java/org/apache/dolphinscheduler/api/controller/K8sNamespaceController.java": [
+    "public Result createNamespace(@Parameter(hidden = true) @RequestAttribute(value = Constants.SESSION_USER) User loginUser,"
+   ],
+   "dolphinscheduler-api/src/main/java/org/apache/dolphinscheduler/api/k8s/K8sClientService.java": [
+    "public ResourceQuota upsertNamespaceAndResourceToK8s(K8sNamespace k8sNamespace,",
+    "public Optional<Namespace> deleteNamespaceToK8s(String name, Long clusterCode) throws RemotingException {"
+   ],
+   "dolphinscheduler-api/src/main/java/org/apache/dolphinscheduler/api/service/impl/K8SNamespaceServiceImpl.java": [
+    "public Result queryListPaging(User loginUser, String searchVal, Integer pageNo, Integer pageSize) {",
+    "public Map<String, Object> createK8sNamespace(User loginUser, String namespace, Long clusterCode, Double limitsCpu,",
+    "public Map<String, Object> updateK8sNamespace(User loginUser, int id, String userName, Double limitsCpu,"
+   ]
+  }
+ },
+ "cd8f37c1ab8": {
+  "fix_locations": [
+   {
+    "file": "dolphinscheduler-datasource-plugin/dolphinscheduler-datasource-mysql/src/main/java/org/apache/dolphinscheduler/plugin/datasource/mysql/param/MySQLDataSourceProcessor.java",
+    "class": "MySQLDataSourceProcessor",
+    "method": "checkKeyIsLegitimate"
+   },
+   {
+    "file": "dolphinscheduler-datasource-plugin/dolphinscheduler-datasource-mysql/src/main/java/org/apache/dolphinscheduler/plugin/datasource/mysql/param/MySQLDataSourceProcessor.java",
+    "class": "MySQLDataSourceProcessor",
+    "method": "getConnection"
+   },
+   {
+    "file": "dolphinscheduler-datasource-plugin/dolphinscheduler-datasource-mysql/src/main/java/org/apache/dolphinscheduler/plugin/datasource/mysql/param/MySQLDataSourceProcessor.java",
+    "class": "MySQLDataSourceProcessor",
+    "method": "getJdbcUrl"
+   },
+   {
+    "file": "dolphinscheduler-datasource-plugin/dolphinscheduler-datasource-mysql/src/main/java/org/apache/dolphinscheduler/plugin/datasource/mysql/param/MySQLDataSourceProcessor.java",
+    "class": "MySQLDataSourceProcessor",
+    "method": "transformOther"
+   },
+   {
+    "file": "dolphinscheduler-datasource-plugin/dolphinscheduler-datasource-mysql/src/main/java/org/apache/dolphinscheduler/plugin/datasource/mysql/param/MySQLDataSourceProcessor.java",
+    "class": "MySQLDataSourceProcessor",
+    "method": "getValidationQuery"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "dolphinscheduler-datasource-plugin/dolphinscheduler-datasource-mysql/src/main/java/org/apache/dolphinscheduler/plugin/datasource/mysql/param/MySQLDataSourceProcessor.java": [
+    "public String getValidationQuery() {",
+    "public String getJdbcUrl(ConnectionParam connectionParam) {",
+    "public Connection getConnection(ConnectionParam connectionParam) throws ClassNotFoundException, SQLException {",
+    "private String transformOther(Map<String, String> paramMap) {",
+    "private static boolean checkKeyIsLegitimate(String key) {"
+   ]
+  }
+ },
+ "c7949f44949": {
+  "fix_locations": [
+   {
+    "file": "yamcs-core/src/main/java/org/yamcs/yarch/FileSystemBucket.java",
+    "class": "FileSystemBucket",
+    "method": "putObject"
+   },
+   {
+    "file": "yamcs-core/src/main/java/org/yamcs/yarch/FileSystemBucket.java",
+    "class": "FileSystemBucket",
+    "method": "getObject"
+   },
+   {
+    "file": "yamcs-core/src/main/java/org/yamcs/yarch/FileSystemBucket.java",
+    "class": "FileSystemBucket",
+    "method": "deleteObject"
+   },
+   {
+    "file": "yamcs-core/src/main/java/org/yamcs/yarch/FileSystemBucket.java",
+    "class": "FileSystemBucket",
+    "method": "findObject"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "yamcs-core/src/main/java/org/yamcs/yarch/FileSystemBucket.java": [
+    "public void putObject(String objectName, String contentType, Map<String, String> metadata, byte[] objectData)",
+    "public byte[] getObject(String objectName) throws IOException {",
+    "public void deleteObject(String objectName) throws IOException {",
+    "public ObjectProperties findObject(String objectName) throws IOException {"
+   ]
+  }
+ },
+ "c50be359e12": {
+  "fix_locations": [
+   {
+    "file": "yamcs-core/src/main/java/org/yamcs/yarch/FileSystemBucket.java",
+    "class": "FileSystemBucket",
+    "method": "putObject"
+   },
+   {
+    "file": "yamcs-core/src/main/java/org/yamcs/yarch/FileSystemBucket.java",
+    "class": "FileSystemBucket",
+    "method": "getObject"
+   },
+   {
+    "file": "yamcs-core/src/main/java/org/yamcs/yarch/FileSystemBucket.java",
+    "class": "FileSystemBucket",
+    "method": "deleteObject"
+   },
+   {
+    "file": "yamcs-core/src/main/java/org/yamcs/yarch/FileSystemBucket.java",
+    "class": "FileSystemBucket",
+    "method": "findObject"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "yamcs-core/src/main/java/org/yamcs/yarch/FileSystemBucket.java": [
+    "public void putObject(String objectName, String contentType, Map<String, String> metadata, byte[] objectData)",
+    "public byte[] getObject(String objectName) throws IOException {",
+    "public void deleteObject(String objectName) throws IOException {",
+    "public ObjectProperties findObject(String objectName) throws IOException {"
+   ]
+  }
+ },
+ "ce07ae15c99": {
+  "fix_locations": [
+   {
+    "file": "testng-core/src/main/java/org/testng/JarFileUtils.java",
+    "class": "JarFileUtils",
+    "method": "testngXmlExistsInJar"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "testng-core/src/main/java/org/testng/JarFileUtils.java": [
+    "private boolean testngXmlExistsInJar(File jarFile, List<String> classes) throws IOException {"
+   ]
+  }
+ },
+ "c0f131cf499": {
+  "fix_locations": [
+   {
+    "file": "retrofit/src/main/java/retrofit2/RequestBuilder.java",
+    "class": "RequestBuilder",
+    "method": "RequestBuilder"
+   },
+   {
+    "file": "retrofit/src/main/java/retrofit2/RequestBuilder.java",
+    "class": "RequestBuilder",
+    "method": "addPathParam"
+   },
+   {
+    "file": "retrofit/src/main/java/retrofit2/RequestBuilder.java",
+    "class": "RequestBuilder",
+    "method": "canonicalizeForPath"
+   },
+   {
+    "file": "retrofit/src/main/java/retrofit2/RequestBuilder.java",
+    "class": "RequestBuilder",
+    "method": "canonicalizeForPath"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "retrofit/src/main/java/retrofit2/RequestBuilder.java": [
+    "RequestBuilder(String method, HttpUrl baseUrl, @Nullable String relativeUrl,",
+    "void addPathParam(String name, String value, boolean encoded) {",
+    "private static String canonicalizeForPath(String input, boolean alreadyEncoded) {",
+    "private static void canonicalizeForPath(Buffer out, String input, int pos, int limit,"
+   ]
+  }
+ },
+ "c4641540f79": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/org/jenkinsci/plugins/workflow/multibranch/ReadTrustedStep.java",
+    "class": "ReadTrustedStep",
+    "method": "getPath"
+   },
+   {
+    "file": "src/main/java/org/jenkinsci/plugins/workflow/multibranch/ReadTrustedStep.java",
+    "class": "Execution",
+    "method": "getFilePathSuffix"
+   },
+   {
+    "file": "src/main/java/org/jenkinsci/plugins/workflow/multibranch/ReadTrustedStep.java",
+    "class": "Execution",
+    "method": "run"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/org/jenkinsci/plugins/workflow/multibranch/ReadTrustedStep.java": [
+    "public String getPath() {",
+    "@Override protected String run() throws Exception {",
+    "private String getFilePathSuffix() {"
+   ]
+  }
+ },
+ "c789c42bcc9": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/net/sf/mpxj/common/InputStreamHelper.java",
+    "class": "InputStreamHelper",
+    "method": "processZipStream"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/net/sf/mpxj/common/InputStreamHelper.java": [
+    "private static void processZipStream(File dir, InputStream inputStream) throws IOException"
+   ]
+  }
+ },
+ "c65c0533ce1": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/org/owasp/esapi/reference/DefaultValidator.java",
+    "class": "DefaultValidator",
+    "method": "getValidDirectoryPath"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/org/owasp/esapi/reference/DefaultValidator.java": [
+    "public String getValidDirectoryPath(String context, String input, File parent, boolean allowNull) throws ValidationException, IntrusionException {"
+   ]
+  }
+ },
+ "ce049674bdd": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/org/owasp/esapi/reference/DefaultValidator.java",
+    "class": "DefaultValidator",
+    "method": "isValidHTTPRequestParameterSet"
+   },
+   {
+    "file": "src/main/java/org/owasp/esapi/reference/DefaultValidator.java",
+    "class": "DefaultValidator",
+    "method": "isValidSafeHTML"
+   },
+   {
+    "file": "src/main/java/org/owasp/esapi/reference/DefaultValidator.java",
+    "class": "DefaultValidator",
+    "method": "isValidFileName"
+   },
+   {
+    "file": "src/main/java/org/owasp/esapi/reference/DefaultValidator.java",
+    "class": "DefaultValidator",
+    "method": "isValidFileContent"
+   },
+   {
+    "file": "src/main/java/org/owasp/esapi/reference/DefaultValidator.java",
+    "class": "DefaultValidator",
+    "method": "safeReadLine"
+   },
+   {
+    "file": "src/main/java/org/owasp/esapi/reference/DefaultValidator.java",
+    "class": "DefaultValidator",
+    "method": "isValidDouble"
+   },
+   {
+    "file": "src/main/java/org/owasp/esapi/reference/DefaultValidator.java",
+    "class": "DefaultValidator",
+    "method": "isValidFileUpload"
+   },
+   {
+    "file": "src/main/java/org/owasp/esapi/reference/DefaultValidator.java",
+    "class": "DefaultValidator",
+    "method": "isValidDirectoryPath"
+   },
+   {
+    "file": "src/main/java/org/owasp/esapi/reference/DefaultValidator.java",
+    "class": "DefaultValidator",
+    "method": "isValidInteger"
+   },
+   {
+    "file": "src/main/java/org/owasp/esapi/reference/DefaultValidator.java",
+    "class": "DefaultValidator",
+    "method": "getValidDirectoryPath"
+   },
+   {
+    "file": "src/main/java/org/owasp/esapi/reference/DefaultValidator.java",
+    "class": "DefaultValidator",
+    "method": "getValidFileContent"
+   },
+   {
+    "file": "src/main/java/org/owasp/esapi/reference/DefaultValidator.java",
+    "class": "DefaultValidator",
+    "method": "getValidInput"
+   },
+   {
+    "file": "src/main/java/org/owasp/esapi/reference/DefaultValidator.java",
+    "class": "DefaultValidator",
+    "method": "getValidPrintable"
+   },
+   {
+    "file": "src/main/java/org/owasp/esapi/reference/DefaultValidator.java",
+    "class": "DefaultValidator",
+    "method": "getValidInteger"
+   },
+   {
+    "file": "src/main/java/org/owasp/esapi/reference/DefaultValidator.java",
+    "class": "DefaultValidator",
+    "method": "getValidListItem"
+   },
+   {
+    "file": "src/main/java/org/owasp/esapi/reference/DefaultValidator.java",
+    "class": "DefaultValidator",
+    "method": "isValidInput"
+   },
+   {
+    "file": "src/main/java/org/owasp/esapi/reference/DefaultValidator.java",
+    "class": "DefaultValidator",
+    "method": "isValidSafeHTML"
+   },
+   {
+    "file": "src/main/java/org/owasp/esapi/reference/DefaultValidator.java",
+    "class": "DefaultValidator",
+    "method": "isValidHTTPRequestParameterSet"
+   },
+   {
+    "file": "src/main/java/org/owasp/esapi/reference/DefaultValidator.java",
+    "class": "DefaultValidator",
+    "method": "assertValidFileUpload"
+   },
+   {
+    "file": "src/main/java/org/owasp/esapi/reference/DefaultValidator.java",
+    "class": "DefaultValidator",
+    "method": "getValidListItem"
+   },
+   {
+    "file": "src/main/java/org/owasp/esapi/reference/DefaultValidator.java",
+    "class": "DefaultValidator",
+    "method": "isValidInteger"
+   },
+   {
+    "file": "src/main/java/org/owasp/esapi/reference/DefaultValidator.java",
+    "class": "DefaultValidator",
+    "method": "isValidURI"
+   },
+   {
+    "file": "src/main/java/org/owasp/esapi/reference/DefaultValidator.java",
+    "class": "DefaultValidator",
+    "method": "getValidFileName"
+   },
+   {
+    "file": "src/main/java/org/owasp/esapi/reference/DefaultValidator.java",
+    "class": "DefaultValidator",
+    "method": "getValidFileContent"
+   },
+   {
+    "file": "src/main/java/org/owasp/esapi/reference/DefaultValidator.java",
+    "class": "DefaultValidator",
+    "method": "isValidFileContent"
+   },
+   {
+    "file": "src/main/java/org/owasp/esapi/reference/DefaultValidator.java",
+    "class": "DefaultValidator",
+    "method": "getValidFileName"
+   },
+   {
+    "file": "src/main/java/org/owasp/esapi/reference/DefaultValidator.java",
+    "class": "DefaultValidator",
+    "method": "isValidPrintable"
+   },
+   {
+    "file": "src/main/java/org/owasp/esapi/reference/DefaultValidator.java",
+    "class": "DefaultValidator",
+    "method": "getValidSafeHTML"
+   },
+   {
+    "file": "src/main/java/org/owasp/esapi/reference/DefaultValidator.java",
+    "class": "DefaultValidator",
+    "method": "getValidDouble"
+   },
+   {
+    "file": "src/main/java/org/owasp/esapi/reference/DefaultValidator.java",
+    "class": "DefaultValidator",
+    "method": "isValidFileName"
+   },
+   {
+    "file": "src/main/java/org/owasp/esapi/reference/DefaultValidator.java",
+    "class": "DefaultValidator",
+    "method": "isValidPrintable"
+   },
+   {
+    "file": "src/main/java/org/owasp/esapi/reference/DefaultValidator.java",
+    "class": "DefaultValidator",
+    "method": "getValidDate"
+   },
+   {
+    "file": "src/main/java/org/owasp/esapi/reference/DefaultValidator.java",
+    "class": "DefaultValidator",
+    "method": "getValidNumber"
+   },
+   {
+    "file": "src/main/java/org/owasp/esapi/reference/DefaultValidator.java",
+    "class": "DefaultValidator",
+    "method": "getValidPrintable"
+   },
+   {
+    "file": "src/main/java/org/owasp/esapi/reference/DefaultValidator.java",
+    "class": "DefaultValidator",
+    "method": "getValidPrintable"
+   },
+   {
+    "file": "src/main/java/org/owasp/esapi/reference/DefaultValidator.java",
+    "class": "DefaultValidator",
+    "method": "assertValidHTTPRequestParameterSet"
+   },
+   {
+    "file": "src/main/java/org/owasp/esapi/reference/DefaultValidator.java",
+    "class": "DefaultValidator",
+    "method": "isValidNumber"
+   },
+   {
+    "file": "src/main/java/org/owasp/esapi/reference/DefaultValidator.java",
+    "class": "DefaultValidator",
+    "method": "assertValidHTTPRequestParameterSet"
+   },
+   {
+    "file": "src/main/java/org/owasp/esapi/reference/DefaultValidator.java",
+    "class": "DefaultValidator",
+    "method": "getValidCreditCard"
+   },
+   {
+    "file": "src/main/java/org/owasp/esapi/reference/DefaultValidator.java",
+    "class": "DefaultValidator",
+    "method": "isValidPrintable"
+   },
+   {
+    "file": "src/main/java/org/owasp/esapi/reference/DefaultValidator.java",
+    "class": "DefaultValidator",
+    "method": "getValidDate"
+   },
+   {
+    "file": "src/main/java/org/owasp/esapi/reference/DefaultValidator.java",
+    "class": "DefaultValidator",
+    "method": "getValidInteger"
+   },
+   {
+    "file": "src/main/java/org/owasp/esapi/reference/DefaultValidator.java",
+    "class": "DefaultValidator",
+    "method": "isValidDirectoryPath"
+   },
+   {
+    "file": "src/main/java/org/owasp/esapi/reference/DefaultValidator.java",
+    "class": "DefaultValidator",
+    "method": "getValidSafeHTML"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/org/owasp/esapi/reference/DefaultValidator.java": [
+    "public boolean isValidInput(String context, String input, String type, int maxLength, boolean allowNull, boolean canonicalize, ValidationErrorList errors) throws IntrusionException {",
+    "public String getValidInput(String context, String input, String type, int maxLength, boolean allowNull, boolean canonicalize) throws ValidationException {",
+    "public Date getValidDate(String context, String input, DateFormat format, boolean allowNull) throws ValidationException, IntrusionException {",
+    "public Date getValidDate(String context, String input, DateFormat format, boolean allowNull, ValidationErrorList errors) throws IntrusionException {",
+    "public boolean isValidSafeHTML(String context, String input, int maxLength, boolean allowNull) throws IntrusionException {",
+    "public boolean isValidSafeHTML(String context, String input, int maxLength, boolean allowNull, ValidationErrorList errors) throws IntrusionException {",
+    "public String getValidSafeHTML( String context, String input, int maxLength, boolean allowNull ) throws ValidationException, IntrusionException {",
+    "public String getValidSafeHTML(String context, String input, int maxLength, boolean allowNull, ValidationErrorList errors) throws IntrusionException {",
+    "public String getValidCreditCard(String context, String input, boolean allowNull, ValidationErrorList errors) throws IntrusionException {",
+    "public boolean isValidDirectoryPath(String context, String input, File parent, boolean allowNull) throws IntrusionException {",
+    "public boolean isValidDirectoryPath(String context, String input, File parent, boolean allowNull, ValidationErrorList errors) throws IntrusionException {",
+    "public String getValidDirectoryPath(String context, String input, File parent, boolean allowNull) throws ValidationException, IntrusionException {",
+    "public boolean isValidFileName(String context, String input, boolean allowNull) throws IntrusionException {",
+    "public boolean isValidFileName(String context, String input, List<String> allowedExtensions, boolean allowNull) throws IntrusionException {",
+    "public String getValidFileName(String context, String input, List<String> allowedExtensions, boolean allowNull) throws ValidationException, IntrusionException {",
+    "public String getValidFileName(String context, String input, List<String> allowedParameters, boolean allowNull, ValidationErrorList errors) throws IntrusionException {",
+    "public boolean isValidNumber(String context, String input, long minValue, long maxValue, boolean allowNull, ValidationErrorList errors) throws IntrusionException {",
+    "public Double getValidNumber(String context, String input, long minValue, long maxValue, boolean allowNull, ValidationErrorList errors) throws IntrusionException {",
+    "public boolean isValidDouble(String context, String input, double minValue, double maxValue, boolean allowNull, ValidationErrorList errors) throws IntrusionException {",
+    "public Double getValidDouble(String context, String input, double minValue, double maxValue, boolean allowNull, ValidationErrorList errors) throws IntrusionException {",
+    "public boolean isValidInteger(String context, String input, int minValue, int maxValue, boolean allowNull) throws IntrusionException {",
+    "public boolean isValidInteger(String context, String input, int minValue, int maxValue, boolean allowNull, ValidationErrorList errors) throws IntrusionException {",
+    "public Integer getValidInteger(String context, String input, int minValue, int maxValue, boolean allowNull) throws ValidationException, IntrusionException {",
+    "public Integer getValidInteger(String context, String input, int minValue, int maxValue, boolean allowNull, ValidationErrorList errors) throws IntrusionException {",
+    "public boolean isValidFileContent(String context, byte[] input, int maxBytes, boolean allowNull) throws IntrusionException {",
+    "public boolean isValidFileContent(String context, byte[] input, int maxBytes, boolean allowNull, ValidationErrorList errors) throws IntrusionException {",
+    "public byte[] getValidFileContent(String context, byte[] input, int maxBytes, boolean allowNull) throws ValidationException, IntrusionException {",
+    "public byte[] getValidFileContent(String context, byte[] input, int maxBytes, boolean allowNull, ValidationErrorList errors) throws IntrusionException {",
+    "public boolean isValidFileUpload(String context, String directorypath, String filename, File parent, byte[] content, int maxBytes, boolean allowNull) throws IntrusionException {",
+    "public boolean isValidFileUpload(String context, String directorypath, String filename, File parent, byte[] content, int maxBytes, boolean allowNull, ValidationErrorList errors) throws IntrusionException {",
+    "public void assertValidFileUpload(String context, String directorypath, String filename, File parent, byte[] content, int maxBytes, List<String> allowedExtensions, boolean allowNull) throws ValidationException, IntrusionException {",
+    "public void assertValidFileUpload(String context, String filepath, String filename, File parent, byte[] content, int maxBytes, List<String> allowedExtensions, boolean allowNull, ValidationErrorList errors)",
+    "public String getValidListItem(String context, String input, List<String> list) throws ValidationException, IntrusionException {",
+    "public String getValidListItem(String context, String input, List<String> list, ValidationErrorList errors) throws IntrusionException {",
+    "public boolean isValidHTTPRequestParameterSet(String context, HttpServletRequest request, Set<String> requiredNames, Set<String> optionalNames) {",
+    "public boolean isValidHTTPRequestParameterSet(String context, HttpServletRequest request, Set<String> requiredNames, Set<String> optionalNames, ValidationErrorList errors) {",
+    "public void assertValidHTTPRequestParameterSet(String context, HttpServletRequest request, Set<String> required, Set<String> optional) throws ValidationException, IntrusionException {",
+    "public void assertValidHTTPRequestParameterSet(String context, HttpServletRequest request, Set<String> required, Set<String> optional, ValidationErrorList errors) throws IntrusionException {",
+    "public boolean isValidPrintable(String context, char[] input, int maxLength, boolean allowNull) throws IntrusionException {",
+    "public boolean isValidPrintable(String context, char[] input, int maxLength, boolean allowNull, ValidationErrorList errors) throws IntrusionException {",
+    "public char[] getValidPrintable(String context, char[] input, int maxLength, boolean allowNull) throws ValidationException, IntrusionException {",
+    "public char[] getValidPrintable(String context, char[] input,int maxLength, boolean allowNull, ValidationErrorList errors)",
+    "public boolean isValidPrintable(String context, String input, int maxLength, boolean allowNull) throws IntrusionException {",
+    "public boolean isValidPrintable(String context, String input, int maxLength, boolean allowNull, ValidationErrorList errors) throws IntrusionException {",
+    "public String getValidPrintable(String context, String input, int maxLength, boolean allowNull) throws ValidationException, IntrusionException {",
+    "public String getValidPrintable(String context, String input,int maxLength, boolean allowNull, ValidationErrorList errors) throws IntrusionException {",
+    "public String safeReadLine(InputStream in, int max) throws ValidationException {",
+    "public boolean isValidURI(String context, String input, boolean allowNull) {"
+   ]
+  }
+ },
+ "c3ec061cd66": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/io/whitesource/cure/FileSecurityUtils.java",
+    "class": "FileSecurityUtils",
+    "method": "isFileOutsideDir"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/io/whitesource/cure/FileSecurityUtils.java": [
+    "public static boolean isFileOutsideDir("
+   ]
+  }
+ },
+ "c5f64a75a36": {
+  "fix_locations": [
+   {
+    "file": "jspwiki-main/src/main/java/org/apache/wiki/tags/LinkToTag.java",
+    "class": "LinkToTag",
+    "method": "doWikiStartTag"
+   },
+   {
+    "file": "jspwiki-main/src/main/java/org/apache/wiki/tags/LinkToTag.java",
+    "class": "LinkToTag",
+    "method": "initTag"
+   },
+   {
+    "file": "jspwiki-main/src/main/java/org/apache/wiki/tags/LinkToTag.java",
+    "class": "LinkToTag",
+    "method": "setAccesskey"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "jspwiki-main/src/main/java/org/apache/wiki/tags/LinkToTag.java": [
+    "public void initTag()",
+    "public void setAccesskey( String access )",
+    "public int doWikiStartTag()"
+   ]
+  }
+ },
+ "c605c427066": {
+  "fix_locations": [
+   {
+    "file": "jspwiki-main/src/main/java/org/apache/wiki/parser/JSPWikiMarkupParser.java",
+    "class": "JSPWikiMarkupParser",
+    "method": "handleHyperlinks"
+   },
+   {
+    "file": "jspwiki-main/src/main/java/org/apache/wiki/parser/JSPWikiMarkupParser.java",
+    "class": "JSPWikiMarkupParser",
+    "method": "handleDiv"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "jspwiki-main/src/main/java/org/apache/wiki/parser/JSPWikiMarkupParser.java": [
+    "private Element handleHyperlinks( String linktext, int pos )",
+    "private Element handleDiv( boolean newLine )"
+   ]
+  }
+ },
+ "c9c07e1c835": {
+  "fix_locations": [
+   {
+    "file": "jspwiki-main/src/main/java/org/apache/wiki/plugin/ReferredPagesPlugin.java",
+    "class": "ReferredPagesPlugin",
+    "method": "handleLinks"
+   },
+   {
+    "file": "jspwiki-main/src/main/java/org/apache/wiki/plugin/ReferredPagesPlugin.java",
+    "class": "ReferredPagesPlugin",
+    "method": "execute"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "jspwiki-main/src/main/java/org/apache/wiki/plugin/ReferredPagesPlugin.java": [
+    "public String execute( WikiContext context, Map<String, String> params ) throws PluginException {",
+    "private void handleLinks(WikiContext context,Collection<String> links, int depth, String pagename) {"
+   ]
+  }
+ },
+ "c91b0a34df2": {
+  "fix_locations": [
+   {
+    "file": "jspwiki-main/src/main/java/org/apache/wiki/render/WysiwygEditingRenderer.java",
+    "class": "WysiwygEditingRenderer",
+    "method": "getString"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "jspwiki-main/src/main/java/org/apache/wiki/render/WysiwygEditingRenderer.java": [
+    "public String getString()"
+   ]
+  }
+ },
+ "c1f3165f8e2": {
+  "fix_locations": [
+   {
+    "file": "jspwiki-main/src/main/java/org/apache/wiki/plugin/BugReportHandler.java",
+    "class": "BugReportHandler",
+    "method": "execute"
+   },
+   {
+    "file": "jspwiki-main/src/main/java/org/apache/wiki/plugin/InsertPage.java",
+    "class": "InsertPage",
+    "method": "execute"
+   },
+   {
+    "file": "jspwiki-main/src/main/java/org/apache/wiki/forms/FormOutput.java",
+    "class": "FormOutput",
+    "method": "execute"
+   },
+   {
+    "file": "jspwiki-main/src/main/java/org/apache/wiki/forms/FormOpen.java",
+    "class": "FormOpen",
+    "method": "execute"
+   },
+   {
+    "file": "jspwiki-main/src/main/java/org/apache/wiki/plugin/CurrentTimePlugin.java",
+    "class": "CurrentTimePlugin",
+    "method": "execute"
+   },
+   {
+    "file": "jspwiki-main/src/main/java/org/apache/wiki/plugin/Search.java",
+    "class": "Search",
+    "method": "execute"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "jspwiki-main/src/main/java/org/apache/wiki/forms/FormOpen.java": [
+    "public String execute( final Context ctx, final Map< String, String > params ) throws PluginException {"
+   ],
+   "jspwiki-main/src/main/java/org/apache/wiki/forms/FormOutput.java": [
+    "public String execute( final Context ctx, final Map< String, String > params ) throws PluginException {"
+   ],
+   "jspwiki-main/src/main/java/org/apache/wiki/plugin/BugReportHandler.java": [
+    "public String execute( final Context context, final Map< String, String > params ) throws PluginException {"
+   ],
+   "jspwiki-main/src/main/java/org/apache/wiki/plugin/CurrentTimePlugin.java": [
+    "public String execute( final Context context, final Map< String, String > params ) throws PluginException {"
+   ],
+   "jspwiki-main/src/main/java/org/apache/wiki/plugin/InsertPage.java": [
+    "public String execute( final Context context, final Map<String, String> params ) throws PluginException {"
+   ],
+   "jspwiki-main/src/main/java/org/apache/wiki/plugin/Search.java": [
+    "public String execute( final Context context, final Map<String, String> params ) throws PluginException {"
+   ]
+  }
+ },
+ "c521228e5b9": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/org/codehaus/plexus/util/cli/Commandline.java",
+    "class": "Marker",
+    "method": "getPosition"
+   },
+   {
+    "file": "src/main/java/org/codehaus/plexus/util/cli/Commandline.java",
+    "class": "Commandline",
+    "method": "getShellCommandline"
+   },
+   {
+    "file": "src/main/java/org/codehaus/plexus/util/cli/Commandline.java",
+    "class": "Commandline",
+    "method": "getArguments"
+   },
+   {
+    "file": "src/main/java/org/codehaus/plexus/util/cli/Commandline.java",
+    "class": "Commandline",
+    "method": "execute"
+   },
+   {
+    "file": "src/main/java/org/codehaus/plexus/util/cli/Commandline.java",
+    "class": "Commandline",
+    "method": "Commandline"
+   },
+   {
+    "file": "src/main/java/org/codehaus/plexus/util/cli/Commandline.java",
+    "class": "Commandline",
+    "method": "Commandline"
+   },
+   {
+    "file": "src/main/java/org/codehaus/plexus/util/cli/Commandline.java",
+    "class": "Commandline",
+    "method": "verifyShellState"
+   },
+   {
+    "file": "src/main/java/org/codehaus/plexus/util/cli/Commandline.java",
+    "class": "Commandline",
+    "method": "translateCommandline"
+   },
+   {
+    "file": "src/main/java/org/codehaus/plexus/util/cli/shell/BourneShell.java",
+    "class": "BourneShell",
+    "method": "BourneShell"
+   },
+   {
+    "file": "src/main/java/org/codehaus/plexus/util/cli/shell/BourneShell.java",
+    "class": "BourneShell",
+    "method": "getShellArgs"
+   },
+   {
+    "file": "src/main/java/org/codehaus/plexus/util/cli/shell/Shell.java",
+    "class": "Shell",
+    "method": "setQuotedArgumentsEnabled"
+   },
+   {
+    "file": "src/main/java/org/codehaus/plexus/util/cli/shell/Shell.java",
+    "class": "Shell",
+    "method": "getExecutionPreamble"
+   },
+   {
+    "file": "src/main/java/org/codehaus/plexus/util/cli/shell/Shell.java",
+    "class": "Shell",
+    "method": "getRawCommandLine"
+   },
+   {
+    "file": "src/main/java/org/codehaus/plexus/util/cli/shell/Shell.java",
+    "class": "Shell",
+    "method": "getEscapeChars"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/org/codehaus/plexus/util/cli/Commandline.java": [
+    "public Commandline( String toProcess, Shell shell )",
+    "public Commandline( String toProcess )",
+    "public int getPosition()",
+    "public String[] getShellCommandline()",
+    "public String[] getArguments()",
+    "public Process execute()",
+    "private void verifyShellState()",
+    "public static String[] translateCommandline( String toProcess )"
+   ],
+   "src/main/java/org/codehaus/plexus/util/cli/shell/BourneShell.java": [
+    "public BourneShell( boolean isLoginShell )",
+    "public String[] getShellArgs()"
+   ],
+   "src/main/java/org/codehaus/plexus/util/cli/shell/Shell.java": [
+    "protected List<String> getRawCommandLine( String executable, String[] arguments )",
+    "protected String getExecutionPreamble()",
+    "protected char[] getEscapeChars( boolean includeSingleQuote, boolean includeDoubleQuote )",
+    "public void setQuotedArgumentsEnabled( boolean quotedArgumentsEnabled )"
+   ]
+  }
+ },
+ "c0e2cfd4b54": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/org/codehaus/plexus/util/Expand.java",
+    "class": "Expand",
+    "method": "extractFile"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/org/codehaus/plexus/util/Expand.java": [
+    "protected void extractFile( File srcF,"
+   ]
+  }
+ },
+ "cbc8deb0dce": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/com/google/json/JsonSanitizer.java",
+    "class": "JsonSanitizer",
+    "method": "sanitizeString"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/com/google/json/JsonSanitizer.java": [
+    "private void sanitizeString(int start, int end) {"
+   ]
+  }
+ },
+ "cc5f9bc5f01": {
+  "fix_locations": [
+   {
+    "file": "ff4j-config-properties/src/main/java/org/ff4j/parser/properties/PropertiesParser.java",
+    "class": "PropertiesParser",
+    "method": "parseFeatures"
+   },
+   {
+    "file": "ff4j-config-properties/src/main/java/org/ff4j/parser/properties/PropertiesParser.java",
+    "class": "PropertiesParser",
+    "method": "parseProperties"
+   },
+   {
+    "file": "ff4j-config-yaml/src/main/java/org/ff4j/parser/yaml/YamlParser.java",
+    "class": "YamlParser",
+    "method": "parseProperties"
+   },
+   {
+    "file": "ff4j-config-yaml/src/main/java/org/ff4j/parser/yaml/YamlParser.java",
+    "class": "YamlParser",
+    "method": "parseFlipStrategy"
+   },
+   {
+    "file": "ff4j-core/src/main/java/org/ff4j/conf/XmlParser.java",
+    "class": "XmlParser",
+    "method": "parsePropertiesTag"
+   },
+   {
+    "file": "ff4j-core/src/main/java/org/ff4j/conf/XmlParser.java",
+    "class": "XmlParser",
+    "method": "parseFlipStrategy"
+   },
+   {
+    "file": "ff4j-core/src/main/java/org/ff4j/property/util/PropertyFactory.java",
+    "class": "PropertyFactory",
+    "method": "createProperty"
+   },
+   {
+    "file": "ff4j-core/src/main/java/org/ff4j/utils/MappingUtil.java",
+    "class": "MappingUtil",
+    "method": "instanceFlippingStrategy"
+   },
+   {
+    "file": "ff4j-web/src/main/java/org/ff4j/web/embedded/ConsoleOperations.java",
+    "class": "ConsoleOperations",
+    "method": "createFeature"
+   },
+   {
+    "file": "ff4j-web/src/main/java/org/ff4j/web/embedded/ConsoleOperations.java",
+    "class": "ConsoleOperations",
+    "method": "updateFlippingStrategy"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "ff4j-config-properties/src/main/java/org/ff4j/parser/properties/PropertiesParser.java": [
+    "private Map < String, Property<?>> parseProperties(String prefix, Map<String, String> mapConfigProperties) {",
+    "private void parseFeatures(FF4jConfiguration ff4jConfig, Map<String, String> mapConf) {"
+   ],
+   "ff4j-config-yaml/src/main/java/org/ff4j/parser/yaml/YamlParser.java": [
+    "private Map < String, Property<?>> parseProperties(List<Map<String, Object>> properties) {",
+    "private FlippingStrategy parseFlipStrategy(Feature feature, Map<String, Object> toggleStrategy) {"
+   ],
+   "ff4j-core/src/main/java/org/ff4j/conf/XmlParser.java": [
+    "private Map < String , Property<?>> parsePropertiesTag(Element propertiesTag) {",
+    "private FlippingStrategy parseFlipStrategy(Element flipStrategyTag, String uid) {"
+   ],
+   "ff4j-core/src/main/java/org/ff4j/property/util/PropertyFactory.java": [
+    "public static Property<?> createProperty(String pName, String pType, String pValue, String desc, Set < String > fixedValues) {"
+   ],
+   "ff4j-core/src/main/java/org/ff4j/utils/MappingUtil.java": [
+    "public static FlippingStrategy instanceFlippingStrategy(String uid, String className, Map<String, String> initparams) {"
+   ],
+   "ff4j-web/src/main/java/org/ff4j/web/embedded/ConsoleOperations.java": [
+    "public static void createFeature(FF4j ff4j, HttpServletRequest req) {",
+    "private static void updateFlippingStrategy(Feature fp, String strategy, String strategyParams) {"
+   ]
+  }
+ },
+ "c5469778462": {
+  "fix_locations": [
+   {
+    "file": "dubbo-cluster/src/main/java/org/apache/dubbo/rpc/cluster/configurator/parser/ConfigParser.java",
+    "class": "ConfigParser",
+    "method": "parseObject"
+   },
+   {
+    "file": "dubbo-cluster/src/main/java/org/apache/dubbo/rpc/cluster/configurator/parser/ConfigParser.java",
+    "class": "ConfigParser",
+    "method": "parseConfigurators"
+   },
+   {
+    "file": "dubbo-cluster/src/main/java/org/apache/dubbo/rpc/cluster/configurator/parser/ConfigParser.java",
+    "class": "ConfigParser",
+    "method": "parseJsonArray"
+   },
+   {
+    "file": "dubbo-cluster/src/main/java/org/apache/dubbo/rpc/cluster/router/condition/config/model/ConditionRuleParser.java",
+    "class": "ConditionRuleParser",
+    "method": "parse"
+   },
+   {
+    "file": "dubbo-cluster/src/main/java/org/apache/dubbo/rpc/cluster/router/tag/model/TagRuleParser.java",
+    "class": "TagRuleParser",
+    "method": "parse"
+   },
+   {
+    "file": "dubbo-common/src/main/java/org/apache/dubbo/common/utils/PojoUtils.java",
+    "class": "PojoUtils",
+    "method": "realize"
+   },
+   {
+    "file": "dubbo-common/src/main/java/org/apache/dubbo/common/utils/PojoUtils.java",
+    "class": "PojoUtils",
+    "method": "generalize"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "dubbo-cluster/src/main/java/org/apache/dubbo/rpc/cluster/configurator/parser/ConfigParser.java": [
+    "public static List<URL> parseConfigurators(String rawConfig) {",
+    "private static List<URL> parseJsonArray(String rawConfig) {",
+    "private static <T> T parseObject(String rawConfig) {"
+   ],
+   "dubbo-cluster/src/main/java/org/apache/dubbo/rpc/cluster/router/condition/config/model/ConditionRuleParser.java": [
+    "public static ConditionRouterRule parse(String rawRule) {"
+   ],
+   "dubbo-cluster/src/main/java/org/apache/dubbo/rpc/cluster/router/tag/model/TagRuleParser.java": [
+    "public static TagRouterRule parse(String rawRule) {"
+   ],
+   "dubbo-common/src/main/java/org/apache/dubbo/common/utils/PojoUtils.java": [
+    "public static Object generalize(Object pojo) {",
+    "public static Object realize(Object pojo, Class<?> type) {"
+   ]
+  }
+ },
+ "c8f3823dd26": {
+  "fix_locations": [
+   {
+    "file": "tapestry-ioc/src/main/java/org/apache/tapestry5/ioc/internal/util/AbstractResource.java",
+    "class": "AbstractResource",
+    "method": "forFile"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "tapestry-ioc/src/main/java/org/apache/tapestry5/ioc/internal/util/AbstractResource.java": [
+    "public final Resource forFile(String relativePath)"
+   ]
+  }
+ },
+ "c972bb0614f": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/org/owasp/validator/html/scan/MagicSAXFilter.java",
+    "class": "MagicSAXFilter",
+    "method": "startElement"
+   },
+   {
+    "file": "src/main/java/org/owasp/validator/html/scan/MagicSAXFilter.java",
+    "class": "MagicSAXFilter",
+    "method": "startElement"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/org/owasp/validator/html/scan/MagicSAXFilter.java": [
+    "public void startElement(QName element, XMLAttributes attributes, Augmentations augs) throws XNIException {"
+   ]
+  }
+ },
+ "c7775da67cd": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/org/owasp/validator/html/Policy.java",
+    "class": "Policy",
+    "method": "parseRequireClosingTags"
+   },
+   {
+    "file": "src/main/java/org/owasp/validator/html/Policy.java",
+    "class": "Policy",
+    "method": "parseAllowedEmptyTags"
+   },
+   {
+    "file": "src/main/java/org/owasp/validator/html/Policy.java",
+    "class": "Policy",
+    "method": "parseGlobalAttributes"
+   },
+   {
+    "file": "src/main/java/org/owasp/validator/html/Policy.java",
+    "class": "Policy",
+    "method": "parseCommonAttributes"
+   },
+   {
+    "file": "src/main/java/org/owasp/validator/html/scan/AntiSamyDOMScanner.java",
+    "class": "AntiSamyDOMScanner",
+    "method": "scan"
+   },
+   {
+    "file": "src/main/java/org/owasp/validator/html/scan/AntiSamySAXScanner.java",
+    "class": "AntiSamySAXScanner",
+    "method": "scan"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/org/owasp/validator/html/Policy.java": [
+    "private static void parseAllowedEmptyTags(",
+    "private static void parseRequireClosingTags(",
+    "private static void parseGlobalAttributes(",
+    "private static void parseCommonAttributes("
+   ],
+   "src/main/java/org/owasp/validator/html/scan/AntiSamyDOMScanner.java": [
+    "public CleanResults scan(String html) throws ScanException {"
+   ],
+   "src/main/java/org/owasp/validator/html/scan/AntiSamySAXScanner.java": [
+    "public CleanResults scan(Reader reader, Writer writer) throws ScanException {"
+   ]
+  }
+ },
+ "ce144ab6545": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/org/owasp/validator/html/scan/AntiSamyDOMScanner.java",
+    "class": "AntiSamyDOMScanner",
+    "method": "processStyleTag"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/org/owasp/validator/html/scan/AntiSamyDOMScanner.java": [
+    "private boolean processStyleTag(Element ele, Node parentNode) {"
+   ]
+  }
+ },
+ "c609be08b8f": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/org/owasp/validator/html/scan/AntiSamyDOMScanner.java",
+    "class": "AntiSamyDOMScanner",
+    "method": "processStyleTag"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/org/owasp/validator/html/scan/AntiSamyDOMScanner.java": [
+    "private boolean processStyleTag(Element ele, Node parentNode) {"
+   ]
+  }
+ },
+ "c88ae7edbb1": {
+  "fix_locations": [
+   {
+    "file": "spring-cloud-config-client/src/main/java/org/springframework/cloud/config/client/ConfigServicePropertySourceLocator.java",
+    "class": "ConfigServicePropertySourceLocator",
+    "method": "getRemoteEnvironment"
+   },
+   {
+    "file": "spring-cloud-config-client/src/main/java/org/springframework/cloud/config/environment/Environment.java",
+    "class": "Environment",
+    "method": "getProfiles"
+   },
+   {
+    "file": "spring-cloud-config-server/src/main/java/org/springframework/cloud/config/server/environment/EnvironmentController.java",
+    "class": "EnvironmentController",
+    "method": "getEnvironment"
+   },
+   {
+    "file": "spring-cloud-config-server/src/main/java/org/springframework/cloud/config/server/resource/GenericResourceRepository.java",
+    "class": "GenericResourceRepository",
+    "method": "isInvalidEncodedPath"
+   },
+   {
+    "file": "spring-cloud-config-server/src/main/java/org/springframework/cloud/config/server/resource/GenericResourceRepository.java",
+    "class": "GenericResourceRepository",
+    "method": "findOne"
+   },
+   {
+    "file": "spring-cloud-config-server/src/main/java/org/springframework/cloud/config/server/resource/GenericResourceRepository.java",
+    "class": "GenericResourceRepository",
+    "method": "getProfilePaths"
+   },
+   {
+    "file": "spring-cloud-config-server/src/main/java/org/springframework/cloud/config/server/resource/ResourceController.java",
+    "class": "ResourceController",
+    "method": "binary"
+   },
+   {
+    "file": "spring-cloud-config-server/src/main/java/org/springframework/cloud/config/server/resource/ResourceController.java",
+    "class": "ResourceController",
+    "method": "resolveName"
+   },
+   {
+    "file": "spring-cloud-config-server/src/main/java/org/springframework/cloud/config/server/resource/ResourceController.java",
+    "class": "ResourceController",
+    "method": "retrieve"
+   },
+   {
+    "file": "spring-cloud-config-server/src/main/java/org/springframework/cloud/config/server/resource/ResourceController.java",
+    "class": "ResourceController",
+    "method": "checkNotModified"
+   }
+  ],
+  "added_methods": [
+   {
+    "file": "spring-cloud-config-server/src/main/java/org/springframework/cloud/config/server/environment/EnvironmentController.java",
+    "method": "getEnvironment"
+   }
+  ],
+  "declaration_first_lines": {
+   "spring-cloud-config-client/src/main/java/org/springframework/cloud/config/client/ConfigServicePropertySourceLocator.java": [
+    "private Environment getRemoteEnvironment(RestTemplate restTemplate,"
+   ],
+   "spring-cloud-config-client/src/main/java/org/springframework/cloud/config/environment/Environment.java": [
+    "public String[] getProfiles() {"
+   ],
+   "spring-cloud-config-server/src/main/java/org/springframework/cloud/config/server/environment/EnvironmentController.java": [],
+   "spring-cloud-config-server/src/main/java/org/springframework/cloud/config/server/resource/GenericResourceRepository.java": [
+    "public synchronized Resource findOne(String application, String profile, String label,",
+    "private Collection<String> getProfilePaths(String profiles, String path) {",
+    "private boolean isInvalidEncodedPath(String path) {"
+   ],
+   "spring-cloud-config-server/src/main/java/org/springframework/cloud/config/server/resource/ResourceController.java": [
+    "synchronized String retrieve(ServletWebRequest request, String name, String profile,",
+    "private synchronized byte[] binary(ServletWebRequest request, String name,",
+    "private boolean checkNotModified(ServletWebRequest request, Resource resource) {",
+    "private String resolveName(String name) {"
+   ]
+  }
+ },
+ "cd7bd2c6950": {
+  "fix_locations": [
+   {
+    "file": "spring-cloud-config-server/src/main/java/org/springframework/cloud/config/server/resource/GenericResourceRepository.java",
+    "class": "GenericResourceRepository",
+    "method": "findOne"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "spring-cloud-config-server/src/main/java/org/springframework/cloud/config/server/resource/GenericResourceRepository.java": [
+    "public synchronized Resource findOne(String application, String profile, String label,"
+   ]
+  }
+ },
+ "cb93f09e370": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/com/cronutils/parser/CronParser.java",
+    "class": "CronParser",
+    "method": "parse"
+   },
+   {
+    "file": "src/main/java/com/cronutils/validation/CronValidator.java",
+    "class": "CronValidator",
+    "method": "isValid"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/com/cronutils/parser/CronParser.java": [
+    "public Cron parse(final String expression) {"
+   ],
+   "src/main/java/com/cronutils/validation/CronValidator.java": [
+    "public boolean isValid(String value, ConstraintValidatorContext context) {"
+   ]
+  }
+ },
+ "c0a615f2dcc": {
+  "fix_locations": [
+   {
+    "file": "uimaj-core/src/main/java/org/apache/uima/pear/util/FileUtil.java",
+    "class": "FileUtil",
+    "method": "zipFile"
+   },
+   {
+    "file": "uimaj-core/src/main/java/org/apache/uima/pear/util/FileUtil.java",
+    "class": "FileUtil",
+    "method": "extractDirectoryFromJar"
+   },
+   {
+    "file": "uimaj-core/src/main/java/org/apache/uima/pear/util/FileUtil.java",
+    "class": "FileUtil",
+    "method": "zipDirectory"
+   },
+   {
+    "file": "uimaj-core/src/main/java/org/apache/uima/pear/util/FileUtil.java",
+    "class": "NameFileFilter",
+    "method": "accept"
+   },
+   {
+    "file": "uimaj-core/src/main/java/org/apache/uima/pear/util/FileUtil.java",
+    "class": "FileUtil",
+    "method": "getRelativePath"
+   },
+   {
+    "file": "uimaj-core/src/main/java/org/apache/uima/pear/util/FileUtil.java",
+    "class": "FileUtil",
+    "method": "zipDirectory"
+   },
+   {
+    "file": "uimaj-core/src/main/java/org/apache/uima/pear/util/FileUtil.java",
+    "class": "FileUtil",
+    "method": "createFileList"
+   },
+   {
+    "file": "uimaj-core/src/main/java/org/apache/uima/pear/util/FileUtil.java",
+    "class": "FileUtil",
+    "method": "deleteDirectory"
+   },
+   {
+    "file": "uimaj-core/src/main/java/org/apache/uima/pear/util/FileUtil.java",
+    "class": "DirFileFilter",
+    "method": "DirFileFilter"
+   },
+   {
+    "file": "uimaj-core/src/main/java/org/apache/uima/pear/util/FileUtil.java",
+    "class": "FileUtil",
+    "method": "getFileSize"
+   },
+   {
+    "file": "uimaj-core/src/main/java/org/apache/uima/pear/util/FileUtil.java",
+    "class": "FileUtil",
+    "method": "isAsciiStream"
+   },
+   {
+    "file": "uimaj-core/src/main/java/org/apache/uima/pear/util/FileUtil.java",
+    "class": "FileUtil",
+    "method": "createDirList"
+   },
+   {
+    "file": "uimaj-core/src/main/java/org/apache/uima/pear/util/FileUtil.java",
+    "class": "FileUtil",
+    "method": "loadTextFileFromJar"
+   },
+   {
+    "file": "uimaj-core/src/main/java/org/apache/uima/pear/util/FileUtil.java",
+    "class": "DirFileFilter",
+    "method": "accept"
+   },
+   {
+    "file": "uimaj-core/src/main/java/org/apache/uima/pear/util/FileUtil.java",
+    "class": "FileUtil",
+    "method": "moveFile"
+   },
+   {
+    "file": "uimaj-core/src/main/java/org/apache/uima/pear/util/FileUtil.java",
+    "class": "FileUtil",
+    "method": "loadListOfStrings"
+   },
+   {
+    "file": "uimaj-core/src/main/java/org/apache/uima/pear/util/FileUtil.java",
+    "class": "FileUtil",
+    "method": "localPathToFileUrl"
+   },
+   {
+    "file": "uimaj-core/src/main/java/org/apache/uima/pear/util/FileUtil.java",
+    "class": "FileUtil",
+    "method": "replaceStringInFile"
+   },
+   {
+    "file": "uimaj-core/src/main/java/org/apache/uima/pear/util/FileUtil.java",
+    "class": "FileUtil",
+    "method": "loadTextFile"
+   },
+   {
+    "file": "uimaj-core/src/main/java/org/apache/uima/pear/util/FileUtil.java",
+    "class": "FileUtil",
+    "method": "cleanUpDirectoryContent"
+   },
+   {
+    "file": "uimaj-core/src/main/java/org/apache/uima/pear/util/FileUtil.java",
+    "class": "FileUtil",
+    "method": "identifyUtfSignature"
+   },
+   {
+    "file": "uimaj-core/src/main/java/org/apache/uima/pear/util/FileUtil.java",
+    "class": "FileUtil",
+    "method": "zipFile"
+   },
+   {
+    "file": "uimaj-core/src/main/java/org/apache/uima/pear/util/FileUtil.java",
+    "class": "FileUtil",
+    "method": "computeRelativePath"
+   },
+   {
+    "file": "uimaj-core/src/main/java/org/apache/uima/pear/util/FileUtil.java",
+    "class": "FileUtil",
+    "method": "createTempFile"
+   },
+   {
+    "file": "uimaj-core/src/main/java/org/apache/uima/pear/util/FileUtil.java",
+    "class": "FileUtil",
+    "method": "loadTextFile"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "uimaj-core/src/main/java/org/apache/uima/pear/util/FileUtil.java": [
+    "public DirFileFilter(String dirPath, String fileExt) {",
+    "public boolean accept(File file) {",
+    "public boolean accept(File file) {",
+    "public static int cleanUpDirectoryContent(File directory) throws IOException {",
+    "public static String computeRelativePath(File referenceDir, File file) throws IOException {",
+    "public static Collection<File> createDirList(JarFile archive) throws IOException {",
+    "public static Collection<File> createFileList(JarFile archive) throws IOException {",
+    "public static File createTempFile(String prefix, String suffix) throws IOException {",
+    "public static boolean deleteDirectory(File dir) throws IOException {",
+    "public static long extractDirectoryFromJar(JarFile jarFile, String dirPath, File targetDir)",
+    "public static long getFileSize(String fileLocation) {",
+    "public static String getRelativePath(File rootDir, String absolutePath) {",
+    "public static String identifyUtfSignature(int[] prefix, int length) {",
+    "public static boolean isAsciiStream(InputStream iStream) throws IOException {",
+    "public static String[] loadListOfStrings(BufferedReader iStream) throws IOException {",
+    "public static String loadTextFile(BufferedReader iStream) throws IOException {",
+    "public static String loadTextFile(File textFile) throws IOException {",
+    "public static String loadTextFileFromJar(String filePath, JarFile jarFile) throws IOException {",
+    "public static String localPathToFileUrl(String path) {",
+    "public static boolean moveFile(File source, File destinationDir) throws IOException {",
+    "public static int replaceStringInFile(File textFile, String subStringRegex, String replacement)",
+    "public static File zipDirectory(File dir2zip) throws IOException {",
+    "public static File zipDirectory(File dir2zip, File zippedFile) throws IOException {",
+    "public static ZipOutputStream zipDirectory(File dir2zip, ZipOutputStream zoStream,",
+    "public static File zipFile(File file2zip) throws IOException {",
+    "public static File zipFile(File file2zip, File zippedFile) throws IOException {"
+   ]
+  }
+ },
+ "c50b48fb945": {
+  "fix_locations": [
+   {
+    "file": "org.hl7.fhir.convertors/src/main/java/org/hl7/fhir/convertors/misc/NpmPackageVersionConverter.java",
+    "class": "NpmPackageVersionConverter",
+    "method": "execute"
+   },
+   {
+    "file": "org.hl7.fhir.convertors/src/main/java/org/hl7/fhir/convertors/misc/NpmPackageVersionConverter.java",
+    "class": "NpmPackageVersionConverter",
+    "method": "getErrors"
+   },
+   {
+    "file": "org.hl7.fhir.convertors/src/main/java/org/hl7/fhir/convertors/misc/NpmPackageVersionConverter.java",
+    "class": "NpmPackageVersionConverter",
+    "method": "convertPackage"
+   },
+   {
+    "file": "org.hl7.fhir.r4b/src/main/java/org/hl7/fhir/r4b/terminologies/TerminologyCacheManager.java",
+    "class": "TerminologyCacheManager",
+    "method": "unzip"
+   },
+   {
+    "file": "org.hl7.fhir.r4b/src/main/java/org/hl7/fhir/r4b/terminologies/TerminologyCacheManager.java",
+    "class": "TerminologyCacheManager",
+    "method": "initialize"
+   },
+   {
+    "file": "org.hl7.fhir.r5/src/main/java/org/hl7/fhir/r5/terminologies/TerminologyCacheManager.java",
+    "class": "TerminologyCacheManager",
+    "method": "initialize"
+   },
+   {
+    "file": "org.hl7.fhir.r5/src/main/java/org/hl7/fhir/r5/terminologies/TerminologyCacheManager.java",
+    "class": "TerminologyCacheManager",
+    "method": "unzip"
+   },
+   {
+    "file": "org.hl7.fhir.utilities/src/main/java/org/hl7/fhir/utilities/npm/NpmPackage.java",
+    "class": "NpmPackage",
+    "method": "readStream"
+   },
+   {
+    "file": "org.hl7.fhir.utilities/src/main/java/org/hl7/fhir/utilities/npm/NpmPackage.java",
+    "class": "NpmPackage",
+    "method": "fromPackage"
+   },
+   {
+    "file": "org.hl7.fhir.validation/src/main/java/org/hl7/fhir/validation/Scanner.java",
+    "class": "Scanner",
+    "method": "extractFile"
+   },
+   {
+    "file": "org.hl7.fhir.validation/src/main/java/org/hl7/fhir/validation/Scanner.java",
+    "class": "Scanner",
+    "method": "genScanOutput"
+   },
+   {
+    "file": "org.hl7.fhir.validation/src/main/java/org/hl7/fhir/validation/Scanner.java",
+    "class": "Scanner",
+    "method": "unzip"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "org.hl7.fhir.convertors/src/main/java/org/hl7/fhir/convertors/misc/NpmPackageVersionConverter.java": [
+    "public List<String> getErrors() {",
+    "public void execute() throws IOException {",
+    "private byte[] convertPackage(byte[] cnt) throws IOException {"
+   ],
+   "org.hl7.fhir.r4b/src/main/java/org/hl7/fhir/r4b/terminologies/TerminologyCacheManager.java": [
+    "public void initialize() throws IOException {",
+    "public static void unzip(InputStream is, String targetDir) throws IOException {"
+   ],
+   "org.hl7.fhir.r5/src/main/java/org/hl7/fhir/r5/terminologies/TerminologyCacheManager.java": [
+    "public void initialize() throws IOException {",
+    "public static void unzip(InputStream is, String targetDir) throws IOException {"
+   ],
+   "org.hl7.fhir.utilities/src/main/java/org/hl7/fhir/utilities/npm/NpmPackage.java": [
+    "public static NpmPackage fromPackage(InputStream tgz, String desc) throws IOException {",
+    "public void readStream(InputStream tgz, String desc, boolean progress) throws IOException {"
+   ],
+   "org.hl7.fhir.validation/src/main/java/org/hl7/fhir/validation/Scanner.java": [
+    "protected void genScanOutput(String folder, List<ScanOutputItem> items) throws IOException, FHIRException, EOperationOutcome {",
+    "protected void unzip(String zipFilePath, String destDirectory) throws IOException {",
+    "protected void extractFile(ZipInputStream zipIn, String filePath) throws IOException {"
+   ]
+  }
+ },
+ "cdc1a26b026": {
+  "fix_locations": [
+   {
+    "file": "org.hl7.fhir.r4b/src/main/java/org/hl7/fhir/r4b/context/SimpleWorkerContext.java",
+    "class": "SimpleWorkerContext",
+    "method": "readVersionInfo"
+   },
+   {
+    "file": "org.hl7.fhir.r4b/src/main/java/org/hl7/fhir/r4b/renderers/QuestionnaireRenderer.java",
+    "class": "QuestionnaireRenderer",
+    "method": "renderFormItem"
+   },
+   {
+    "file": "org.hl7.fhir.r4b/src/main/java/org/hl7/fhir/r4b/renderers/QuestionnaireRenderer.java",
+    "class": "QuestionnaireRenderer",
+    "method": "renderTreeItem"
+   },
+   {
+    "file": "org.hl7.fhir.r4b/src/main/java/org/hl7/fhir/r4b/renderers/QuestionnaireRenderer.java",
+    "class": "QuestionnaireRenderer",
+    "method": "renderDefinition"
+   },
+   {
+    "file": "org.hl7.fhir.r4b/src/main/java/org/hl7/fhir/r4b/renderers/QuestionnaireRenderer.java",
+    "class": "QuestionnaireRenderer",
+    "method": "renderRootDefinition"
+   },
+   {
+    "file": "org.hl7.fhir.r4b/src/main/java/org/hl7/fhir/r4b/renderers/QuestionnaireRenderer.java",
+    "class": "QuestionnaireRenderer",
+    "method": "item"
+   },
+   {
+    "file": "org.hl7.fhir.r4b/src/main/java/org/hl7/fhir/r4b/renderers/QuestionnaireRenderer.java",
+    "class": "QuestionnaireRenderer",
+    "method": "QuestionnaireRenderer"
+   },
+   {
+    "file": "org.hl7.fhir.r4b/src/main/java/org/hl7/fhir/r4b/terminologies/TerminologyCacheManager.java",
+    "class": "TerminologyCacheManager",
+    "method": "unzip"
+   },
+   {
+    "file": "org.hl7.fhir.r5/src/main/java/org/hl7/fhir/r5/context/SimpleWorkerContext.java",
+    "class": "SimpleWorkerContext",
+    "method": "readVersionInfo"
+   },
+   {
+    "file": "org.hl7.fhir.r5/src/main/java/org/hl7/fhir/r5/renderers/QuestionnaireRenderer.java",
+    "class": "QuestionnaireRenderer",
+    "method": "renderDefinition"
+   },
+   {
+    "file": "org.hl7.fhir.r5/src/main/java/org/hl7/fhir/r5/renderers/QuestionnaireRenderer.java",
+    "class": "QuestionnaireRenderer",
+    "method": "item"
+   },
+   {
+    "file": "org.hl7.fhir.r5/src/main/java/org/hl7/fhir/r5/renderers/QuestionnaireRenderer.java",
+    "class": "QuestionnaireRenderer",
+    "method": "renderFormItem"
+   },
+   {
+    "file": "org.hl7.fhir.r5/src/main/java/org/hl7/fhir/r5/renderers/QuestionnaireRenderer.java",
+    "class": "QuestionnaireRenderer",
+    "method": "renderTreeItem"
+   },
+   {
+    "file": "org.hl7.fhir.r5/src/main/java/org/hl7/fhir/r5/renderers/QuestionnaireRenderer.java",
+    "class": "QuestionnaireRenderer",
+    "method": "renderRootDefinition"
+   },
+   {
+    "file": "org.hl7.fhir.r5/src/main/java/org/hl7/fhir/r5/renderers/QuestionnaireRenderer.java",
+    "class": "QuestionnaireRenderer",
+    "method": "QuestionnaireRenderer"
+   },
+   {
+    "file": "org.hl7.fhir.r5/src/main/java/org/hl7/fhir/r5/terminologies/TerminologyCacheManager.java",
+    "class": "TerminologyCacheManager",
+    "method": "unzip"
+   },
+   {
+    "file": "org.hl7.fhir.utilities/src/main/java/org/hl7/fhir/utilities/Utilities.java",
+    "class": "Utilities",
+    "method": "padLeft"
+   },
+   {
+    "file": "org.hl7.fhir.utilities/src/main/java/org/hl7/fhir/utilities/Utilities.java",
+    "class": "Utilities",
+    "method": "path"
+   },
+   {
+    "file": "org.hl7.fhir.validation/src/main/java/org/hl7/fhir/validation/IgLoader.java",
+    "class": "IgLoader",
+    "method": "readZip"
+   },
+   {
+    "file": "org.hl7.fhir.validation/src/main/java/org/hl7/fhir/validation/IgLoader.java",
+    "class": "IgLoader",
+    "method": "loadPackageForVersion"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "org.hl7.fhir.r4b/src/main/java/org/hl7/fhir/r4b/context/SimpleWorkerContext.java": [
+    "private void readVersionInfo(InputStream stream) throws IOException, DefinitionException {"
+   ],
+   "org.hl7.fhir.r4b/src/main/java/org/hl7/fhir/r4b/renderers/QuestionnaireRenderer.java": [
+    "public QuestionnaireRenderer(RenderingContext context) {",
+    "private boolean renderTreeItem(HierarchicalTableGenerator gen, List<Row> rows, Questionnaire q, QuestionnaireItemComponent i, boolean hasFlags) throws IOException {",
+    "private boolean renderFormItem(XhtmlNode x, Questionnaire q, QuestionnaireItemComponent i, String pfx, int indent) throws IOException {",
+    "private XhtmlNode item(XhtmlNode ul, String name) {",
+    "private boolean renderRootDefinition(XhtmlNode tbl, Questionnaire q, List<QuestionnaireItemComponent> parents) throws IOException {",
+    "private boolean renderDefinition(XhtmlNode tbl, Questionnaire q, QuestionnaireItemComponent qi, List<QuestionnaireItemComponent> parents) throws IOException {"
+   ],
+   "org.hl7.fhir.r4b/src/main/java/org/hl7/fhir/r4b/terminologies/TerminologyCacheManager.java": [
+    "public static void unzip(InputStream is, String targetDir) throws IOException {"
+   ],
+   "org.hl7.fhir.r5/src/main/java/org/hl7/fhir/r5/context/SimpleWorkerContext.java": [
+    "private void readVersionInfo(InputStream stream) throws IOException, DefinitionException {"
+   ],
+   "org.hl7.fhir.r5/src/main/java/org/hl7/fhir/r5/renderers/QuestionnaireRenderer.java": [
+    "public QuestionnaireRenderer(RenderingContext context) {",
+    "private boolean renderTreeItem(HierarchicalTableGenerator gen, List<Row> rows, Questionnaire q, QuestionnaireItemComponent i, boolean hasFlags) throws IOException {",
+    "private boolean renderFormItem(XhtmlNode x, Questionnaire q, QuestionnaireItemComponent i, String pfx, int indent) throws IOException {",
+    "private XhtmlNode item(XhtmlNode ul, String name) {",
+    "private boolean renderRootDefinition(XhtmlNode tbl, Questionnaire q, List<QuestionnaireItemComponent> parents) throws IOException {",
+    "private boolean renderDefinition(XhtmlNode tbl, Questionnaire q, QuestionnaireItemComponent qi, List<QuestionnaireItemComponent> parents) throws IOException {"
+   ],
+   "org.hl7.fhir.r5/src/main/java/org/hl7/fhir/r5/terminologies/TerminologyCacheManager.java": [
+    "public static void unzip(InputStream is, String targetDir) throws IOException {"
+   ],
+   "org.hl7.fhir.utilities/src/main/java/org/hl7/fhir/utilities/Utilities.java": [
+    "public static String padLeft(String src, char c, int len) {",
+    "public static String path(String... args) throws IOException {"
+   ],
+   "org.hl7.fhir.validation/src/main/java/org/hl7/fhir/validation/IgLoader.java": [
+    "protected Map<String, byte[]> readZip(InputStream stream) throws IOException {",
+    "private String loadPackageForVersion(InputStream stream) throws FHIRException, IOException {"
+   ]
+  }
+ },
+ "c6e82e35004": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/com/github/jlangch/venice/impl/util/io/LoadPaths.java",
+    "class": "LoadPaths",
+    "method": "isFileWithinDirectory"
+   },
+   {
+    "file": "src/main/java/com/github/jlangch/venice/impl/util/io/LoadPaths.java",
+    "class": "LoadPaths",
+    "method": "isFileWithinDirectory"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/com/github/jlangch/venice/impl/util/io/LoadPaths.java": [
+    "private boolean isFileWithinDirectory("
+   ]
+  }
+ },
+ "cd17287603b": {
+  "fix_locations": [
+   {
+    "file": "core/src/main/java/io/undertow/server/handlers/resource/ResourceHandler.java",
+    "class": "ResourceHandler",
+    "method": "serveResource"
+   },
+   {
+    "file": "servlet/src/main/java/io/undertow/servlet/handlers/DefaultServlet.java",
+    "class": "DefaultServlet",
+    "method": "doGet"
+   },
+   {
+    "file": "servlet/src/main/java/io/undertow/servlet/handlers/ServletPathMatches.java",
+    "class": "ServletPathMatches",
+    "method": "findWelcomeFile"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "core/src/main/java/io/undertow/server/handlers/resource/ResourceHandler.java": [
+    "private void serveResource(final HttpServerExchange exchange, final boolean sendContent) {"
+   ],
+   "servlet/src/main/java/io/undertow/servlet/handlers/DefaultServlet.java": [
+    "protected void doGet(final HttpServletRequest req, final HttpServletResponse resp) throws ServletException, IOException {"
+   ],
+   "servlet/src/main/java/io/undertow/servlet/handlers/ServletPathMatches.java": [
+    "private ServletPathMatch findWelcomeFile(final String path, boolean requiresRedirect) {"
+   ]
+  }
+ },
+ "c2d75645f89": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/org/sqlite/SQLiteConnection.java",
+    "class": "SQLiteConnection",
+    "method": "extractResource"
+   },
+   {
+    "file": "src/main/java/org/sqlite/SQLiteConnection.java",
+    "class": "SQLiteConnection",
+    "method": "open"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/org/sqlite/SQLiteConnection.java": [
+    "private static DB open(String url, String origFileName, Properties props) throws SQLException {",
+    "private static File extractResource(URL resourceAddr) throws IOException {"
+   ]
+  }
+ },
+ "c43f0ebf880": {
+  "fix_locations": [
+   {
+    "file": "agent/core/src/main/java/org/jolokia/http/AgentServlet.java",
+    "class": "AgentServlet",
+    "method": "sendStreamingResponse"
+   },
+   {
+    "file": "agent/core/src/main/java/org/jolokia/http/AgentServlet.java",
+    "class": "AgentServlet",
+    "method": "getMimeType"
+   },
+   {
+    "file": "agent/core/src/main/java/org/jolokia/http/AgentServlet.java",
+    "class": "AgentServlet",
+    "method": "sendResponse"
+   },
+   {
+    "file": "agent/core/src/main/java/org/jolokia/http/AgentServlet.java",
+    "class": "AgentServlet",
+    "method": "sendAllJSON"
+   },
+   {
+    "file": "agent/core/src/main/java/org/jolokia/http/AgentServlet.java",
+    "class": "AgentServlet",
+    "method": "isStreamingEnabled"
+   },
+   {
+    "file": "agent/core/src/main/java/org/jolokia/http/AgentServlet.java",
+    "class": "AgentServlet",
+    "method": "handleSecurely"
+   },
+   {
+    "file": "agent/jvm/src/main/java/org/jolokia/jvmagent/handler/JolokiaHttpHandler.java",
+    "class": "JolokiaHttpHandler",
+    "method": "doHandle"
+   },
+   {
+    "file": "agent/jvm/src/main/java/org/jolokia/jvmagent/handler/JolokiaHttpHandler.java",
+    "class": "JolokiaHttpHandler",
+    "method": "sendAllJSON"
+   },
+   {
+    "file": "agent/jvm/src/main/java/org/jolokia/jvmagent/handler/JolokiaHttpHandler.java",
+    "class": "JolokiaHttpHandler",
+    "method": "createLogHandler"
+   },
+   {
+    "file": "agent/jvm/src/main/java/org/jolokia/jvmagent/handler/JolokiaHttpHandler.java",
+    "class": "JolokiaHttpHandler",
+    "method": "getHostName"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "agent/core/src/main/java/org/jolokia/http/AgentServlet.java": [
+    "private JSONAware handleSecurely(final ServletRequestHandler pReqHandler, final HttpServletRequest pReq, final HttpServletResponse pResp) throws IOException, PrivilegedActionException {",
+    "private String getMimeType(HttpServletRequest pReq) {",
+    "private boolean isStreamingEnabled(HttpServletRequest pReq) {",
+    "private void sendResponse(HttpServletResponse pResp, HttpServletRequest pReq, JSONAware pJson) throws IOException {",
+    "private void sendStreamingResponse(HttpServletResponse pResp, String pCallback, JSONStreamAware pJson) throws IOException {",
+    "private void sendAllJSON(HttpServletResponse pResp, String callback, JSONAware pJson) throws IOException {"
+   ],
+   "agent/jvm/src/main/java/org/jolokia/jvmagent/handler/JolokiaHttpHandler.java": [
+    "public void doHandle(HttpExchange pExchange) throws IOException {",
+    "private String getHostName(InetSocketAddress address) {",
+    "private void sendAllJSON(HttpExchange pExchange, ParsedUri pParsedUri, JSONAware pJson) throws IOException {",
+    "private LogHandler createLogHandler(String pLogHandlerClass, String pDebug) {"
+   ]
+  }
+ },
+ "c076eea31b3": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    "class": "ClassPathResourceHandler",
+    "method": "getResource"
+   },
+   {
+    "file": "src/main/java/spark/resource/ExternalResourceHandler.java",
+    "class": "ExternalResourceHandler",
+    "method": "getResource"
+   },
+   {
+    "file": "src/main/java/spark/staticfiles/StaticFilesConfiguration.java",
+    "class": "StaticFilesConfiguration",
+    "method": "consumeWithFileResourceHandlers"
+   },
+   {
+    "file": "src/main/java/spark/staticfiles/StaticFilesConfiguration.java",
+    "class": "StaticFilesConfiguration",
+    "method": "configure"
+   },
+   {
+    "file": "src/main/java/spark/staticfiles/StaticFilesConfiguration.java",
+    "class": "StaticFilesConfiguration",
+    "method": "setExpireTimeSeconds"
+   },
+   {
+    "file": "src/main/java/spark/staticfiles/StaticFilesConfiguration.java",
+    "class": "StaticFilesConfiguration",
+    "method": "configureJarCase"
+   },
+   {
+    "file": "src/main/java/spark/utils/StringUtils.java",
+    "class": "StringUtils",
+    "method": "toString"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/spark/resource/ClassPathResourceHandler.java": [
+    "protected AbstractFileResolvingResource getResource(String path) throws MalformedURLException {"
+   ],
+   "src/main/java/spark/resource/ExternalResourceHandler.java": [
+    "protected AbstractFileResolvingResource getResource(String path) throws MalformedURLException {"
+   ],
+   "src/main/java/spark/staticfiles/StaticFilesConfiguration.java": [
+    "private boolean consumeWithFileResourceHandlers(HttpServletRequest httpRequest,",
+    "public synchronized void configure(String folder) {",
+    "private boolean configureJarCase(String folder, ClassPathResource resource) throws IOException {",
+    "public void setExpireTimeSeconds(long expireTimeSeconds) {"
+   ],
+   "src/main/java/spark/utils/StringUtils.java": [
+    "public static String toString(byte[] bytes, String encoding) {"
+   ]
+  }
+ },
+ "c2116d9c691": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/spark/resource/ClassPathResource.java",
+    "class": "ClassPathResource",
+    "method": "ClassPathResource"
+   },
+   {
+    "file": "src/main/java/spark/resource/ClassPathResource.java",
+    "class": "ClassPathResource",
+    "method": "getPath"
+   },
+   {
+    "file": "src/main/java/spark/resource/ClassPathResource.java",
+    "class": "ClassPathResource",
+    "method": "getPath"
+   },
+   {
+    "file": "src/main/java/spark/resource/ClassPathResource.java",
+    "class": "ClassPathResource",
+    "method": "ClassPathResource"
+   },
+   {
+    "file": "src/main/java/spark/resource/ClassPathResource.java",
+    "class": "ClassPathResource",
+    "method": "ClassPathResource"
+   },
+   {
+    "file": "src/main/java/spark/resource/ClassPathResource.java",
+    "class": "ClassPathResource",
+    "method": "getInputStream"
+   },
+   {
+    "file": "src/main/java/spark/resource/ClassPathResource.java",
+    "class": "ClassPathResource",
+    "method": "getURL"
+   },
+   {
+    "file": "src/main/java/spark/resource/ClassPathResource.java",
+    "class": "ClassPathResource",
+    "method": "exists"
+   },
+   {
+    "file": "src/main/java/spark/resource/ClassPathResource.java",
+    "class": "ClassPathResource",
+    "method": "equals"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/spark/resource/ClassPathResource.java": [
+    "public ClassPathResource(String path, ClassLoader classLoader) {",
+    "protected ClassPathResource(String path, ClassLoader classLoader, Class<?> clazz) {",
+    "public final String getPath() {",
+    "public boolean exists() {",
+    "public InputStream getInputStream() throws IOException {",
+    "public URL getURL() throws IOException {",
+    "public boolean equals(Object obj) {"
+   ]
+  }
+ },
+ "cfd6cd29a8e": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/com/diffplug/gradle/ZipMisc.java",
+    "class": "ZipMisc",
+    "method": "unzip"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/com/diffplug/gradle/ZipMisc.java": [
+    "public static void unzip(File input, File destinationDir) throws IOException {"
+   ]
+  }
+ },
+ "c0b771ff35a": {
+  "fix_locations": [
+   {
+    "file": "xwiki-commons-core/xwiki-commons-velocity/src/main/java/org/xwiki/velocity/introspection/SecureIntrospector.java",
+    "class": "SecureIntrospector",
+    "method": "SecureIntrospector"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "xwiki-commons-core/xwiki-commons-velocity/src/main/java/org/xwiki/velocity/introspection/SecureIntrospector.java": [
+    "public SecureIntrospector(String[] badClasses, String[] badPackages, Logger log)"
+   ]
+  }
+ },
+ "c0107e45b10": {
+  "fix_locations": [
+   {
+    "file": "xwiki-commons-core/xwiki-commons-xml/src/main/java/org/xwiki/xml/internal/html/DefaultHTMLCleaner.java",
+    "class": "DefaultHTMLCleaner",
+    "method": "getDefaultConfiguration"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "xwiki-commons-core/xwiki-commons-xml/src/main/java/org/xwiki/xml/internal/html/DefaultHTMLCleaner.java": [
+    "public HTMLCleanerConfiguration getDefaultConfiguration()"
+   ]
+  }
+ },
+ "cfaa7686b1b": {
+  "fix_locations": [
+   {
+    "file": "xwiki-commons-core/xwiki-commons-xml/src/main/java/org/xwiki/xml/internal/html/DefaultHTMLCleaner.java",
+    "class": "DefaultHTMLCleaner",
+    "method": "getDefaultCleanerTransformations"
+   },
+   {
+    "file": "xwiki-commons-core/xwiki-commons-xml/src/main/java/org/xwiki/xml/internal/html/DefaultHTMLCleaner.java",
+    "class": "DefaultHTMLCleaner",
+    "method": "getDefaultCleanerProperties"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "xwiki-commons-core/xwiki-commons-xml/src/main/java/org/xwiki/xml/internal/html/DefaultHTMLCleaner.java": [
+    "private CleanerProperties getDefaultCleanerProperties(HTMLCleanerConfiguration configuration)",
+    "private TrimAttributeCleanerTransformations getDefaultCleanerTransformations(HTMLCleanerConfiguration configuration)"
+   ]
+  }
+ },
+ "c8f7b60e11f": {
+  "fix_locations": [
+   {
+    "file": "xwiki-commons-core/xwiki-commons-xml/src/main/java/org/xwiki/xml/internal/html/SecureHTMLElementSanitizer.java",
+    "class": "SecureHTMLElementSanitizer",
+    "method": "isAllowedValue"
+   },
+   {
+    "file": "xwiki-commons-core/xwiki-commons-xml/src/main/java/org/xwiki/xml/internal/html/SecureHTMLElementSanitizer.java",
+    "class": "SecureHTMLElementSanitizer",
+    "method": "isAttributeAllowed"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "xwiki-commons-core/xwiki-commons-xml/src/main/java/org/xwiki/xml/internal/html/SecureHTMLElementSanitizer.java": [
+    "public boolean isAttributeAllowed(String elementName, String attributeName, String attributeValue)",
+    "private boolean isAllowedValue(String lowercaseElementName, String lowercaseAttributeName, String attributeValue)"
+   ]
+  }
+ },
+ "c4580b9c10b": {
+  "fix_locations": [
+   {
+    "file": "xwiki-commons-core/xwiki-commons-xml/src/main/java/org/xwiki/xml/internal/html/HTMLDefinitions.java",
+    "class": "HTMLDefinitions",
+    "method": "HTMLDefinitions"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "xwiki-commons-core/xwiki-commons-xml/src/main/java/org/xwiki/xml/internal/html/HTMLDefinitions.java": [
+    "public HTMLDefinitions()"
+   ]
+  }
+ },
+ "c93f561bd46": {
+  "fix_locations": [
+   {
+    "file": "xxl-job-admin/src/main/java/com/xxl/job/admin/controller/JobGroupController.java",
+    "class": "JobGroupController",
+    "method": "save"
+   },
+   {
+    "file": "xxl-job-admin/src/main/java/com/xxl/job/admin/controller/UserController.java",
+    "class": "UserController",
+    "method": "pageList"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "xxl-job-admin/src/main/java/com/xxl/job/admin/controller/JobGroupController.java": [
+    "public ReturnT<String> save(XxlJobGroup xxlJobGroup){"
+   ],
+   "xxl-job-admin/src/main/java/com/xxl/job/admin/controller/UserController.java": [
+    "public Map<String, Object> pageList(@RequestParam(required = false, defaultValue = \"0\") int start,"
+   ]
+  }
+ },
+ "c5283696d22": {
+  "fix_locations": [
+   {
+    "file": "obr/src/main/java/org/apache/karaf/obr/command/util/FileUtil.java",
+    "class": "FileUtil",
+    "method": "unjar"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "obr/src/main/java/org/apache/karaf/obr/command/util/FileUtil.java": [
+    "public static void unjar(JarInputStream jis, File dir)"
+   ]
+  }
+ },
+ "c5f854eca00": {
+  "fix_locations": [
+   {
+    "file": "graylog2-server/src/main/java/org/graylog2/rest/resources/system/debug/bundle/SupportBundleService.java",
+    "class": "SupportBundleService",
+    "method": "downloadBundle"
+   },
+   {
+    "file": "graylog2-server/src/main/java/org/graylog2/rest/resources/system/debug/bundle/SupportBundleService.java",
+    "class": "SupportBundleService",
+    "method": "ensureFileWithinBundleDir"
+   },
+   {
+    "file": "graylog2-server/src/main/java/org/graylog2/rest/resources/system/debug/bundle/SupportBundleService.java",
+    "class": "SupportBundleService",
+    "method": "deleteBundle"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "graylog2-server/src/main/java/org/graylog2/rest/resources/system/debug/bundle/SupportBundleService.java": [
+    "public void downloadBundle(String filename, OutputStream outputStream) throws IOException {",
+    "private void ensureFileWithinBundleDir(String filename) throws IOException {",
+    "public void deleteBundle(String filename) throws IOException {"
+   ]
+  }
+ },
+ "c7cc07b91f0": {
+  "fix_locations": [
+   {
+    "file": "services/src/main/java/org/keycloak/authentication/actiontoken/execactions/ExecuteActionsActionTokenHandler.java",
+    "class": "ExecuteActionsActionTokenHandler",
+    "method": "getVerifiers"
+   },
+   {
+    "file": "services/src/main/java/org/keycloak/services/resources/admin/UserResource.java",
+    "class": "UserResource",
+    "method": "executeActionsEmail"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "services/src/main/java/org/keycloak/authentication/actiontoken/execactions/ExecuteActionsActionTokenHandler.java": [
+    "public Predicate<? super ExecuteActionsActionToken>[] getVerifiers(ActionTokenContext<ExecuteActionsActionToken> tokenContext) {"
+   ],
+   "services/src/main/java/org/keycloak/services/resources/admin/UserResource.java": [
+    "public Response executeActionsEmail(@QueryParam(OIDCLoginProtocol.REDIRECT_URI_PARAM) String redirectUri,"
+   ]
+  }
+ },
+ "cf10ea9f18c": {
+  "fix_locations": [
+   {
+    "file": "services/src/main/java/org/keycloak/protocol/oidc/endpoints/LogoutEndpoint.java",
+    "class": "LogoutEndpoint",
+    "method": "doBrowserLogout"
+   },
+   {
+    "file": "services/src/main/java/org/keycloak/protocol/oidc/endpoints/LogoutEndpoint.java",
+    "class": "LogoutEndpoint",
+    "method": "logoutConfirmGet"
+   },
+   {
+    "file": "services/src/main/java/org/keycloak/protocol/oidc/endpoints/LogoutEndpoint.java",
+    "class": "LogoutEndpoint",
+    "method": "logoutConfirmAction"
+   },
+   {
+    "file": "services/src/main/java/org/keycloak/protocol/oidc/utils/RedirectUtils.java",
+    "class": "RedirectUtils",
+    "method": "verifyRedirectUri"
+   },
+   {
+    "file": "services/src/main/java/org/keycloak/protocol/oidc/utils/RedirectUtils.java",
+    "class": "RedirectUtils",
+    "method": "lowerCaseHostname"
+   },
+   {
+    "file": "services/src/main/java/org/keycloak/protocol/oidc/utils/RedirectUtils.java",
+    "class": "RedirectUtils",
+    "method": "getSingleValidRedirectUri"
+   },
+   {
+    "file": "services/src/main/java/org/keycloak/services/managers/AuthenticationSessionManager.java",
+    "class": "AuthenticationSessionManager",
+    "method": "getAuthSessionCookies"
+   },
+   {
+    "file": "services/src/main/java/org/keycloak/services/managers/UserSessionCrossDCManager.java",
+    "class": "UserSessionCrossDCManager",
+    "method": "getUserSessionIfExistsRemotely"
+   },
+   {
+    "file": "services/src/main/java/org/keycloak/services/resources/SessionCodeChecks.java",
+    "class": "SessionCodeChecks",
+    "method": "initialVerifyAuthSession"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "services/src/main/java/org/keycloak/protocol/oidc/endpoints/LogoutEndpoint.java": [
+    "public Response logoutConfirmAction() {",
+    "public Response logoutConfirmGet() {",
+    "private Response doBrowserLogout(AuthenticationSessionModel logoutSession) {"
+   ],
+   "services/src/main/java/org/keycloak/protocol/oidc/utils/RedirectUtils.java": [
+    "public static String verifyRedirectUri(KeycloakSession session, String rootUrl, String redirectUri, Set<String> validRedirects, boolean requireRedirectUri) {",
+    "private static String lowerCaseHostname(String redirectUri) {",
+    "private static String getSingleValidRedirectUri(Collection<String> validRedirects) {"
+   ],
+   "services/src/main/java/org/keycloak/services/managers/AuthenticationSessionManager.java": [
+    "List<String> getAuthSessionCookies(RealmModel realm) {"
+   ],
+   "services/src/main/java/org/keycloak/services/managers/UserSessionCrossDCManager.java": [
+    "public UserSessionModel getUserSessionIfExistsRemotely(AuthenticationSessionManager asm, RealmModel realm) {"
+   ],
+   "services/src/main/java/org/keycloak/services/resources/SessionCodeChecks.java": [
+    "public AuthenticationSessionModel initialVerifyAuthSession() {"
+   ]
+  }
+ },
+ "c271afcab2a": {
+  "fix_locations": [
+   {
+    "file": "services/src/main/java/org/keycloak/forms/login/freemarker/FreeMarkerLoginFormsProvider.java",
+    "class": "FreeMarkerLoginFormsProvider",
+    "method": "createResponse"
+   },
+   {
+    "file": "services/src/main/java/org/keycloak/theme/KeycloakSanitizerMethod.java",
+    "class": "KeycloakSanitizerMethod",
+    "method": "exec"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "services/src/main/java/org/keycloak/forms/login/freemarker/FreeMarkerLoginFormsProvider.java": [
+    "protected Response createResponse(LoginFormsPages page) {"
+   ],
+   "services/src/main/java/org/keycloak/theme/KeycloakSanitizerMethod.java": [
+    "public Object exec(List list) throws TemplateModelException {"
+   ]
+  }
+ },
+ "c3554c2f8e5": {
+  "fix_locations": [
+   {
+    "file": "services/src/main/java/org/keycloak/protocol/oidc/utils/RedirectUtils.java",
+    "class": "RedirectUtils",
+    "method": "decodeRedirectUri"
+   },
+   {
+    "file": "services/src/main/java/org/keycloak/protocol/oidc/utils/RedirectUtils.java",
+    "class": "RedirectUtils",
+    "method": "validateRedirectUriWildcard"
+   },
+   {
+    "file": "services/src/main/java/org/keycloak/protocol/oidc/utils/RedirectUtils.java",
+    "class": "RedirectUtils",
+    "method": "matchesRedirects"
+   },
+   {
+    "file": "services/src/main/java/org/keycloak/protocol/oidc/utils/RedirectUtils.java",
+    "class": "RedirectUtils",
+    "method": "verifyRedirectUri"
+   },
+   {
+    "file": "services/src/main/java/org/keycloak/protocol/oidc/utils/RedirectUtils.java",
+    "class": "RedirectUtils",
+    "method": "resolveValidRedirects"
+   },
+   {
+    "file": "services/src/main/java/org/keycloak/protocol/oidc/utils/RedirectUtils.java",
+    "class": "RedirectUtils",
+    "method": "getNormalizedRedirectUri"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "services/src/main/java/org/keycloak/protocol/oidc/utils/RedirectUtils.java": [
+    "public static Set<String> resolveValidRedirects(KeycloakSession session, String rootUrl, Set<String> validRedirects) {",
+    "public static String verifyRedirectUri(KeycloakSession session, String rootUrl, String redirectUri, Set<String> validRedirects, boolean requireRedirectUri) {",
+    "private static String getNormalizedRedirectUri(String redirectUri) {",
+    "private static String decodeRedirectUri(String redirectUri) {",
+    "private static boolean matchesRedirects(Set<String> validRedirects, String redirect, boolean allowWildcards) {",
+    "public static String validateRedirectUriWildcard(String redirectUri) {"
+   ]
+  }
+ },
+ "cc09ef2daa8": {
+  "fix_locations": [
+   {
+    "file": "activemq-broker/src/main/java/org/apache/activemq/broker/TransportConnection.java",
+    "class": "TransportConnection",
+    "method": "processControlCommand"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "activemq-broker/src/main/java/org/apache/activemq/broker/TransportConnection.java": [
+    "public Response processControlCommand(ControlCommand command) throws Exception {"
+   ]
+  }
+ },
+ "cb5d3e69c22": {
+  "fix_locations": [
+   {
+    "file": "activemq-broker/src/main/java/org/apache/activemq/broker/jmx/ManagementContext.java",
+    "class": "ManagementContext",
+    "method": "createConnector"
+   },
+   {
+    "file": "activemq-broker/src/main/java/org/apache/activemq/broker/jmx/ManagementContext.java",
+    "class": "ManagementContext",
+    "method": "createConnector"
+   },
+   {
+    "file": "activemq-broker/src/main/java/org/apache/activemq/broker/jmx/ManagementContext.java",
+    "class": "ManagementContext",
+    "method": "createConnector"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "activemq-broker/src/main/java/org/apache/activemq/broker/jmx/ManagementContext.java": [
+    "private void createConnector(MBeanServer mbeanServer) throws MalformedObjectNameException, IOException {"
+   ]
+  }
+ }
+}

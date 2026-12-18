@@ -1,0 +1,2630 @@
+{
+ "cdbd49ef5da": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/hudson/plugins/depgraph_view/model/graph/ProjectNode.java",
+    "class": "ProjectNode",
+    "method": "getName"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/hudson/plugins/depgraph_view/model/graph/ProjectNode.java": [
+    "public String getName() {"
+   ]
+  }
+ },
+ "c6383f74f5f": {
+  "fix_locations": [
+   {
+    "file": "core/src/main/java/hudson/cli/CreateJobCommand.java",
+    "class": "CreateJobCommand",
+    "method": "run"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "core/src/main/java/hudson/cli/CreateJobCommand.java": [
+    "protected int run() throws Exception {"
+   ]
+  }
+ },
+ "c0b54dba5e5": {
+  "fix_locations": [
+   {
+    "file": "vaadin-spreadsheet-flow-parent/vaadin-spreadsheet-flow/src/main/java/com/vaadin/flow/component/spreadsheet/ContextMenuManager.java",
+    "class": "ContextMenuManager",
+    "method": "createActionsListForSelection"
+   },
+   {
+    "file": "vaadin-spreadsheet-flow-parent/vaadin-spreadsheet-flow/src/main/java/com/vaadin/flow/component/spreadsheet/ContextMenuManager.java",
+    "class": "ContextMenuManager",
+    "method": "createActionsListForColumn"
+   },
+   {
+    "file": "vaadin-spreadsheet-flow-parent/vaadin-spreadsheet-flow/src/main/java/com/vaadin/flow/component/spreadsheet/ContextMenuManager.java",
+    "class": "ContextMenuManager",
+    "method": "createActionsListForRow"
+   },
+   {
+    "file": "vaadin-spreadsheet-flow-parent/vaadin-spreadsheet-flow/src/main/java/com/vaadin/flow/component/spreadsheet/client/SpreadsheetActionDetails.java",
+    "class": "SpreadsheetActionDetails",
+    "method": ""
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "vaadin-spreadsheet-flow-parent/vaadin-spreadsheet-flow/src/main/java/com/vaadin/flow/component/spreadsheet/ContextMenuManager.java": [
+    "protected ArrayList<SpreadsheetActionDetails> createActionsListForSelection() {",
+    "protected ArrayList<SpreadsheetActionDetails> createActionsListForColumn(",
+    "protected ArrayList<SpreadsheetActionDetails> createActionsListForRow("
+   ],
+   "vaadin-spreadsheet-flow-parent/vaadin-spreadsheet-flow/src/main/java/com/vaadin/flow/component/spreadsheet/client/SpreadsheetActionDetails.java": [
+    "public class SpreadsheetActionDetails implements Serializable {"
+   ]
+  }
+ },
+ "c77ba6ebf5f": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/com/vrondakis/zap/ZapAction.java",
+    "class": "ZapAction",
+    "method": "doDynamic"
+   },
+   {
+    "file": "src/main/java/com/vrondakis/zap/ZapArchive.java",
+    "class": "ZapArchive",
+    "method": "saveStaticFiles"
+   },
+   {
+    "file": "src/main/java/com/vrondakis/zap/ZapArchive.java",
+    "class": "ZapArchive",
+    "method": "saveFalsePositives"
+   },
+   {
+    "file": "src/main/java/com/vrondakis/zap/ZapArchive.java",
+    "class": "ZapArchive",
+    "method": "archiveRawReport"
+   },
+   {
+    "file": "src/main/java/com/vrondakis/zap/workflow/ArchiveZapExecution.java",
+    "class": "ArchiveZapExecution",
+    "method": "start"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/com/vrondakis/zap/ZapAction.java": [
+    "public void doDynamic(StaplerRequest req, StaplerResponse rsp) throws IOException, ServletException {"
+   ],
+   "src/main/java/com/vrondakis/zap/ZapArchive.java": [
+    "private boolean saveStaticFiles(File dir) {",
+    "private void saveFalsePositives(String falsePositivesFilePath, File workspace, @Nonnull TaskListener taskListener,",
+    "public boolean archiveRawReport(Run<?, ?> dir, @Nonnull Job<?, ?> job, @Nonnull TaskListener taskListener,"
+   ],
+   "src/main/java/com/vrondakis/zap/workflow/ArchiveZapExecution.java": [
+    "public boolean start() {"
+   ]
+  }
+ },
+ "c73fc3369e3": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/org/jenkinsci/plugins/workflow/support/steps/build/BuildTriggerStep.java",
+    "class": "BuildTriggerStep",
+    "method": ""
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/org/jenkinsci/plugins/workflow/support/steps/build/BuildTriggerStep.java": [
+    "public class BuildTriggerStep extends Step {"
+   ]
+  }
+ },
+ "c3320a457b7": {
+  "fix_locations": [
+   {
+    "file": "server/src/main/java/org/cloudfoundry/identity/uaa/login/SessionController.java",
+    "class": "SessionController",
+    "method": "session"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "server/src/main/java/org/cloudfoundry/identity/uaa/login/SessionController.java": [
+    "public String session(Model model, @RequestParam String clientId, @RequestParam String messageOrigin) {"
+   ]
+  }
+ },
+ "cd18adbad31": {
+  "fix_locations": [
+   {
+    "file": "src/main/org/apache/tools/ant/MagicNames.java",
+    "class": "MagicNames",
+    "method": ""
+   },
+   {
+    "file": "src/main/org/apache/tools/ant/util/FileUtils.java",
+    "class": "FileUtils",
+    "method": "createTempFile"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/org/apache/tools/ant/MagicNames.java": [
+    "public final class MagicNames {"
+   ],
+   "src/main/org/apache/tools/ant/util/FileUtils.java": [
+    "public File createTempFile(final Project project, String prefix, String suffix,"
+   ]
+  }
+ },
+ "cdc92ad1b4f": {
+  "fix_locations": [
+   {
+    "file": "pf4j/src/main/java/org/pf4j/util/Unzip.java",
+    "class": "Unzip",
+    "method": "extract"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "pf4j/src/main/java/org/pf4j/util/Unzip.java": [
+    "public void extract() throws IOException {"
+   ]
+  }
+ },
+ "c9d1049ebe4": {
+  "fix_locations": [
+   {
+    "file": "hsweb-system/hsweb-system-file/src/main/java/org/hswebframework/web/file/FileUploadProperties.java",
+    "class": "FileUploadProperties",
+    "method": "createStaticSavePath"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "hsweb-system/hsweb-system-file/src/main/java/org/hswebframework/web/file/FileUploadProperties.java": [
+    "public StaticFileInfo createStaticSavePath(String name) {"
+   ]
+  }
+ },
+ "ce1984d7f56": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/org/jenkinsci/plugins/gitclient/CliGitAPIImpl.java",
+    "class": "CliGitAPIImpl",
+    "method": "createTempFile"
+   },
+   {
+    "file": "src/main/java/org/jenkinsci/plugins/gitclient/CliGitAPIImpl.java",
+    "class": "CliGitAPIImpl",
+    "method": "launchCommandWithCredentials"
+   },
+   {
+    "file": "src/main/java/org/jenkinsci/plugins/gitclient/verifier/ManuallyProvidedKeyVerifier.java",
+    "class": "ManuallyProvidedKeyVerifier",
+    "method": "forCliGit"
+   },
+   {
+    "file": "src/main/java/org/jenkinsci/plugins/gitclient/verifier/ManuallyProvidedKeyVerifier.java",
+    "class": "ManuallyProvidedKeyVerifier",
+    "method": "escapePath"
+   },
+   {
+    "file": "src/main/java/org/jenkinsci/plugins/gitclient/verifier/ManuallyProvidedKeyVerifier.java",
+    "class": "ManuallyProvidedKeyVerifier",
+    "method": "getKnownHostsFile"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/org/jenkinsci/plugins/gitclient/CliGitAPIImpl.java": [
+    "Path createTempFile(String prefix, String suffix) throws IOException {",
+    "private String launchCommandWithCredentials("
+   ],
+   "src/main/java/org/jenkinsci/plugins/gitclient/verifier/ManuallyProvidedKeyVerifier.java": [
+    "public AbstractCliGitHostKeyVerifier forCliGit(TaskListener listener) {",
+    "private static String escapePath(Path path) {",
+    "public File getKnownHostsFile() {"
+   ]
+  }
+ },
+ "c2d18eff96f": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/hudson/plugins/emailext/EmailExtTemplateAction.java",
+    "class": "EmailExtTemplateAction",
+    "method": "renderTemplate"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/hudson/plugins/emailext/EmailExtTemplateAction.java": [
+    "public String[] renderTemplate(String templateFile, String buildId) {"
+   ]
+  }
+ },
+ "cdd83392f8e": {
+  "fix_locations": [
+   {
+    "file": "src/com/mchange/v2/c3p0/cfg/C3P0Config.java",
+    "class": "C3P0Config",
+    "method": "getUserOverridesAsString"
+   },
+   {
+    "file": "src/com/mchange/v2/c3p0/impl/C3P0ImplUtils.java",
+    "class": "C3P0ImplUtils",
+    "method": ""
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/com/mchange/v2/c3p0/cfg/C3P0Config.java": [
+    "public static String getUserOverridesAsString(String configName) throws IOException"
+   ],
+   "src/com/mchange/v2/c3p0/impl/C3P0ImplUtils.java": [
+    "public final class C3P0ImplUtils"
+   ]
+  }
+ },
+ "c91a743297e": {
+  "fix_locations": [
+   {
+    "file": "main/boofcv-io/src/main/java/boofcv/io/calibration/CalibrationIO.java",
+    "class": "CalibrationIO",
+    "method": "createYmlObject"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "main/boofcv-io/src/main/java/boofcv/io/calibration/CalibrationIO.java": [
+    "public static Yaml createYmlObject() {"
+   ]
+  }
+ },
+ "c4ec7770682": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/org/zeroturnaround/zip/ZipUtil.java",
+    "class": "ZipUtil",
+    "method": "checkDestinationFileForTraversal"
+   },
+   {
+    "file": "src/main/java/org/zeroturnaround/zip/Zips.java",
+    "class": "UnpackingCallback",
+    "method": "process"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/org/zeroturnaround/zip/ZipUtil.java": [
+    "private static File checkDestinationFileForTraversal(File outputDir, String name, File destFile) throws IOException {"
+   ],
+   "src/main/java/org/zeroturnaround/zip/Zips.java": [
+    "public void process(InputStream in, ZipEntry zipEntry) throws IOException {",
+    "public void process(InputStream in, ZipEntry zipEntry) throws IOException {"
+   ]
+  }
+ },
+ "cc7e1fb255d": {
+  "fix_locations": [
+   {
+    "file": "solon-projects/solon-faas/solon-faas-luffy/src/main/java/org/noear/solon/luffy/impl/JtFunctionLoaderFile.java",
+    "class": "JtFunctionLoaderFile",
+    "method": "fileGet"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "solon-projects/solon-faas/solon-faas-luffy/src/main/java/org/noear/solon/luffy/impl/JtFunctionLoaderFile.java": [
+    "public AFileModel fileGet(String path) throws Exception {"
+   ]
+  }
+ },
+ "cdff87c5ecc": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/redhat/jenkins/plugins/rhda/step/CRDAStep.java",
+    "class": "Execution",
+    "method": "run"
+   },
+   {
+    "file": "src/main/java/redhat/jenkins/plugins/rhda/task/CRDABuilder.java",
+    "class": "CRDABuilder",
+    "method": "perform"
+   },
+   {
+    "file": "src/main/java/redhat/jenkins/plugins/rhda/task/CRDABuilder.java",
+    "class": "CRDABuilder",
+    "method": "processReport"
+   },
+   {
+    "file": "src/main/java/redhat/jenkins/plugins/rhda/task/CRDABuilder.java",
+    "class": "CRDABuilder",
+    "method": "saveHtmlReport"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/redhat/jenkins/plugins/rhda/step/CRDAStep.java": [
+    "protected String run() throws Exception {"
+   ],
+   "src/main/java/redhat/jenkins/plugins/rhda/task/CRDABuilder.java": [
+    "public void perform(Run<?, ?> run, FilePath workspace, EnvVars env, Launcher launcher, TaskListener listener) throws IOException, InterruptedException {",
+    "private void processReport(AnalysisReport report, TaskListener listener) throws ExecutionException, InterruptedException {",
+    "private void saveHtmlReport(byte[] html, TaskListener listener, FilePath workspace) throws IOException, InterruptedException {"
+   ]
+  }
+ },
+ "c2a5c86b8c6": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/hudson/plugins/audit_trail/AuditTrailPlugin.java",
+    "class": "AuditTrailPlugin",
+    "method": "doRegexCheck"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/hudson/plugins/audit_trail/AuditTrailPlugin.java": [
+    "public FormValidation doRegexCheck(@QueryParameter final String value)"
+   ]
+  }
+ },
+ "c945044fca4": {
+  "fix_locations": [
+   {
+    "file": "xwiki-rendering-transformations/xwiki-rendering-transformation-macro/src/main/java/org/xwiki/rendering/internal/macro/DefaultMacroContentParser.java",
+    "class": "DefaultMacroContentParser",
+    "method": "createXDOM"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "xwiki-rendering-transformations/xwiki-rendering-transformation-macro/src/main/java/org/xwiki/rendering/internal/macro/DefaultMacroContentParser.java": [
+    "private XDOM createXDOM(String content, MacroTransformationContext macroContext, boolean transform,"
+   ]
+  }
+ },
+ "c468ddca682": {
+  "fix_locations": [
+   {
+    "file": "main/src/com/google/refine/commands/browsing/ComputeClustersCommand.java",
+    "class": "ComputeClustersCommand",
+    "method": "doPost"
+   },
+   {
+    "file": "main/src/com/google/refine/commands/browsing/ComputeFacetsCommand.java",
+    "class": "ComputeFacetsCommand",
+    "method": "doPost"
+   },
+   {
+    "file": "main/src/com/google/refine/commands/browsing/GetScatterplotCommand.java",
+    "class": "GetScatterplotCommand",
+    "method": "doGet"
+   },
+   {
+    "file": "main/src/com/google/refine/commands/expr/PreviewExpressionCommand.java",
+    "class": "PreviewExpressionCommand",
+    "method": "doPost"
+   },
+   {
+    "file": "main/src/com/google/refine/commands/project/ExportRowsCommand.java",
+    "class": "ExportRowsCommand",
+    "method": "doPost"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "main/src/com/google/refine/commands/browsing/ComputeClustersCommand.java": [
+    "public void doPost(HttpServletRequest request, HttpServletResponse response)"
+   ],
+   "main/src/com/google/refine/commands/browsing/ComputeFacetsCommand.java": [
+    "public void doPost(HttpServletRequest request, HttpServletResponse response)"
+   ],
+   "main/src/com/google/refine/commands/browsing/GetScatterplotCommand.java": [
+    "public void doGet(HttpServletRequest request, HttpServletResponse response)"
+   ],
+   "main/src/com/google/refine/commands/expr/PreviewExpressionCommand.java": [
+    "public void doPost(HttpServletRequest request, HttpServletResponse response)"
+   ],
+   "main/src/com/google/refine/commands/project/ExportRowsCommand.java": [
+    "public void doPost(HttpServletRequest request, HttpServletResponse response)"
+   ]
+  }
+ },
+ "c8bae6a49df": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/htmlpublisher/HtmlPublisherTarget.java",
+    "class": "HTMLBuildAction",
+    "method": "getBackToName"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/htmlpublisher/HtmlPublisherTarget.java": [
+    "public String getBackToName() {",
+    "public String getBackToName() {"
+   ]
+  }
+ },
+ "ced3d13d9a5": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/com/fasterxml/jackson/databind/jsontype/impl/SubTypeValidator.java",
+    "class": "SubTypeValidator",
+    "method": ""
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/com/fasterxml/jackson/databind/jsontype/impl/SubTypeValidator.java": [
+    "public class SubTypeValidator"
+   ]
+  }
+ },
+ "c4f14bfdcd5": {
+  "fix_locations": [
+   {
+    "file": "java/org/apache/catalina/manager/JspHelper.java",
+    "class": "JspHelper",
+    "method": "localeToString"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "java/org/apache/catalina/manager/JspHelper.java": [
+    "private static String localeToString(Locale locale) {"
+   ]
+  }
+ },
+ "c557db77bfa": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/org/jenkinsci/plugins/DependencyCheck/transformer/FindingsTransformer.java",
+    "class": "FindingsTransformer",
+    "method": "transform"
+   },
+   {
+    "file": "src/main/java/org/jenkinsci/plugins/DependencyCheck/transformer/FindingsTransformer.java",
+    "class": "FindingsTransformer",
+    "method": "createCellWithSortValue"
+   },
+   {
+    "file": "src/main/java/org/jenkinsci/plugins/DependencyCheck/transformer/FindingsTransformer.java",
+    "class": "FindingsTransformer",
+    "method": "generateSeverityField"
+   },
+   {
+    "file": "src/main/java/org/jenkinsci/plugins/DependencyCheck/transformer/FindingsTransformer.java",
+    "class": "FindingsTransformer",
+    "method": "generateVulnerabilityField"
+   },
+   {
+    "file": "src/main/java/org/jenkinsci/plugins/DependencyCheck/transformer/FindingsTransformer.java",
+    "class": "FindingsTransformer",
+    "method": "convert"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/org/jenkinsci/plugins/DependencyCheck/transformer/FindingsTransformer.java": [
+    "public JSONObject transform(List<Finding> findings) {",
+    "private JSONObject createCellWithSortValue(Object aValue, Object aSortValue) {",
+    "private String generateSeverityField(Severity severity) {",
+    "private String generateVulnerabilityField(String source, String vulnId) {",
+    "private String convert(String str) {"
+   ]
+  }
+ },
+ "c4ab05a7b30": {
+  "fix_locations": [
+   {
+    "file": "application-blog-api/src/main/java/org/xwiki/contrib/blog/script/BlogScriptService.java",
+    "class": "BlogScriptService",
+    "method": ""
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "application-blog-api/src/main/java/org/xwiki/contrib/blog/script/BlogScriptService.java": [
+    "public class BlogScriptService implements ScriptService"
+   ]
+  }
+ },
+ "c27aeca6cf2": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/hudson/plugins/git/GitStatus.java",
+    "class": "GitStatus",
+    "method": "doNotifyCommit"
+   },
+   {
+    "file": "src/main/java/hudson/plugins/git/GitStatus.java",
+    "class": "JenkinsAbstractProjectListener",
+    "method": "onNotifyCommit"
+   },
+   {
+    "file": "src/main/java/hudson/plugins/git/GitStatus.java",
+    "class": "CommitHookCause",
+    "method": "CommitHookCause"
+   },
+   {
+    "file": "src/main/java/hudson/plugins/git/GitStatus.java",
+    "class": "CommitHookCause",
+    "method": "getShortDescription"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/hudson/plugins/git/GitStatus.java": [
+    "public HttpResponse doNotifyCommit(HttpServletRequest request, @QueryParameter(required=true) String url,",
+    "public List<ResponseContributor> onNotifyCommit(@CheckForNull String origin,",
+    "public List<ResponseContributor> onNotifyCommit(String origin, URIish uri, String sha1, List<ParameterValue> buildParameters, String... branches) {",
+    "public CommitHookCause(String sha1) {",
+    "public String getShortDescription() {"
+   ]
+  }
+ },
+ "ca416802541": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/org/jenkinsci/plugins/imagegallery/comparative/ComparativeArchivedImagesGallery.java",
+    "class": "ComparativeArchivedImagesGallery",
+    "method": "getRelativeFrom"
+   },
+   {
+    "file": "src/main/java/org/jenkinsci/plugins/imagegallery/comparative/InFolderComparativeArchivedImagesGallery.java",
+    "class": "InFolderComparativeArchivedImagesGallery",
+    "method": "createImageGallery"
+   },
+   {
+    "file": "src/main/java/org/jenkinsci/plugins/imagegallery/comparative/InFolderComparativeArchivedImagesGallery.java",
+    "class": "InFolderComparativeArchivedImagesGallery",
+    "method": "readResolve"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/org/jenkinsci/plugins/imagegallery/comparative/ComparativeArchivedImagesGallery.java": [
+    "protected List<String> getRelativeFrom(FilePath file, FilePath parent) {"
+   ],
+   "src/main/java/org/jenkinsci/plugins/imagegallery/comparative/InFolderComparativeArchivedImagesGallery.java": [
+    "public boolean createImageGallery(AbstractBuild<?, ?> build, BuildListener listener) throws InterruptedException, IOException {",
+    "public Object readResolve() {"
+   ]
+  }
+ },
+ "c69d54b15f8": {
+  "fix_locations": [
+   {
+    "file": "spring-webmvc/src/main/java/org/springframework/web/servlet/view/xslt/XsltView.java",
+    "class": "XsltView",
+    "method": "getStylesheetSource"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "spring-webmvc/src/main/java/org/springframework/web/servlet/view/xslt/XsltView.java": [
+    "protected Source getStylesheetSource() {"
+   ]
+  }
+ },
+ "c359065607f": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/net/devtech/arrp/impl/RuntimeResourcePackImpl.java",
+    "class": "RuntimeResourcePackImpl",
+    "method": "dumpDirect"
+   },
+   {
+    "file": "src/main/java/net/devtech/arrp/impl/RuntimeResourcePackImpl.java",
+    "class": "RuntimeResourcePackImpl",
+    "method": "write"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/net/devtech/arrp/impl/RuntimeResourcePackImpl.java": [
+    "public void dumpDirect(Path output) {",
+    "private void write(Path dir, Identifier identifier, byte[] data) {"
+   ]
+  }
+ },
+ "c44bec0f909": {
+  "fix_locations": [
+   {
+    "file": "robocode.core/src/main/java/net/sf/robocode/cachecleaner/CacheCleaner.java",
+    "class": "CacheCleaner",
+    "method": "recursivelyDelete"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "robocode.core/src/main/java/net/sf/robocode/cachecleaner/CacheCleaner.java": [
+    "private static void recursivelyDelete(File file) throws IOException {"
+   ]
+  }
+ },
+ "c0eaef2964f": {
+  "fix_locations": [
+   {
+    "file": "main/src/edu/mit/simile/butterfly/ButterflyModuleImpl.java",
+    "class": "ButterflyModuleImpl",
+    "method": "setPath"
+   },
+   {
+    "file": "main/src/edu/mit/simile/butterfly/ButterflyModuleImpl.java",
+    "class": "ButterflyModuleImpl",
+    "method": "getResource"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "main/src/edu/mit/simile/butterfly/ButterflyModuleImpl.java": [
+    "public void setPath(File path) {",
+    "public URL getResource(String resource) {"
+   ]
+  }
+ },
+ "cd44e1be8aa": {
+  "fix_locations": [
+   {
+    "file": "src/main/org/hjson/HjsonParser.java",
+    "class": "HjsonParser",
+    "method": "readMlString"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/org/hjson/HjsonParser.java": [
+    "private String readMlString() throws IOException {"
+   ]
+  }
+ },
+ "cbd2e14036a": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/hudson/plugins/view/dashboard/core/IframePortlet.java",
+    "class": "IframePortlet",
+    "method": "IframePortlet"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/hudson/plugins/view/dashboard/core/IframePortlet.java": [
+    "public IframePortlet(String name, String iframeSource, String divStyle) {"
+   ]
+  }
+ },
+ "cc081d3a2a3": {
+  "fix_locations": [
+   {
+    "file": "zeppelin-server/src/main/java/org/apache/zeppelin/service/NotebookService.java",
+    "class": "NotebookService",
+    "method": "normalizeNotePath"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "zeppelin-server/src/main/java/org/apache/zeppelin/service/NotebookService.java": [
+    "String normalizeNotePath(String notePath) throws IOException {"
+   ]
+  }
+ },
+ "cf90094ed60": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/widoco/WidocoUtils.java",
+    "class": "WidocoUtils",
+    "method": "unZipIt"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/widoco/WidocoUtils.java": [
+    "public static void unZipIt(String resourceName, String outputFolder) {"
+   ]
+  }
+ },
+ "cdc1938e7c8": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/com/aspectsecurity/contrast/contrastjenkins/VulnerabilityFrequencyAction.java",
+    "class": "VulnerabilityFrequencyAction",
+    "method": "getResultString"
+   },
+   {
+    "file": "src/main/java/com/aspectsecurity/contrast/contrastjenkins/VulnerabilityTrendResult.java",
+    "class": "VulnerabilityTrendResult",
+    "method": "toString"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/com/aspectsecurity/contrast/contrastjenkins/VulnerabilityFrequencyAction.java": [
+    "public String getResultString() {"
+   ],
+   "src/main/java/com/aspectsecurity/contrast/contrastjenkins/VulnerabilityTrendResult.java": [
+    "public String toString() {"
+   ]
+  }
+ },
+ "c0ffd38bab0": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/com/fortify/plugin/jenkins/FortifyPlugin.java",
+    "class": "DescriptorImpl",
+    "method": "doCheckProjectTemplate"
+   },
+   {
+    "file": "src/main/java/com/fortify/plugin/jenkins/FortifyPlugin.java",
+    "class": "DescriptorImpl",
+    "method": "doTestConnection"
+   },
+   {
+    "file": "src/main/java/com/fortify/plugin/jenkins/FortifyPlugin.java",
+    "class": "DescriptorImpl",
+    "method": "doTestCtrlConnection"
+   },
+   {
+    "file": "src/main/java/com/fortify/plugin/jenkins/FortifyPlugin.java",
+    "class": "DescriptorImpl",
+    "method": "checkCtrlUrlValue"
+   },
+   {
+    "file": "src/main/java/com/fortify/plugin/jenkins/FortifyPlugin.java",
+    "class": "DescriptorImpl",
+    "method": "doRefreshProjects"
+   },
+   {
+    "file": "src/main/java/com/fortify/plugin/jenkins/FortifyPlugin.java",
+    "class": "DescriptorImpl",
+    "method": "doRefreshVersions"
+   },
+   {
+    "file": "src/main/java/com/fortify/plugin/jenkins/FortifyPlugin.java",
+    "class": "DescriptorImpl",
+    "method": "doRefreshProjectTemplates"
+   },
+   {
+    "file": "src/main/java/com/fortify/plugin/jenkins/FortifyPlugin.java",
+    "class": "DescriptorImpl",
+    "method": "doRefreshSensorPools"
+   },
+   {
+    "file": "src/main/java/com/fortify/plugin/jenkins/FortifyPlugin.java",
+    "class": "DescriptorImpl",
+    "method": "doCreateNewProject"
+   },
+   {
+    "file": "src/main/java/com/fortify/plugin/jenkins/FortifyPlugin.java",
+    "class": "DescriptorImpl",
+    "method": "doFillAppNameItems"
+   },
+   {
+    "file": "src/main/java/com/fortify/plugin/jenkins/FortifyPlugin.java",
+    "class": "DescriptorImpl",
+    "method": "getAppNameItems"
+   },
+   {
+    "file": "src/main/java/com/fortify/plugin/jenkins/FortifyPlugin.java",
+    "class": "DescriptorImpl",
+    "method": "doFillAppVersionItems"
+   },
+   {
+    "file": "src/main/java/com/fortify/plugin/jenkins/FortifyPlugin.java",
+    "class": "DescriptorImpl",
+    "method": "getAppVersionItems"
+   },
+   {
+    "file": "src/main/java/com/fortify/plugin/jenkins/FortifyPlugin.java",
+    "class": "DescriptorImpl",
+    "method": "doAutoCompleteAppName"
+   },
+   {
+    "file": "src/main/java/com/fortify/plugin/jenkins/FortifyPlugin.java",
+    "class": "DescriptorImpl",
+    "method": "doFillProjectTemplateItems"
+   },
+   {
+    "file": "src/main/java/com/fortify/plugin/jenkins/FortifyPlugin.java",
+    "class": "DescriptorImpl",
+    "method": "getProjectTemplateItems"
+   },
+   {
+    "file": "src/main/java/com/fortify/plugin/jenkins/FortifyPlugin.java",
+    "class": "DescriptorImpl",
+    "method": "doFillFilterSetItems"
+   },
+   {
+    "file": "src/main/java/com/fortify/plugin/jenkins/FortifyPlugin.java",
+    "class": "DescriptorImpl",
+    "method": "doFillSensorPoolUUIDItems"
+   },
+   {
+    "file": "src/main/java/com/fortify/plugin/jenkins/TableAction.java",
+    "class": "TableAction",
+    "method": "doShowAllNotNew"
+   },
+   {
+    "file": "src/main/java/com/fortify/plugin/jenkins/steps/CloudScanMbs.java",
+    "class": "DescriptorImpl",
+    "method": "doRefreshProjects"
+   },
+   {
+    "file": "src/main/java/com/fortify/plugin/jenkins/steps/CloudScanMbs.java",
+    "class": "DescriptorImpl",
+    "method": "doRefreshVersions"
+   },
+   {
+    "file": "src/main/java/com/fortify/plugin/jenkins/steps/CloudScanMbs.java",
+    "class": "DescriptorImpl",
+    "method": "doFillAppNameItems"
+   },
+   {
+    "file": "src/main/java/com/fortify/plugin/jenkins/steps/CloudScanMbs.java",
+    "class": "DescriptorImpl",
+    "method": "doFillAppVersionItems"
+   },
+   {
+    "file": "src/main/java/com/fortify/plugin/jenkins/steps/CloudScanMbs.java",
+    "class": "DescriptorImpl",
+    "method": "doFillSensorPoolUUIDItems"
+   },
+   {
+    "file": "src/main/java/com/fortify/plugin/jenkins/steps/CloudScanStart.java",
+    "class": "DescriptorImpl",
+    "method": "doRefreshProjects"
+   },
+   {
+    "file": "src/main/java/com/fortify/plugin/jenkins/steps/CloudScanStart.java",
+    "class": "DescriptorImpl",
+    "method": "doRefreshVersions"
+   },
+   {
+    "file": "src/main/java/com/fortify/plugin/jenkins/steps/CloudScanStart.java",
+    "class": "DescriptorImpl",
+    "method": "doFillAppNameItems"
+   },
+   {
+    "file": "src/main/java/com/fortify/plugin/jenkins/steps/CloudScanStart.java",
+    "class": "DescriptorImpl",
+    "method": "doFillAppVersionItems"
+   },
+   {
+    "file": "src/main/java/com/fortify/plugin/jenkins/steps/CloudScanStart.java",
+    "class": "DescriptorImpl",
+    "method": "doFillSensorPoolUUIDItems"
+   },
+   {
+    "file": "src/main/java/com/fortify/plugin/jenkins/steps/FortifyUpload.java",
+    "class": "DescriptorImpl",
+    "method": "getApplicationNameItems"
+   },
+   {
+    "file": "src/main/java/com/fortify/plugin/jenkins/steps/FortifyUpload.java",
+    "class": "DescriptorImpl",
+    "method": "getApplicationVersionItems"
+   },
+   {
+    "file": "src/main/java/com/fortify/plugin/jenkins/steps/FortifyUpload.java",
+    "class": "DescriptorImpl",
+    "method": "doRefreshApplications"
+   },
+   {
+    "file": "src/main/java/com/fortify/plugin/jenkins/steps/FortifyUpload.java",
+    "class": "DescriptorImpl",
+    "method": "doRefreshVersions"
+   },
+   {
+    "file": "src/main/java/com/fortify/plugin/jenkins/steps/FortifyUpload.java",
+    "class": "DescriptorImpl",
+    "method": "doFillFilterSetItems"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/com/fortify/plugin/jenkins/FortifyPlugin.java": [
+    "public FormValidation doCheckProjectTemplate(@QueryParameter String value) {",
+    "public FormValidation doTestConnection(@QueryParameter String url, @QueryParameter String sscTokenCredentialsId, @QueryParameter Boolean isProxy,",
+    "public FormValidation doTestCtrlConnection(@QueryParameter String ctrlUrl, @QueryParameter String ctrlTokenCredentialsId, @QueryParameter Boolean isProxy) throws IOException {",
+    "private void checkCtrlUrlValue(String ctrlUrl) throws FortifyException {",
+    "public void doRefreshProjects(StaplerRequest req, StaplerResponse rsp, @QueryParameter String value) throws Exception {",
+    "public void doRefreshVersions(StaplerRequest req, StaplerResponse rsp, @QueryParameter String value) throws Exception {",
+    "public void doRefreshProjectTemplates(StaplerRequest req, StaplerResponse rsp, @QueryParameter String value) throws Exception {",
+    "public void doRefreshSensorPools(StaplerRequest req, StaplerResponse rsp, @QueryParameter String value) throws Exception {",
+    "public void doCreateNewProject(final StaplerRequest req, StaplerResponse rsp, @QueryParameter String value) throws Exception {",
+    "public ComboBoxModel doFillAppNameItems() {",
+    "public ComboBoxModel getAppNameItems() {",
+    "public ComboBoxModel doFillAppVersionItems(@QueryParameter String appName) {",
+    "public ComboBoxModel getAppVersionItems(@QueryParameter String appName) {",
+    "public AutoCompletionCandidates doAutoCompleteAppName(@QueryParameter String value) {",
+    "public ComboBoxModel doFillProjectTemplateItems() {",
+    "public ComboBoxModel getProjectTemplateItems() {",
+    "public ListBoxModel doFillFilterSetItems(@QueryParameter String appName, @QueryParameter String appVersion) {",
+    "public ListBoxModel doFillSensorPoolUUIDItems() {"
+   ],
+   "src/main/java/com/fortify/plugin/jenkins/TableAction.java": [
+    "public void doShowAllNotNew(StaplerRequest req, StaplerResponse rsp) throws IOException, ServletException {"
+   ],
+   "src/main/java/com/fortify/plugin/jenkins/steps/CloudScanMbs.java": [
+    "public void doRefreshProjects(StaplerRequest req, StaplerResponse rsp, @QueryParameter String value)",
+    "public void doRefreshVersions(StaplerRequest req, StaplerResponse rsp, @QueryParameter String value)",
+    "public ComboBoxModel doFillAppNameItems() {",
+    "public ComboBoxModel doFillAppVersionItems(@QueryParameter String appName) {",
+    "public ListBoxModel doFillSensorPoolUUIDItems() {"
+   ],
+   "src/main/java/com/fortify/plugin/jenkins/steps/CloudScanStart.java": [
+    "public void doRefreshProjects(StaplerRequest req, StaplerResponse rsp, @QueryParameter String value)",
+    "public void doRefreshVersions(StaplerRequest req, StaplerResponse rsp, @QueryParameter String value)",
+    "public ComboBoxModel doFillAppNameItems() {",
+    "public ComboBoxModel doFillAppVersionItems(@QueryParameter String appName) {",
+    "public ListBoxModel doFillSensorPoolUUIDItems() {"
+   ],
+   "src/main/java/com/fortify/plugin/jenkins/steps/FortifyUpload.java": [
+    "public ComboBoxModel getApplicationNameItems() {",
+    "public ComboBoxModel getApplicationVersionItems(@QueryParameter String applicationName) {",
+    "public void doRefreshApplications(StaplerRequest req, StaplerResponse rsp, @QueryParameter String value) throws Exception {",
+    "public void doRefreshVersions(StaplerRequest req, StaplerResponse rsp, @QueryParameter String value) throws Exception {",
+    "public ListBoxModel doFillFilterSetItems(@QueryParameter String appName, @QueryParameter String appVersion) {"
+   ]
+  }
+ },
+ "c70175e3fc9": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/hudson/matrix/MatrixProject.java",
+    "class": "MatrixProject",
+    "method": ""
+   },
+   {
+    "file": "src/main/java/hudson/matrix/TextAxis.java",
+    "class": "TextAxis",
+    "method": ""
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/hudson/matrix/MatrixProject.java": [
+    "public class MatrixProject extends AbstractProject<MatrixProject,MatrixBuild> implements TopLevelItem, SCMedItem, ItemGroup<MatrixConfiguration>, Saveable, FlyweightTask, BuildableItemWithBuildWrappers {"
+   ],
+   "src/main/java/hudson/matrix/TextAxis.java": [
+    "public class TextAxis extends Axis {"
+   ]
+  }
+ },
+ "c8813cb5e1e": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/hudson/plugins/promoted_builds/integrations/jobdsl/PromotionsExtensionPoint.java",
+    "class": "PromotionsExtensionPoint",
+    "method": "notifyItemCreated"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/hudson/plugins/promoted_builds/integrations/jobdsl/PromotionsExtensionPoint.java": [
+    "public void notifyItemCreated(Item item, DslEnvironment dslEnvironment, boolean update) {"
+   ]
+  }
+ },
+ "cbe36a59412": {
+  "fix_locations": [
+   {
+    "file": "activemq-web/src/main/java/org/apache/activemq/web/PortfolioPublishServlet.java",
+    "class": "PortfolioPublishServlet",
+    "method": "doGet"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "activemq-web/src/main/java/org/apache/activemq/web/PortfolioPublishServlet.java": [
+    "protected void doGet(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {"
+   ]
+  }
+ },
+ "c888ee6ac53": {
+  "fix_locations": [
+   {
+    "file": "intg/src/main/java/org/apache/atlas/AtlasErrorCode.java",
+    "class": "AtlasErrorCode",
+    "method": ""
+   },
+   {
+    "file": "repository/src/main/java/org/apache/atlas/repository/impexp/ZipSourceWithBackingDirectory.java",
+    "class": "ZipSourceWithBackingDirectory",
+    "method": "onImportComplete"
+   },
+   {
+    "file": "repository/src/main/java/org/apache/atlas/repository/impexp/ZipSourceWithBackingDirectory.java",
+    "class": "ZipSourceWithBackingDirectory",
+    "method": "close"
+   },
+   {
+    "file": "repository/src/main/java/org/apache/atlas/repository/impexp/ZipSourceWithBackingDirectory.java",
+    "class": "ZipSourceWithBackingDirectory",
+    "method": "setupBackingStore"
+   },
+   {
+    "file": "repository/src/main/java/org/apache/atlas/repository/impexp/ZipSourceWithBackingDirectory.java",
+    "class": "ZipSourceWithBackingDirectory",
+    "method": "writeJsonToFile"
+   },
+   {
+    "file": "repository/src/main/java/org/apache/atlas/repository/impexp/ZipSourceWithBackingDirectory.java",
+    "class": "ZipSourceWithBackingDirectory",
+    "method": "getFileFromTemporaryDirectory"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "intg/src/main/java/org/apache/atlas/AtlasErrorCode.java": [
+    "public enum AtlasErrorCode {"
+   ],
+   "repository/src/main/java/org/apache/atlas/repository/impexp/ZipSourceWithBackingDirectory.java": [
+    "public void onImportComplete(String guid) {",
+    "public void close() {",
+    "private void setupBackingStore(InputStream inputStream, String backingDirectory) throws AtlasBaseException, IOException {",
+    "private void writeJsonToFile(String entryName, byte[] jsonPayload) throws IOException {",
+    "private File getFileFromTemporaryDirectory(String entryName) {"
+   ]
+  }
+ },
+ "ce403a57dcb": {
+  "fix_locations": [
+   {
+    "file": "examples/src/main/java/org/apache/pdfbox/examples/pdmodel/ExtractEmbeddedFiles.java",
+    "class": "ExtractEmbeddedFiles",
+    "method": "main"
+   },
+   {
+    "file": "examples/src/main/java/org/apache/pdfbox/examples/pdmodel/ExtractEmbeddedFiles.java",
+    "class": "ExtractEmbeddedFiles",
+    "method": "extractFilesFromPage"
+   },
+   {
+    "file": "examples/src/main/java/org/apache/pdfbox/examples/pdmodel/ExtractEmbeddedFiles.java",
+    "class": "ExtractEmbeddedFiles",
+    "method": "extractFilesFromEFTree"
+   },
+   {
+    "file": "examples/src/main/java/org/apache/pdfbox/examples/pdmodel/ExtractEmbeddedFiles.java",
+    "class": "ExtractEmbeddedFiles",
+    "method": "extractFiles"
+   },
+   {
+    "file": "examples/src/main/java/org/apache/pdfbox/examples/pdmodel/ExtractEmbeddedFiles.java",
+    "class": "ExtractEmbeddedFiles",
+    "method": "extractFile"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "examples/src/main/java/org/apache/pdfbox/examples/pdmodel/ExtractEmbeddedFiles.java": [
+    "public static void main( String[] args ) throws IOException",
+    "private static void extractFilesFromPage(PDPage page, String filePath) throws IOException",
+    "private static void extractFilesFromEFTree(PDNameTreeNode<PDComplexFileSpecification> efTree, String filePath) throws IOException",
+    "private static void extractFiles(Map<String, PDComplexFileSpecification> names, String filePath)",
+    "private static void extractFile(String filePath, String filename, PDEmbeddedFile embeddedFile)"
+   ]
+  }
+ },
+ "c538afcb820": {
+  "fix_locations": [
+   {
+    "file": "para-core/src/main/java/com/erudika/para/core/utils/Utils.java",
+    "class": "Utils",
+    "method": "compileMustache"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "para-core/src/main/java/com/erudika/para/core/utils/Utils.java": [
+    "public static String compileMustache(Map<String, Object> context, String template) {"
+   ]
+  }
+ },
+ "c17f0eac936": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/com/sonyericsson/jenkins/plugins/bfa/model/indication/BuildLogIndication.java",
+    "class": "BuildLogIndicationDescriptor",
+    "method": "doMatchText"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/com/sonyericsson/jenkins/plugins/bfa/model/indication/BuildLogIndication.java": [
+    "public FormValidation doMatchText("
+   ]
+  }
+ },
+ "cff416ed257": {
+  "fix_locations": [
+   {
+    "file": "vertx-web/src/main/java/io/vertx/ext/web/impl/Utils.java",
+    "class": "Utils",
+    "method": "pathOffset"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "vertx-web/src/main/java/io/vertx/ext/web/impl/Utils.java": [
+    "public static String pathOffset(String path, RoutingContext context) {"
+   ]
+  }
+ },
+ "cab18f05ef1": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/org/jenkinsci/plugins/badge/StatusImage.java",
+    "class": "StatusImage",
+    "method": "StatusImage"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/org/jenkinsci/plugins/badge/StatusImage.java": [
+    "StatusImage(String subject, String status, String colorName, String animatedColorName, String style, String link) throws IOException {"
+   ]
+  }
+ },
+ "cc91258cf8c": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/org/biouno/unochoice/AbstractCascadableParameter.java",
+    "class": "AbstractCascadableParameter",
+    "method": "getReferencedParametersAsArray"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/org/biouno/unochoice/AbstractCascadableParameter.java": [
+    "public String[] getReferencedParametersAsArray() {"
+   ]
+  }
+ },
+ "cd2d5238eb7": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/org/jvnet/hudson/plugins/monitoring/HudsonMonitoringFilter.java",
+    "class": "HudsonMonitoringFilter",
+    "method": "doFilter"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/org/jvnet/hudson/plugins/monitoring/HudsonMonitoringFilter.java": [
+    "public void doFilter(ServletRequest request, ServletResponse response, FilterChain chain)"
+   ]
+  }
+ },
+ "cac619a949e": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/org/jenkinsci/plugins/gitserver/ssh/AbstractGitCommand.java",
+    "class": "AbstractGitCommand",
+    "method": "runCommand"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/org/jenkinsci/plugins/gitserver/ssh/AbstractGitCommand.java": [
+    "protected final int runCommand() throws Exception {"
+   ]
+  }
+ },
+ "c88e285cbe2": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/org/jenkinsci/plugins/workflow/support/steps/input/InputStep.java",
+    "class": "InputStep",
+    "method": ""
+   },
+   {
+    "file": "src/main/java/org/jenkinsci/plugins/workflow/support/steps/input/InputStepExecution.java",
+    "class": "InputStepExecution",
+    "method": "start"
+   },
+   {
+    "file": "src/main/java/org/jenkinsci/plugins/workflow/support/steps/input/InputStepExecution.java",
+    "class": "InputStepExecution",
+    "method": "convert"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/org/jenkinsci/plugins/workflow/support/steps/input/InputStep.java": [
+    "public class InputStep extends AbstractStepImpl implements Serializable {"
+   ],
+   "src/main/java/org/jenkinsci/plugins/workflow/support/steps/input/InputStepExecution.java": [
+    "public boolean start() throws Exception {",
+    "private Object convert(String name, ParameterValue v) throws IOException, InterruptedException {"
+   ]
+  }
+ },
+ "c14806c0098": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/hudson/plugins/release/ReleaseWrapper.java",
+    "class": "ReleaseBuildBadgeAction",
+    "method": "getReleaseVersion"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/hudson/plugins/release/ReleaseWrapper.java": [
+    "public String getReleaseVersion() {",
+    "public String getReleaseVersion() {"
+   ]
+  }
+ },
+ "c3207343b67": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/jenkins/scm/impl/subversion/SubversionSCMSource.java",
+    "class": "DescriptorImpl",
+    "method": "doCheckCredentialsId"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/jenkins/scm/impl/subversion/SubversionSCMSource.java": [
+    "public FormValidation doCheckCredentialsId(StaplerRequest req, @AncestorInPath Item context, @QueryParameter String remoteBase, @QueryParameter String value) {"
+   ]
+  }
+ },
+ "c1e2cc19cf4": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/com/jenkinsci/plugins/badge/action/BadgeSummaryAction.java",
+    "class": "BadgeSummaryAction",
+    "method": "getText"
+   },
+   {
+    "file": "src/main/java/com/jenkinsci/plugins/badge/action/HtmlBadgeAction.java",
+    "class": "HtmlBadgeAction",
+    "method": "getHtml"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/com/jenkinsci/plugins/badge/action/BadgeSummaryAction.java": [
+    "public String getText() {"
+   ],
+   "src/main/java/com/jenkinsci/plugins/badge/action/HtmlBadgeAction.java": [
+    "public String getHtml() {"
+   ]
+  }
+ },
+ "c043243828f": {
+  "fix_locations": [
+   {
+    "file": "modules/jpawebapi/src/com/haulmont/addon/jpawebapi/api/config/JpaWebApiConfig.java",
+    "class": "JpaWebApiConfig",
+    "method": ""
+   },
+   {
+    "file": "modules/jpawebapi/src/com/haulmont/addon/jpawebapi/api/controller/RestFileDownloadController.java",
+    "class": "RestFileDownloadController",
+    "method": "download"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "modules/jpawebapi/src/com/haulmont/addon/jpawebapi/api/config/JpaWebApiConfig.java": [
+    "public interface JpaWebApiConfig extends Config {"
+   ],
+   "modules/jpawebapi/src/com/haulmont/addon/jpawebapi/api/controller/RestFileDownloadController.java": [
+    "public ModelAndView download(HttpServletRequest request, HttpServletResponse response) throws IOException {"
+   ]
+  }
+ },
+ "c4438cfa806": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/hudson/plugins/violations/render/FileModelProxy.java",
+    "class": "FileModelProxy",
+    "method": "severityColumn"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/hudson/plugins/violations/render/FileModelProxy.java": [
+    "public String severityColumn(Violation v) {"
+   ]
+  }
+ },
+ "c32bd13ed74": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/com/kiuwan/plugins/kiuwanJenkinsPlugin/KiuwanConnectionProfileDescriptor.java",
+    "class": "KiuwanConnectionProfileDescriptor",
+    "method": "doCheckCredentials"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/com/kiuwan/plugins/kiuwanJenkinsPlugin/KiuwanConnectionProfileDescriptor.java": [
+    "public FormValidation doCheckCredentials(@QueryParameter String username,"
+   ]
+  }
+ },
+ "c98d9675cca": {
+  "fix_locations": [
+   {
+    "file": "core/src/main/java/apoc/export/csv/ExportCSV.java",
+    "class": "ExportCSV",
+    "method": "dump"
+   },
+   {
+    "file": "core/src/main/java/apoc/util/FileUtils.java",
+    "class": "FileUtils",
+    "method": "getPath"
+   },
+   {
+    "file": "core/src/main/java/apoc/util/FileUtils.java",
+    "class": "FileUtils",
+    "method": "pathStartsWithOther"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "core/src/main/java/apoc/export/csv/ExportCSV.java": [
+    "private void dump(Object data, ExportConfig c, ProgressReporter reporter, ExportFileManager printWriter, CsvFormat exporter) {"
+   ],
+   "core/src/main/java/apoc/util/FileUtils.java": [
+    "private static Path getPath(String url) {",
+    "private static boolean pathStartsWithOther(Path resolvedPath, Path basePath) throws IOException {"
+   ]
+  }
+ },
+ "c8c39587926": {
+  "fix_locations": [
+   {
+    "file": "api/src/main/java/ai/djl/util/TarUtils.java",
+    "class": "TarUtils",
+    "method": "untar"
+   },
+   {
+    "file": "api/src/main/java/ai/djl/util/ZipUtils.java",
+    "class": "ZipUtils",
+    "method": "unzip"
+   },
+   {
+    "file": "api/src/main/java/ai/djl/util/ZipUtils.java",
+    "class": "ZipUtils",
+    "method": "removeLeadingFileSeparator"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "api/src/main/java/ai/djl/util/TarUtils.java": [
+    "public static void untar(InputStream is, Path dir, boolean gzip) throws IOException {"
+   ],
+   "api/src/main/java/ai/djl/util/ZipUtils.java": [
+    "public static void unzip(InputStream is, Path dest) throws IOException {",
+    "static String removeLeadingFileSeparator(String name) {"
+   ]
+  }
+ },
+ "c7449dd5a95": {
+  "fix_locations": [
+   {
+    "file": "jooby/src/main/java/org/jooby/Err.java",
+    "class": "DefHandler",
+    "method": "handle"
+   },
+   {
+    "file": "jooby/src/main/java/org/jooby/internal/HttpHandlerImpl.java",
+    "class": "HttpHandlerImpl",
+    "method": "routes"
+   },
+   {
+    "file": "jooby/src/main/java/org/jooby/internal/RouteImpl.java",
+    "class": "RouteImpl",
+    "method": "notFound"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "jooby/src/main/java/org/jooby/Err.java": [
+    "public void handle(final Request req, final Response rsp, final Err ex) throws Throwable {",
+    "void handle(Request req, Response rsp, Err ex) throws Throwable;"
+   ],
+   "jooby/src/main/java/org/jooby/internal/HttpHandlerImpl.java": [
+    "private static Route[] routes(final Set<Route.Definition> routeDefs, final String method,"
+   ],
+   "jooby/src/main/java/org/jooby/internal/RouteImpl.java": [
+    "public static RouteWithFilter notFound(final String method, final String path) {"
+   ]
+  }
+ },
+ "c49202fdd87": {
+  "fix_locations": [
+   {
+    "file": "healthcheck/webconsoleplugin/src/main/java/org/apache/felix/hc/webconsole/impl/HealthCheckWebconsolePlugin.java",
+    "class": "HealthCheckWebconsolePlugin",
+    "method": "doGet"
+   },
+   {
+    "file": "healthcheck/webconsoleplugin/src/main/java/org/apache/felix/hc/webconsole/impl/HealthCheckWebconsolePlugin.java",
+    "class": "HealthCheckWebconsolePlugin",
+    "method": "renderResult"
+   },
+   {
+    "file": "healthcheck/webconsoleplugin/src/main/java/org/apache/felix/hc/webconsole/impl/HealthCheckWebconsolePlugin.java",
+    "class": "HealthCheckWebconsolePlugin",
+    "method": "doHealthCheckList"
+   },
+   {
+    "file": "healthcheck/webconsoleplugin/src/main/java/org/apache/felix/hc/webconsole/impl/HealthCheckWebconsolePlugin.java",
+    "class": "HealthCheckWebconsolePlugin",
+    "method": "doForm"
+   },
+   {
+    "file": "healthcheck/webconsoleplugin/src/main/java/org/apache/felix/hc/webconsole/impl/WebConsoleHelper.java",
+    "class": "WebConsoleHelper",
+    "method": "tdLabel"
+   },
+   {
+    "file": "healthcheck/webconsoleplugin/src/main/java/org/apache/felix/hc/webconsole/impl/WebConsoleHelper.java",
+    "class": "WebConsoleHelper",
+    "method": "titleHtml"
+   },
+   {
+    "file": "healthcheck/webconsoleplugin/src/main/java/org/apache/felix/hc/webconsole/impl/WebConsoleHelper.java",
+    "class": "WebConsoleHelper",
+    "method": "escapeHtml"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "healthcheck/webconsoleplugin/src/main/java/org/apache/felix/hc/webconsole/impl/HealthCheckWebconsolePlugin.java": [
+    "protected void doGet(final HttpServletRequest req, final HttpServletResponse resp) throws ServletException, IOException {",
+    "void renderResult(final PrintWriter pw, final HealthCheckExecutionResult exResult, final boolean debug) throws IOException {",
+    "private void doHealthCheckList(final PrintWriter pw) throws IOException {",
+    "private void doForm(final PrintWriter pw,"
+   ],
+   "healthcheck/webconsoleplugin/src/main/java/org/apache/felix/hc/webconsole/impl/WebConsoleHelper.java": [
+    "void tdLabel(final String label) {",
+    "void titleHtml(String title, String description) {",
+    "String escapeHtml(String text) {"
+   ]
+  }
+ },
+ "c9f5ac15cfa": {
+  "fix_locations": [
+   {
+    "file": "lang/java/compiler/src/main/java/org/apache/avro/compiler/specific/SpecificCompiler.java",
+    "class": "SpecificCompiler",
+    "method": "javaAnnotations"
+   },
+   {
+    "file": "lang/java/compiler/src/main/java/org/apache/avro/compiler/specific/SpecificCompiler.java",
+    "class": "SpecificCompiler",
+    "method": "javaSplit"
+   },
+   {
+    "file": "lang/java/compiler/src/main/java/org/apache/avro/compiler/specific/SpecificCompiler.java",
+    "class": "SpecificCompiler",
+    "method": "javaEscape"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "lang/java/compiler/src/main/java/org/apache/avro/compiler/specific/SpecificCompiler.java": [
+    "public String[] javaAnnotations(JsonProperties props) {",
+    "public String javaSplit(String s) throws IOException {",
+    "public static String javaEscape(String o) {"
+   ]
+  }
+ },
+ "ca734e98183": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/com/cloudbees/jenkins/plugins/advisor/BundleUpload.java",
+    "class": "BundleUpload",
+    "method": "generateBundle"
+   },
+   {
+    "file": "src/main/java/com/cloudbees/jenkins/plugins/advisor/BundleUpload.java",
+    "class": "BundleUpload",
+    "method": "executeInternal"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/com/cloudbees/jenkins/plugins/advisor/BundleUpload.java": [
+    "private File generateBundle() {",
+    "private void executeInternal(String email, File file, String pluginVersion) {"
+   ]
+  }
+ },
+ "cc81cb9b9af": {
+  "fix_locations": [
+   {
+    "file": "conductor-clients/java/conductor-java-sdk/sdk/src/main/java/com/netflix/conductor/sdk/workflow/def/tasks/Javascript.java",
+    "class": "Javascript",
+    "method": "validate"
+   },
+   {
+    "file": "conductor-clients/java/conductor-java-sdk/sdk/src/main/java/com/netflix/conductor/sdk/workflow/def/tasks/Javascript.java",
+    "class": "Javascript",
+    "method": "test"
+   },
+   {
+    "file": "core/src/main/java/com/netflix/conductor/core/events/ScriptEvaluator.java",
+    "class": "ScriptEvaluator",
+    "method": "initEngine"
+   },
+   {
+    "file": "java-sdk/src/main/java/com/netflix/conductor/sdk/workflow/def/tasks/Javascript.java",
+    "class": "Javascript",
+    "method": "validate"
+   },
+   {
+    "file": "java-sdk/src/main/java/com/netflix/conductor/sdk/workflow/def/tasks/Javascript.java",
+    "class": "Javascript",
+    "method": "test"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "conductor-clients/java/conductor-java-sdk/sdk/src/main/java/com/netflix/conductor/sdk/workflow/def/tasks/Javascript.java": [
+    "public Javascript validate() {",
+    "public Object test(Map<String, Object> input) {"
+   ],
+   "core/src/main/java/com/netflix/conductor/core/events/ScriptEvaluator.java": [
+    "public static void initEngine(boolean reInit) {"
+   ],
+   "java-sdk/src/main/java/com/netflix/conductor/sdk/workflow/def/tasks/Javascript.java": [
+    "public Javascript validate() {",
+    "public Object test(Map<String, Object> input) {"
+   ]
+  }
+ },
+ "c54c3ef60b9": {
+  "fix_locations": [
+   {
+    "file": "plugin/src/main/java/io/jenkins/plugins/coverage/metrics/steps/CoverageBuildAction.java",
+    "class": "CoverageBuildAction",
+    "method": "CoverageBuildAction"
+   },
+   {
+    "file": "plugin/src/main/java/io/jenkins/plugins/coverage/metrics/steps/CoverageBuildAction.java",
+    "class": "CoverageBuildAction",
+    "method": "readResolve"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "plugin/src/main/java/io/jenkins/plugins/coverage/metrics/steps/CoverageBuildAction.java": [
+    "CoverageBuildAction(final Run<?, ?> owner, final String id, final String name, final String icon,",
+    "protected Object readResolve() {"
+   ]
+  }
+ },
+ "cb9787f19d7": {
+  "fix_locations": [
+   {
+    "file": "ruoyi-admin/src/main/java/com/ruoyi/web/controller/system/SysProfileController.java",
+    "class": "SysProfileController",
+    "method": "updateAvatar"
+   },
+   {
+    "file": "ruoyi-common/src/main/java/com/ruoyi/common/exception/file/InvalidExtensionException.java",
+    "class": "InvalidExtensionException",
+    "method": "InvalidExtensionException"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "ruoyi-admin/src/main/java/com/ruoyi/web/controller/system/SysProfileController.java": [
+    "public AjaxResult updateAvatar(@RequestParam(\"avatarfile\") MultipartFile file)"
+   ],
+   "ruoyi-common/src/main/java/com/ruoyi/common/exception/file/InvalidExtensionException.java": [
+    "public InvalidExtensionException(String[] allowedExtension, String extension, String filename)"
+   ]
+  }
+ },
+ "cbf7a24b517": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/com/robestone/hudson/compactcolumns/JobNameColorColumn.java",
+    "class": "JobNameColorColumn",
+    "method": "getToolTip"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/com/robestone/hudson/compactcolumns/JobNameColorColumn.java": [
+    "public String getToolTip(Job job, Locale locale) {"
+   ]
+  }
+ },
+ "c3362f54644": {
+  "fix_locations": [
+   {
+    "file": "application/src/main/java/org/thingsboard/server/controller/ImageController.java",
+    "class": "ImageController",
+    "method": "downloadIfChanged"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "application/src/main/java/org/thingsboard/server/controller/ImageController.java": [
+    "private ResponseEntity<ByteArrayResource> downloadIfChanged(ImageCacheKey cacheKey, String etag, String acceptEncodingHeader, ThrowingSupplier<TbResourceInfo> imageInfoSupplier) throws Exception {"
+   ]
+  }
+ },
+ "ccf209f4b0f": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/jenkins/plugins/publish_over_ssh/descriptor/BapSshCredentialsDescriptor.java",
+    "class": "BapSshCredentialsDescriptor",
+    "method": "doCheckKeyPath"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/jenkins/plugins/publish_over_ssh/descriptor/BapSshCredentialsDescriptor.java": [
+    "public FormValidation doCheckKeyPath(@QueryParameter final String value) {"
+   ]
+  }
+ },
+ "c230eed16e9": {
+  "fix_locations": [
+   {
+    "file": "core-war/src/main/java/org/silverpeas/web/pdc/control/SortResultsFactory.java",
+    "class": "SortResultsFactory",
+    "method": ""
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "core-war/src/main/java/org/silverpeas/web/pdc/control/SortResultsFactory.java": [
+    "public class SortResultsFactory {"
+   ]
+  }
+ },
+ "c9f4817dda7": {
+  "fix_locations": [
+   {
+    "file": "src/fitnesse/responders/testHistory/HistoryComparerResponder.java",
+    "class": "HistoryComparerResponder",
+    "method": "filesExist"
+   },
+   {
+    "file": "src/fitnesse/responders/testHistory/HistoryComparerResponder.java",
+    "class": "HistoryComparerResponder",
+    "method": "composeFileName"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/fitnesse/responders/testHistory/HistoryComparerResponder.java": [
+    "private boolean filesExist() {",
+    "private String composeFileName(Request request, String fileName) {"
+   ]
+  }
+ },
+ "cf51b65fa4a": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/org/jsoup/parser/TagSet.java",
+    "class": "TagSet",
+    "method": "valueOf"
+   },
+   {
+    "file": "src/main/java/org/jsoup/parser/Token.java",
+    "class": "Tag",
+    "method": "name"
+   },
+   {
+    "file": "src/main/java/org/jsoup/parser/Token.java",
+    "class": "Tag",
+    "method": "appendTagName"
+   },
+   {
+    "file": "src/main/java/org/jsoup/parser/Token.java",
+    "class": "StartTag",
+    "method": "nameAttr"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/org/jsoup/parser/TagSet.java": [
+    "Tag valueOf(String tagName, @Nullable String normalName, String namespace, boolean preserveTagCase) {"
+   ],
+   "src/main/java/org/jsoup/parser/Token.java": [
+    "final Tag name(String name) {",
+    "final void appendTagName(String append) {",
+    "StartTag nameAttr(String name, Attributes attributes) {"
+   ]
+  }
+ },
+ "c39030801ec": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/hudson/plugins/cobertura/IOUtils.java",
+    "class": "IOUtils",
+    "method": ""
+   },
+   {
+    "file": "src/main/java/hudson/plugins/cobertura/renderers/SourceCodePainter.java",
+    "class": "SourceCodePainter",
+    "method": "invoke"
+   },
+   {
+    "file": "src/main/java/hudson/plugins/cobertura/targets/CoverageResult.java",
+    "class": "CoverageResult",
+    "method": "getSourceFile"
+   },
+   {
+    "file": "src/main/java/hudson/plugins/cobertura/targets/CoverageResult.java",
+    "class": "CoverageResult",
+    "method": "isSourceFileAvailable"
+   },
+   {
+    "file": "src/main/java/hudson/plugins/cobertura/targets/CoverageResult.java",
+    "class": "CoverageResult",
+    "method": "getSourceFileContent"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/hudson/plugins/cobertura/IOUtils.java": [
+    "public class IOUtils {"
+   ],
+   "src/main/java/hudson/plugins/cobertura/renderers/SourceCodePainter.java": [
+    "public Boolean invoke(File workspaceDir, VirtualChannel channel) throws IOException {"
+   ],
+   "src/main/java/hudson/plugins/cobertura/targets/CoverageResult.java": [
+    "private File getSourceFile() {",
+    "public boolean isSourceFileAvailable() {",
+    "public String getSourceFileContent() {"
+   ]
+  }
+ },
+ "c69f10d6d62": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/com/cloudbees/jenkins/support/SupportAction.java",
+    "class": "SupportAction",
+    "method": "doDeleteBundles"
+   },
+   {
+    "file": "src/main/java/com/cloudbees/jenkins/support/SupportAction.java",
+    "class": "SupportAction",
+    "method": "doGenerateAllBundles"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/com/cloudbees/jenkins/support/SupportAction.java": [
+    "public void doDeleteBundles(StaplerRequest req, StaplerResponse rsp) throws ServletException, IOException {",
+    "public void doGenerateAllBundles(StaplerRequest req, StaplerResponse rsp) throws ServletException, IOException {"
+   ]
+  }
+ },
+ "cf53e2f0a39": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/com/github/junrar/LocalFolderExtractor.java",
+    "class": "LocalFolderExtractor",
+    "method": "createFile"
+   },
+   {
+    "file": "src/main/java/com/github/junrar/LocalFolderExtractor.java",
+    "class": "LocalFolderExtractor",
+    "method": "makeFile"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/com/github/junrar/LocalFolderExtractor.java": [
+    "private File createFile(final FileHeader fh, final File destination) throws IOException {",
+    "private File makeFile(final File destination, final String name) throws IOException {"
+   ]
+  }
+ },
+ "c9f2141f06d": {
+  "fix_locations": [
+   {
+    "file": "framework/modules/geronimo-jmx-remoting/src/main/java/org/apache/geronimo/jmxremoting/JMXConnector.java",
+    "class": "JMXConnector",
+    "method": "doStart"
+   },
+   {
+    "file": "framework/modules/geronimo-jmx-remoting/src/main/java/org/apache/geronimo/jmxremoting/JMXSecureConnector.java",
+    "class": "JMXSecureConnector",
+    "method": "doStart"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "framework/modules/geronimo-jmx-remoting/src/main/java/org/apache/geronimo/jmxremoting/JMXConnector.java": [
+    "public void doStart() throws Exception {"
+   ],
+   "framework/modules/geronimo-jmx-remoting/src/main/java/org/apache/geronimo/jmxremoting/JMXSecureConnector.java": [
+    "public void doStart() throws Exception {"
+   ]
+  }
+ },
+ "c67f8ba8c98": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/com/anchore/jenkins/plugins/anchore/AnchoreAction.java",
+    "class": "AnchoreAction",
+    "method": "getGateOutputUrl"
+   },
+   {
+    "file": "src/main/java/com/anchore/jenkins/plugins/anchore/AnchoreAction.java",
+    "class": "AnchoreAction",
+    "method": "getQueryOutputUrls"
+   },
+   {
+    "file": "src/main/java/com/anchore/jenkins/plugins/anchore/AnchoreAction.java",
+    "class": "AnchoreAction",
+    "method": "getCveListingUrl"
+   },
+   {
+    "file": "src/main/java/com/anchore/jenkins/plugins/anchore/BuildWorker.java",
+    "class": "BuildWorker",
+    "method": "runVulnerabilityListing"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/com/anchore/jenkins/plugins/anchore/AnchoreAction.java": [
+    "public String getGateOutputUrl() {",
+    "public Map<String, String> getQueryOutputUrls() {",
+    "public String getCveListingUrl() {"
+   ],
+   "src/main/java/com/anchore/jenkins/plugins/anchore/BuildWorker.java": [
+    "private void runVulnerabilityListing() throws AbortException {"
+   ]
+  }
+ },
+ "cc90f23a3d3": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/emissary/server/mvc/NavAction.java",
+    "class": "EmissaryNav",
+    "method": "convert"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/emissary/server/mvc/NavAction.java": [
+    "protected static List<NavItem> convert(Map<String, String> map) {"
+   ]
+  }
+ },
+ "ce329c963c7": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/org/ow2/clif/jenkins/jobs/Zip.java",
+    "class": "Zip",
+    "method": "basedir"
+   },
+   {
+    "file": "src/main/java/org/ow2/clif/jenkins/jobs/Zip.java",
+    "class": "Zip",
+    "method": "extractTo"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/org/ow2/clif/jenkins/jobs/Zip.java": [
+    "public String basedir() throws IOException {",
+    "public Zip extractTo(File dir) throws IOException {"
+   ]
+  }
+ },
+ "c1bc03d1787": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/hudson/plugins/global_build_stats/model/AbstractBuildStatChartDimension.java",
+    "class": "BuildCounterChartDimension",
+    "method": "generateURL"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/hudson/plugins/global_build_stats/model/AbstractBuildStatChartDimension.java": [
+    "public String generateURL(CategoryDataset dataset, int row, int column) {"
+   ]
+  }
+ },
+ "cc86ea937a2": {
+  "fix_locations": [
+   {
+    "file": "impl/src/main/java/com/sun/faces/application/resource/ClasspathResourceHelper.java",
+    "class": "ClasspathResourceHelper",
+    "method": "findPathConsideringContracts"
+   },
+   {
+    "file": "impl/src/main/java/com/sun/faces/application/resource/ResourceManager.java",
+    "class": "ResourceManager",
+    "method": "nameContainsForbiddenSequence"
+   },
+   {
+    "file": "impl/src/main/java/com/sun/faces/application/resource/ResourceManager.java",
+    "class": "ResourceManager",
+    "method": "getLocalePrefix"
+   },
+   {
+    "file": "impl/src/main/java/com/sun/faces/application/resource/WebappResourceHelper.java",
+    "class": "WebappResourceHelper",
+    "method": "findPathConsideringContracts"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "impl/src/main/java/com/sun/faces/application/resource/ClasspathResourceHelper.java": [
+    "private URL findPathConsideringContracts(ClassLoader loader,"
+   ],
+   "impl/src/main/java/com/sun/faces/application/resource/ResourceManager.java": [
+    "private static boolean nameContainsForbiddenSequence(String name) {",
+    "private String getLocalePrefix(FacesContext context) {"
+   ],
+   "impl/src/main/java/com/sun/faces/application/resource/WebappResourceHelper.java": [
+    "private String findPathConsideringContracts(LibraryInfo library,"
+   ]
+  }
+ },
+ "cd6f03b4871": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/org/codehaus/plexus/util/Expand.java",
+    "class": "Expand",
+    "method": "extractFile"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/org/codehaus/plexus/util/Expand.java": [
+    "protected void extractFile("
+   ]
+  }
+ },
+ "cf8f3ec6ff0": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/org/jenkinsci/plugins/electricflow/ElectricFlowClient.java",
+    "class": "ElectricFlowClient",
+    "method": "uploadArtifact"
+   },
+   {
+    "file": "src/main/java/org/jenkinsci/plugins/electricflow/FileHelper.java",
+    "class": "FileHelper",
+    "method": "getFilesFromDirectory"
+   },
+   {
+    "file": "src/main/java/org/jenkinsci/plugins/electricflow/FileHelper.java",
+    "class": "FileHelper",
+    "method": "visit"
+   },
+   {
+    "file": "src/main/java/org/jenkinsci/plugins/electricflow/FileHelper.java",
+    "class": "FileHelper",
+    "method": "__deleteDirectory"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/org/jenkinsci/plugins/electricflow/ElectricFlowClient.java": [
+    "public String uploadArtifact("
+   ],
+   "src/main/java/org/jenkinsci/plugins/electricflow/FileHelper.java": [
+    "static List<File> getFilesFromDirectory(final File folder) {",
+    "public void visit(File file, String s) throws IOException {",
+    "private static boolean __deleteDirectory(File dir) {"
+   ]
+  }
+ },
+ "c68210cfb40": {
+  "fix_locations": [
+   {
+    "file": "wicket-core/src/main/java/org/apache/wicket/markup/html/form/upload/resource/FolderUploadsFileManager.java",
+    "class": "FolderUploadsFileManager",
+    "method": "save"
+   },
+   {
+    "file": "wicket-core/src/main/java/org/apache/wicket/markup/html/form/upload/resource/FolderUploadsFileManager.java",
+    "class": "FolderUploadsFileManager",
+    "method": "getFile"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "wicket-core/src/main/java/org/apache/wicket/markup/html/form/upload/resource/FolderUploadsFileManager.java": [
+    "public void save(FileUpload fileItem, String uploadFieldId)",
+    "public File getFile(String uploadFieldId, String clientFileName)"
+   ]
+  }
+ },
+ "c83dd4b977b": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/hudson/plugins/testng/Publisher.java",
+    "class": "Publisher",
+    "method": "getEscapeTestDescp"
+   },
+   {
+    "file": "src/main/java/hudson/plugins/testng/Publisher.java",
+    "class": "Publisher",
+    "method": "setEscapeTestDescp"
+   },
+   {
+    "file": "src/main/java/hudson/plugins/testng/Publisher.java",
+    "class": "Publisher",
+    "method": "getEscapeExceptionMsg"
+   },
+   {
+    "file": "src/main/java/hudson/plugins/testng/Publisher.java",
+    "class": "Publisher",
+    "method": "setEscapeExceptionMsg"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/hudson/plugins/testng/Publisher.java": [
+    "public boolean getEscapeTestDescp() {",
+    "public void setEscapeTestDescp(boolean escapeTestDescp) {",
+    "public boolean getEscapeExceptionMsg() {",
+    "public void setEscapeExceptionMsg(boolean escapeExceptionMsg) {"
+   ]
+  }
+ },
+ "c9b65019ad0": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/com/gargoylesoftware/htmlunit/javascript/host/xml/XSLTProcessor.java",
+    "class": "XSLTProcessor",
+    "method": "transform"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/com/gargoylesoftware/htmlunit/javascript/host/xml/XSLTProcessor.java": [
+    "private Object transform(final Node source) {"
+   ]
+  }
+ },
+ "c8f4fc10718": {
+  "fix_locations": [
+   {
+    "file": "handlebars-springmvc/src/main/java/com/github/jknack/handlebars/springmvc/HandlebarsViewResolver.java",
+    "class": "HandlebarsViewResolver",
+    "method": "configure"
+   },
+   {
+    "file": "handlebars-springmvc/src/main/java/com/github/jknack/handlebars/springmvc/SpringTemplateLoader.java",
+    "class": "SpringTemplateLoader",
+    "method": "getResource"
+   },
+   {
+    "file": "handlebars-springmvc/src/main/java/com/github/jknack/handlebars/springmvc/SpringTemplateLoader.java",
+    "class": "SpringTemplateLoader",
+    "method": "resolve"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "handlebars-springmvc/src/main/java/com/github/jknack/handlebars/springmvc/HandlebarsViewResolver.java": [
+    "protected AbstractUrlBasedView configure(final HandlebarsView view) throws IOException {"
+   ],
+   "handlebars-springmvc/src/main/java/com/github/jknack/handlebars/springmvc/SpringTemplateLoader.java": [
+    "protected URL getResource(final String location) throws IOException {",
+    "public String resolve(final String location) {"
+   ]
+  }
+ },
+ "cc8a0de42fb": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/com/bluersw/CheckboxParameterDefinition.java",
+    "class": "CheckboxParameterDefinition",
+    "method": "CheckboxParameterDefinition"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/com/bluersw/CheckboxParameterDefinition.java": [
+    "public CheckboxParameterDefinition(String name, String description, Protocol protocol,"
+   ]
+  }
+ },
+ "ce654018a60": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/io/jenkins/plugins/MarkdownFormatter.java",
+    "class": "MarkdownFormatter",
+    "method": "MarkdownFormatter"
+   },
+   {
+    "file": "src/main/java/io/jenkins/plugins/MarkdownFormatter.java",
+    "class": "MarkdownFormatter",
+    "method": "translate"
+   },
+   {
+    "file": "src/main/java/io/jenkins/plugins/MarkdownFormatter.java",
+    "class": "DescriptorImpl",
+    "method": "getDisplayName"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/io/jenkins/plugins/MarkdownFormatter.java": [
+    "public MarkdownFormatter() {",
+    "public void translate(String markup, Writer output) throws IOException {",
+    "public String getDisplayName() {"
+   ]
+  }
+ },
+ "c6d6169a22b": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/net/uaznia/lukanus/hudson/plugins/gitparameter/GitParameterDefinition.java",
+    "class": "GitParameterDefinition",
+    "method": "getDivUUID"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/net/uaznia/lukanus/hudson/plugins/gitparameter/GitParameterDefinition.java": [
+    "public String getDivUUID() {"
+   ]
+  }
+ },
+ "c61fa570938": {
+  "fix_locations": [
+   {
+    "file": "packages/dsl-java/src/main/java/io/contract_testing/contractcase/internal/client/rpc/AbstractRpcConnector.java",
+    "class": "AbstractRpcConnector",
+    "method": "AbstractRpcConnector"
+   },
+   {
+    "file": "packages/dsl-java/src/main/java/io/contract_testing/contractcase/internal/client/server/ContractCaseProcess.java",
+    "class": "ContractCaseProcess",
+    "method": "startRuntimeIfNeeded"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "packages/dsl-java/src/main/java/io/contract_testing/contractcase/internal/client/rpc/AbstractRpcConnector.java": [
+    "public AbstractRpcConnector("
+   ],
+   "packages/dsl-java/src/main/java/io/contract_testing/contractcase/internal/client/server/ContractCaseProcess.java": [
+    "private synchronized void startRuntimeIfNeeded() {"
+   ]
+  }
+ },
+ "c4896306964": {
+  "fix_locations": [
+   {
+    "file": "spring-cloud-config-server/src/main/java/org/springframework/cloud/config/server/environment/EnvironmentController.java",
+    "class": "EnvironmentController",
+    "method": "getEnvironment"
+   },
+   {
+    "file": "spring-cloud-config-server/src/main/java/org/springframework/cloud/config/server/environment/EnvironmentController.java",
+    "class": "EnvironmentController",
+    "method": "normalize"
+   },
+   {
+    "file": "spring-cloud-config-server/src/main/java/org/springframework/cloud/config/server/resource/ResourceController.java",
+    "class": "ResourceController",
+    "method": "retrieve"
+   },
+   {
+    "file": "spring-cloud-config-server/src/main/java/org/springframework/cloud/config/server/resource/ResourceController.java",
+    "class": "ResourceController",
+    "method": "binary"
+   },
+   {
+    "file": "spring-cloud-config-server/src/main/java/org/springframework/cloud/config/server/support/AbstractScmAccessor.java",
+    "class": "AbstractScmAccessor",
+    "method": "setUri"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "spring-cloud-config-server/src/main/java/org/springframework/cloud/config/server/environment/EnvironmentController.java": [
+    "public Environment getEnvironment(String name, String profiles, String label, boolean includeOrigin) {",
+    "private String normalize(String part) {"
+   ],
+   "spring-cloud-config-server/src/main/java/org/springframework/cloud/config/server/resource/ResourceController.java": [
+    "synchronized String retrieve(ServletWebRequest request, String name, String profile, String label, String path,",
+    "private synchronized byte[] binary(ServletWebRequest request, String name, String profile, String label,"
+   ],
+   "spring-cloud-config-server/src/main/java/org/springframework/cloud/config/server/support/AbstractScmAccessor.java": [
+    "public void setUri(String uri) {"
+   ]
+  }
+ },
+ "c58cbb7ba5a": {
+  "fix_locations": [
+   {
+    "file": "jte-runtime/src/main/java/gg/jte/html/escape/Escape.java",
+    "class": "Escape",
+    "method": "javaScriptBlock"
+   },
+   {
+    "file": "jte-runtime/src/main/java/gg/jte/html/escape/Escape.java",
+    "class": "Escape",
+    "method": "javaScriptAttribute"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "jte-runtime/src/main/java/gg/jte/html/escape/Escape.java": [
+    "public static void javaScriptBlock(String value, TemplateOutput output) {",
+    "public static void javaScriptAttribute(String value, TemplateOutput output) {"
+   ]
+  }
+ },
+ "c89ab7eb395": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/org/tap4j/plugin/TapResult.java",
+    "class": "TapResult",
+    "method": "doDownloadAttachment"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/org/tap4j/plugin/TapResult.java": [
+    "public void doDownloadAttachment(StaplerRequest request, StaplerResponse response) {"
+   ]
+  }
+ },
+ "c7d856c2c43": {
+  "fix_locations": [
+   {
+    "file": "core/src/main/java/com/opensymphony/xwork2/interceptor/I18nInterceptor.java",
+    "class": "I18nInterceptor",
+    "method": "getLocaleFromParam"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "core/src/main/java/com/opensymphony/xwork2/interceptor/I18nInterceptor.java": [
+    "protected Locale getLocaleFromParam(Object requestedLocale) {"
+   ]
+  }
+ },
+ "c3a6fc2f97c": {
+  "fix_locations": [
+   {
+    "file": "javamelody-core/src/main/java/net/bull/javamelody/HtmlCoreReport.java",
+    "class": "HtmlCoreReport",
+    "method": "writeMessageIfNotNull"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "javamelody-core/src/main/java/net/bull/javamelody/HtmlCoreReport.java": [
+    "void writeMessageIfNotNull(String message, String partToRedirectTo,"
+   ]
+  }
+ },
+ "c31eae0aac1": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/com/coravy/hudson/plugins/github/GithubLinkAnnotator.java",
+    "class": "GithubLinkAnnotator",
+    "method": "annotate"
+   },
+   {
+    "file": "src/main/java/com/coravy/hudson/plugins/github/GithubLinkAnnotator.java",
+    "class": "LinkMarkup",
+    "method": "process"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/com/coravy/hudson/plugins/github/GithubLinkAnnotator.java": [
+    "void annotate(final GithubUrl url, final MarkupText text, final Entry change) {",
+    "void process(MarkupText text, String url) {"
+   ]
+  }
+ },
+ "c3816ba58ea": {
+  "fix_locations": [
+   {
+    "file": "openmeetings-install/src/main/java/org/apache/openmeetings/backup/BackupExport.java",
+    "class": "BackupExport",
+    "method": "service"
+   },
+   {
+    "file": "openmeetings-install/src/main/java/org/apache/openmeetings/backup/BackupExport.java",
+    "class": "BackupExport",
+    "method": "writeZipDir"
+   },
+   {
+    "file": "openmeetings-install/src/main/java/org/apache/openmeetings/backup/BackupImport.java",
+    "class": "BackupImport",
+    "method": "performImport"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "openmeetings-install/src/main/java/org/apache/openmeetings/backup/BackupExport.java": [
+    "public void service(HttpServletRequest request, HttpServletResponse response, ServletContext ctx) throws ServletException, IOException {",
+    "private void writeZipDir(File directoryToZip, File zipFile) throws IOException {"
+   ],
+   "openmeetings-install/src/main/java/org/apache/openmeetings/backup/BackupImport.java": [
+    "public void performImport(InputStream is) throws Exception {"
+   ]
+  }
+ },
+ "c996c8b280a": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/jenkins/plugins/extracolumns/BuildParametersColumn.java",
+    "class": "BuildParametersColumn",
+    "method": "getBuildParameters"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/jenkins/plugins/extracolumns/BuildParametersColumn.java": [
+    "public String getBuildParameters(Job<?, ?> job) {"
+   ]
+  }
+ },
+ "c95dd1d3602": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/org/jenkinsci/plugins/pipeline/utility/steps/conf/ReadPropertiesStepExecution.java",
+    "class": "ReadPropertiesStepExecution",
+    "method": "interpolateProperties"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/org/jenkinsci/plugins/pipeline/utility/steps/conf/ReadPropertiesStepExecution.java": [
+    "private Properties interpolateProperties(Properties properties) throws Exception {"
+   ]
+  }
+ },
+ "cd1c5b6be95": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/org/jenkinsci/plugins/workflow/support/steps/input/POSTHyperlinkNote.java",
+    "class": "POSTHyperlinkNote",
+    "method": "extraAttributes"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/org/jenkinsci/plugins/workflow/support/steps/input/POSTHyperlinkNote.java": [
+    "@Override protected String extraAttributes() {"
+   ]
+  }
+ },
+ "ca36e136aac": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/hudson/plugins/mercurial/MercurialSCM.java",
+    "class": "MercurialSCM",
+    "method": "checkout"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/hudson/plugins/mercurial/MercurialSCM.java": [
+    "public void checkout(Run<?, ?> build, Launcher launcher, FilePath workspace, final TaskListener listener, File changelogFile, SCMRevisionState baseline)"
+   ]
+  }
+ },
+ "c289fbf78cb": {
+  "fix_locations": [
+   {
+    "file": "modules/global/src/com/haulmont/addon/restapi/api/config/RestApiConfig.java",
+    "class": "RestApiConfig",
+    "method": ""
+   },
+   {
+    "file": "modules/rest-api/src/com/haulmont/addon/restapi/api/controllers/FileDownloadController.java",
+    "class": "FileDownloadController",
+    "method": "downloadFile"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "modules/global/src/com/haulmont/addon/restapi/api/config/RestApiConfig.java": [
+    "public interface RestApiConfig extends Config {"
+   ],
+   "modules/rest-api/src/com/haulmont/addon/restapi/api/controllers/FileDownloadController.java": [
+    "public void downloadFile(@PathVariable String fileDescriptorId,"
+   ]
+  }
+ },
+ "c6eff2ebc27": {
+  "fix_locations": [
+   {
+    "file": "spring-integration-zip/src/main/java/org/springframework/integration/zip/transformer/UnZipTransformer.java",
+    "class": "UnZipTransformer",
+    "method": "doZipTransform"
+   },
+   {
+    "file": "spring-integration-zip/src/main/java/org/springframework/integration/zip/transformer/UnZipTransformer.java",
+    "class": "UnZipTransformer",
+    "method": "process"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "spring-integration-zip/src/main/java/org/springframework/integration/zip/transformer/UnZipTransformer.java": [
+    "protected Object doZipTransform(final Message<?> message) throws Exception {",
+    "public void process(InputStream zipEntryInputStream, ZipEntry zipEntry) throws IOException {"
+   ]
+  }
+ },
+ "c6b4f982b98": {
+  "fix_locations": [
+   {
+    "file": "core/src/main/java/com/ritense/valtimo/autoconfigure/CamundaContextConfiguration.java",
+    "class": "CamundaContextConfiguration",
+    "method": ""
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "core/src/main/java/com/ritense/valtimo/autoconfigure/CamundaContextConfiguration.java": [
+    "public class CamundaContextConfiguration {"
+   ]
+  }
+ },
+ "cc2d35ccbd3": {
+  "fix_locations": [
+   {
+    "file": "inlong-manager/manager-pojo/src/main/java/org/apache/inlong/manager/pojo/audit/AuditSourceRequest.java",
+    "class": "AuditSourceRequest",
+    "method": ""
+   },
+   {
+    "file": "inlong-manager/manager-web/src/main/java/org/apache/inlong/manager/web/controller/AuditController.java",
+    "class": "AuditController",
+    "method": "updateAuditSource"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "inlong-manager/manager-pojo/src/main/java/org/apache/inlong/manager/pojo/audit/AuditSourceRequest.java": [
+    "public class AuditSourceRequest {"
+   ],
+   "inlong-manager/manager-web/src/main/java/org/apache/inlong/manager/web/controller/AuditController.java": [
+    "public Response<Integer> updateAuditSource(@RequestBody AuditSourceRequest request) {"
+   ]
+  }
+ },
+ "ccf9ab36801": {
+  "fix_locations": [
+   {
+    "file": "genie-web/src/main/java/com/netflix/genie/web/services/impl/LocalFileSystemAttachmentServiceImpl.java",
+    "class": "LocalFileSystemAttachmentServiceImpl",
+    "method": "saveAttachments"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "genie-web/src/main/java/com/netflix/genie/web/services/impl/LocalFileSystemAttachmentServiceImpl.java": [
+    "public Set<URI> saveAttachments("
+   ]
+  }
+ },
+ "c32b50b68c9": {
+  "fix_locations": [
+   {
+    "file": "core/src/main/java/com/linecorp/armeria/internal/common/ArmeriaHttpUtil.java",
+    "class": "ArmeriaHttpUtil",
+    "method": "decodePath"
+   },
+   {
+    "file": "core/src/main/java/com/linecorp/armeria/internal/common/PathAndQuery.java",
+    "class": "PathAndQuery",
+    "method": "toString"
+   },
+   {
+    "file": "core/src/main/java/com/linecorp/armeria/internal/common/PathAndQuery.java",
+    "class": "PathAndQuery",
+    "method": "splitPathAndQuery"
+   },
+   {
+    "file": "core/src/main/java/com/linecorp/armeria/internal/common/PathAndQuery.java",
+    "class": "PathAndQuery",
+    "method": "decodePercentsAndEncodeToUtf8"
+   },
+   {
+    "file": "core/src/main/java/com/linecorp/armeria/internal/common/PathAndQuery.java",
+    "class": "PathAndQuery",
+    "method": "appendOneByte"
+   },
+   {
+    "file": "core/src/main/java/com/linecorp/armeria/internal/common/PathAndQuery.java",
+    "class": "PathAndQuery",
+    "method": "pathContainsDoubleDots"
+   },
+   {
+    "file": "core/src/main/java/com/linecorp/armeria/internal/common/PathAndQuery.java",
+    "class": "PathAndQuery",
+    "method": "encodeToPercents"
+   },
+   {
+    "file": "core/src/main/java/com/linecorp/armeria/internal/common/PathAndQuery.java",
+    "class": "PathAndQuery",
+    "method": "appendHexNibble"
+   },
+   {
+    "file": "core/src/main/java/com/linecorp/armeria/internal/common/PathAndQuery.java",
+    "class": "ReservedChar",
+    "method": "ReservedChar"
+   },
+   {
+    "file": "core/src/main/java/com/linecorp/armeria/server/RoutingResultBuilder.java",
+    "class": "RoutingResultBuilder",
+    "method": "rawParam"
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "core/src/main/java/com/linecorp/armeria/internal/common/ArmeriaHttpUtil.java": [
+    "public static String decodePath(String path) {"
+   ],
+   "core/src/main/java/com/linecorp/armeria/internal/common/PathAndQuery.java": [
+    "public String toString() {",
+    "private static PathAndQuery splitPathAndQuery(@Nullable final String pathAndQuery) {",
+    "private static Bytes decodePercentsAndEncodeToUtf8(String value, int start, int end, boolean isPath) {",
+    "private static boolean appendOneByte(Bytes buf, int cp, boolean wasSlash, boolean isPath) {",
+    "private static boolean pathContainsDoubleDots(Bytes path) {",
+    "private static String encodeToPercents(Bytes value, boolean isPath) {",
+    "private static void appendHexNibble(StringBuilder buf, int nibble) {",
+    "ReservedChar(int rawChar, String percentEncodedChar, byte marker) {"
+   ],
+   "core/src/main/java/com/linecorp/armeria/server/RoutingResultBuilder.java": [
+    "public RoutingResultBuilder rawParam(String name, String value) {"
+   ]
+  }
+ },
+ "c6c5c3c7417": {
+  "fix_locations": [
+   {
+    "file": "src/main/java/com/google/jenkins/plugins/credentials/oauth/JsonServiceAccountConfig.java",
+    "class": "JsonServiceAccountConfig",
+    "method": "getSecretBytesFromFile"
+   },
+   {
+    "file": "src/main/java/com/google/jenkins/plugins/credentials/oauth/P12ServiceAccountConfig.java",
+    "class": "P12ServiceAccountConfig",
+    "method": "getSecretBytesFromFile"
+   },
+   {
+    "file": "src/main/java/com/google/jenkins/plugins/credentials/oauth/ServiceAccountConfig.java",
+    "class": "ServiceAccountConfig",
+    "method": ""
+   }
+  ],
+  "added_methods": [],
+  "declaration_first_lines": {
+   "src/main/java/com/google/jenkins/plugins/credentials/oauth/JsonServiceAccountConfig.java": [
+    "private static SecretBytes getSecretBytesFromFile(@CheckForNull String filename) {"
+   ],
+   "src/main/java/com/google/jenkins/plugins/credentials/oauth/P12ServiceAccountConfig.java": [
+    "private static SecretBytes getSecretBytesFromFile(@CheckForNull String filename) {"
+   ],
+   "src/main/java/com/google/jenkins/plugins/credentials/oauth/ServiceAccountConfig.java": [
+    "public abstract class ServiceAccountConfig"
+   ]
+  }
+ }
+}
